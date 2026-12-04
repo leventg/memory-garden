@@ -1,0 +1,1515 @@
+{
+  "id": "bio",
+  "name": "Biology",
+  "emoji": "🧬",
+  "topics": [
+    {
+      "id": "bio-a1-1",
+      "name": "A1.1 Water",
+      "items": [
+        {
+          "id": "bio-a1-1-01",
+          "type": "mcq",
+          "q": "What type of bond attracts the hydrogen of one water molecule to the oxygen of a neighbouring water molecule?",
+          "choices": [
+            "Covalent bond",
+            "Hydrogen bond",
+            "Ionic bond",
+            "Peptide bond"
+          ],
+          "answer": 1,
+          "explain": "Water is polar: the slightly positive H of one molecule is attracted to the slightly negative O of another. This weak attraction between molecules is a hydrogen bond.",
+          "explainTr": "Su polar bir moleküldür: bir molekülün hafif pozitif H atomu, komşu molekülün hafif negatif O atomunu çeker. Moleküller arasındaki bu zayıf çekime hydrogen bond denir."
+        },
+        {
+          "id": "bio-a1-1-02",
+          "type": "mcq",
+          "q": "Why is a water molecule described as polar?",
+          "choices": [
+            "It carries an overall negative charge",
+            "Its atoms are held together by ionic bonds",
+            "Electrons are shared equally between O and H",
+            "Electrons are shared unequally, so O is slightly negative and H slightly positive"
+          ],
+          "answer": 3,
+          "explain": "Oxygen pulls the shared electrons more strongly than hydrogen does. This gives partial charges (δ− on O, δ+ on H), while the molecule stays neutral overall.",
+          "explainTr": "Oxygen, ortak elektronları hydrogen'dan daha güçlü çeker. Bu yüzden O hafif negatif (δ−), H hafif pozitif (δ+) olur; molekülün toplam yükü ise sıfırdır. Böyle moleküllere polar denir."
+        },
+        {
+          "id": "bio-a1-1-03",
+          "type": "cloze",
+          "q": "Substances that are attracted to water and dissolve in it, such as glucose, are described as ___.",
+          "answers": [
+            "hydrophilic"
+          ],
+          "explain": "Hydrophilic means 'water-loving'. Polar and charged substances form attractions with polar water molecules, so they dissolve.",
+          "explainTr": "Hydrophilic 'suyu seven' demektir. Polar ve yüklü maddeler polar su molekülleriyle çekim kurar, bu yüzden suda çözünür."
+        },
+        {
+          "id": "bio-a1-1-04",
+          "type": "tf",
+          "q": "A hydrogen bond between two water molecules is stronger than the covalent bond between O and H inside one water molecule.",
+          "answer": false,
+          "explain": "Hydrogen bonds are weak attractions between molecules; covalent bonds inside a molecule are much stronger. Water's special properties come from having very many hydrogen bonds.",
+          "explainTr": "Hydrogen bond, moleküller arasındaki zayıf bir çekimdir; molekül içindeki covalent bond çok daha güçlüdür. Suyun özel özellikleri, çok sayıda hydrogen bond bulunmasından gelir."
+        },
+        {
+          "id": "bio-a1-1-05",
+          "type": "match",
+          "q": "Match each term to its meaning.",
+          "pairs": [
+            [
+              "Cohesion",
+              "Water molecules attracted to each other"
+            ],
+            [
+              "Adhesion",
+              "Water attracted to a different polar surface"
+            ],
+            [
+              "Hydrophobic",
+              "Not attracted to water; does not dissolve in it"
+            ],
+            [
+              "Solvent",
+              "Liquid in which other substances dissolve"
+            ],
+            [
+              "Polar molecule",
+              "Has slightly positive and slightly negative ends"
+            ]
+          ],
+          "explain": "Cohesion is water-to-water attraction; adhesion is water to another surface. Both come from hydrogen bonding, which also makes water a good solvent for polar substances.",
+          "explainTr": "Cohesion suyun suya, adhesion ise suyun başka bir yüzeye tutunmasıdır. İkisi de hydrogen bond sayesinde olur; aynı özellik suyu polar maddeler için iyi bir solvent yapar."
+        },
+        {
+          "id": "bio-a1-1-06",
+          "type": "cloze",
+          "q": "The attraction between water molecules and the cellulose walls of xylem vessels is an example of ___.",
+          "answers": [
+            "adhesion"
+          ],
+          "explain": "Adhesion is attraction between water and a different polar substance. Cellulose has polar groups, so water forms hydrogen bonds with it; this helps capillary action.",
+          "explainTr": "Adhesion, suyun farklı bir polar maddeye tutunmasıdır. Cellulose polar gruplar içerir, su onunla hydrogen bond kurar; bu da capillary action'a yardım eder."
+        },
+        {
+          "id": "bio-a1-1-07",
+          "type": "mcq",
+          "q": "Lakes and seas change temperature much more slowly than the air above them. Which property of water explains this?",
+          "choices": [
+            "High specific heat capacity",
+            "High viscosity",
+            "High surface tension",
+            "Strong adhesion"
+          ],
+          "answer": 0,
+          "explain": "A lot of energy is needed to break hydrogen bonds before water molecules can move faster, so water warms and cools slowly. This gives aquatic organisms a stable habitat.",
+          "explainTr": "Su moleküllerinin hızlanması için önce çok sayıda hydrogen bond kırılmalıdır; bu çok enerji ister. Bu yüzden su yavaş ısınır ve soğur (high specific heat capacity); sudaki canlılar için kararlı bir ortam oluşur."
+        },
+        {
+          "id": "bio-a1-1-08",
+          "type": "match",
+          "q": "Match each physical property of water to its description.",
+          "pairs": [
+            [
+              "Buoyancy",
+              "Upward force on an object in a fluid"
+            ],
+            [
+              "Viscosity",
+              "Resistance of a fluid to flowing"
+            ],
+            [
+              "Thermal conductivity",
+              "How quickly heat passes through a material"
+            ],
+            [
+              "Specific heat capacity",
+              "Energy needed to raise 1 g by 1 °C"
+            ]
+          ],
+          "explain": "These four properties are very different in water and in air, so they shape how aquatic animals float, move and keep warm.",
+          "explainTr": "Bu dört özellik suda ve havada çok farklıdır; bu yüzden suda yaşayan hayvanların yüzmesini, hareket etmesini ve ısısını korumasını belirler. Örneğin buoyancy kaldırma kuvvetidir, viscosity ise akmaya karşı dirençtir."
+        }
+      ]
+    },
+    {
+      "id": "bio-a1-2",
+      "name": "A1.2 Nucleic acids",
+      "items": [
+        {
+          "id": "bio-a1-2-01",
+          "type": "mcq",
+          "q": "Which three parts make up one nucleotide?",
+          "choices": [
+            "An amino acid, a phosphate group and a nitrogenous base",
+            "A hexose sugar, a phosphate group and a nitrogenous base",
+            "A pentose sugar, a phosphate group and a nitrogenous base",
+            "A pentose sugar, a fatty acid and a nitrogenous base"
+          ],
+          "answer": 2,
+          "explain": "Every nucleotide has a five-carbon (pentose) sugar joined to a phosphate group and a nitrogenous base. The base is the part that carries the genetic information.",
+          "explainTr": "Her nucleotide'de beş karbonlu (pentose) bir şeker, bir phosphate grubu ve bir nitrogenous base bulunur. Genetik bilgiyi taşıyan kısım base'dir."
+        },
+        {
+          "id": "bio-a1-2-02",
+          "type": "cloze",
+          "q": "In DNA, the base adenine always pairs with ___.",
+          "answers": [
+            "thymine",
+            "T"
+          ],
+          "explain": "Adenine and thymine fit together and form two hydrogen bonds. This complementary base pairing lets DNA be copied accurately.",
+          "explainTr": "Adenine ve thymine birbirine uyar ve aralarında iki hydrogen bond oluşur. Bu complementary base pairing sayesinde DNA doğru şekilde kopyalanır."
+        },
+        {
+          "id": "bio-a1-2-03",
+          "type": "mcq",
+          "q": "Which base is found in RNA but not in DNA?",
+          "choices": [
+            "Uracil",
+            "Thymine",
+            "Adenine",
+            "Cytosine"
+          ],
+          "answer": 0,
+          "explain": "RNA uses uracil in place of thymine, and uracil pairs with adenine. Adenine, cytosine and guanine occur in both DNA and RNA.",
+          "explainTr": "RNA'da thymine yerine uracil bulunur ve uracil, adenine ile eşleşir. Adenine, cytosine ve guanine hem DNA'da hem RNA'da vardır."
+        },
+        {
+          "id": "bio-a1-2-04",
+          "type": "cloze",
+          "q": "The pentose sugar in RNA nucleotides is ___.",
+          "answers": [
+            "ribose"
+          ],
+          "explain": "RNA stands for ribonucleic acid, named after ribose. DNA has deoxyribose instead, which has one fewer oxygen atom.",
+          "explainTr": "RNA, ribonucleic acid demektir; adını ribose şekerinden alır. DNA'daki şeker ise deoxyribose'dur ve ribose'dan bir oxygen atomu eksiktir."
+        },
+        {
+          "id": "bio-a1-2-05",
+          "type": "tf",
+          "q": "The two strands of a DNA double helix are antiparallel: they run in opposite directions.",
+          "answer": true,
+          "explain": "One strand runs 5′ to 3′ and its partner runs 3′ to 5′. Only in this arrangement can the complementary bases line up and form hydrogen bonds.",
+          "explainTr": "Bir zincir 5′→3′ yönünde, karşısındaki zincir 3′→5′ yönünde uzanır; buna antiparallel denir. Complementary base'ler ancak bu düzende karşı karşıya gelip hydrogen bond kurabilir."
+        },
+        {
+          "id": "bio-a1-2-06",
+          "type": "match",
+          "q": "Match each part of DNA or RNA to its description.",
+          "pairs": [
+            [
+              "Nucleotide",
+              "Monomer of nucleic acids"
+            ],
+            [
+              "Deoxyribose",
+              "Pentose sugar found in DNA"
+            ],
+            [
+              "Uracil",
+              "Base that replaces thymine in RNA"
+            ],
+            [
+              "Hydrogen bonds",
+              "Hold complementary base pairs together"
+            ],
+            [
+              "Sugar–phosphate backbone",
+              "Chain held together by covalent bonds"
+            ]
+          ],
+          "explain": "Strong covalent bonds link sugars and phosphates along each strand. Weaker hydrogen bonds between bases hold the two strands together, so the strands can be separated for copying.",
+          "explainTr": "Her zincirde şeker ve phosphate'ler güçlü covalent bond'larla bağlanır (sugar–phosphate backbone). İki zinciri ise base'ler arasındaki daha zayıf hydrogen bond'lar tutar; kopyalama sırasında bu bağlar ayrılabilir."
+        },
+        {
+          "id": "bio-a1-2-07",
+          "type": "mcq",
+          "q": "In a sample of double-stranded DNA, 30% of the bases are adenine. What percentage of the bases are guanine?",
+          "choices": [
+            "30%",
+            "40%",
+            "70%",
+            "20%"
+          ],
+          "answer": 3,
+          "explain": "A pairs with T, so thymine is also 30%, making 60% together. The remaining 40% is shared equally between G and C, so guanine is 20%.",
+          "explainTr": "A, T ile eşleştiği için thymine de %30'dur; ikisi birlikte %60 eder. Kalan %40, G ve C arasında eşit paylaşılır; yani guanine %20'dir (complementary base pairing)."
+        },
+        {
+          "id": "bio-a1-2-08",
+          "type": "match",
+          "q": "Match each term or scientist to the correct description.",
+          "pairs": [
+            [
+              "Purines",
+              "Adenine and guanine (two rings)"
+            ],
+            [
+              "Pyrimidines",
+              "Cytosine, thymine and uracil (one ring)"
+            ],
+            [
+              "Nucleosome",
+              "DNA wrapped around eight histone proteins"
+            ],
+            [
+              "Hershey and Chase",
+              "Showed that DNA is the genetic material"
+            ],
+            [
+              "Chargaff",
+              "Found equal amounts of A and T, and of G and C"
+            ]
+          ],
+          "explain": "A purine always pairs with a pyrimidine, which keeps the helix the same width. Chargaff's data pointed to base pairing; Hershey and Chase's virus experiment pointed to DNA, not protein, as the genetic material.",
+          "explainTr": "Bir purine her zaman bir pyrimidine ile eşleşir; böylece helix'in genişliği sabit kalır. Chargaff'ın verileri base pairing'e, Hershey ve Chase'in virüs deneyi ise genetik maddenin protein değil DNA olduğuna işaret etti.",
+          "hl": true
+        }
+      ]
+    },
+    {
+      "id": "bio-b1-1",
+      "name": "B1.1 Carbohydrates and lipids",
+      "items": [
+        {
+          "id": "bio-b1-1-01",
+          "type": "mcq",
+          "q": "Which type of reaction joins two monosaccharides to form a disaccharide?",
+          "choices": [
+            "Hydrolysis",
+            "Condensation",
+            "Oxidation",
+            "Phosphorylation"
+          ],
+          "answer": 1,
+          "explain": "In a condensation reaction two molecules are joined and one molecule of water is released. Hydrolysis is the reverse: water is used to split the bond.",
+          "explainTr": "Condensation tepkimesinde iki molekül birleşir ve bir su molekülü açığa çıkar. Hydrolysis bunun tersidir: bağ, su kullanılarak koparılır."
+        },
+        {
+          "id": "bio-b1-1-02",
+          "type": "cloze",
+          "q": "The covalent bond that links two glucose molecules in maltose is called a ___ bond.",
+          "answers": [
+            "glycosidic",
+            "glycosidic bond",
+            "1,4-glycosidic",
+            "1-4 glycosidic"
+          ],
+          "explain": "A glycosidic bond forms between two sugar units when a condensation reaction removes water. Long chains of these bonds build polysaccharides.",
+          "explainTr": "Glycosidic bond, iki şeker birimi arasında condensation tepkimesiyle (su çıkarak) oluşur. Bu bağların uzun zincirleri polysaccharide'leri oluşturur."
+        },
+        {
+          "id": "bio-b1-1-03",
+          "type": "mcq",
+          "q": "Which polysaccharide gives plant cell walls their strength?",
+          "choices": [
+            "Starch",
+            "Glycogen",
+            "Cellulose",
+            "Amylose"
+          ],
+          "answer": 2,
+          "explain": "Cellulose chains are straight and lie side by side, linked by hydrogen bonds into strong microfibrils. Starch and glycogen are energy stores, not structural molecules.",
+          "explainTr": "Cellulose zincirleri düzdür, yan yana dizilir ve hydrogen bond'larla güçlü microfibril'ler oluşturur. Starch ve glycogen ise yapı maddesi değil, enerji deposudur."
+        },
+        {
+          "id": "bio-b1-1-04",
+          "type": "tf",
+          "q": "Cellulose is built from alpha-glucose monomers.",
+          "answer": false,
+          "explain": "Cellulose is made of beta-glucose; every second monomer is flipped, giving straight chains. Alpha-glucose forms starch and glycogen, which coil or branch.",
+          "explainTr": "Cellulose, beta-glucose'dan yapılır; her ikinci monomer ters döndüğü için zincir düz olur. Alpha-glucose ise kıvrılan veya dallanan starch ve glycogen'i oluşturur."
+        },
+        {
+          "id": "bio-b1-1-05",
+          "type": "cloze",
+          "q": "A triglyceride is made from one glycerol molecule and three ___.",
+          "answers": [
+            "fatty acids",
+            "fatty acid"
+          ],
+          "explain": "Each of glycerol's three –OH groups joins to one fatty acid by a condensation reaction. This forms three ester bonds and releases three water molecules.",
+          "explainTr": "Glycerol'ün üç –OH grubunun her biri, condensation tepkimesiyle bir fatty acid'e bağlanır. Böylece üç ester bond oluşur ve üç su molekülü açığa çıkar."
+        },
+        {
+          "id": "bio-b1-1-06",
+          "type": "match",
+          "q": "Match each polysaccharide to its structure.",
+          "pairs": [
+            [
+              "Amylose",
+              "Unbranched chain of α-glucose in starch"
+            ],
+            [
+              "Amylopectin",
+              "Branched chain of α-glucose in starch"
+            ],
+            [
+              "Glycogen",
+              "Highly branched α-glucose store in animals"
+            ],
+            [
+              "Cellulose",
+              "Straight unbranched chains of β-glucose"
+            ]
+          ],
+          "explain": "Branching gives many ends where glucose can be added or removed quickly, which suits energy storage. Straight β-glucose chains pack into fibres, which suits support.",
+          "explainTr": "Dallanma, glucose'un hızlıca eklenip çıkarılabileceği çok sayıda uç sağlar; bu enerji depolamaya uygundur. Düz β-glucose zincirleri ise lif oluşturur; bu da destek görevine uygundur."
+        },
+        {
+          "id": "bio-b1-1-07",
+          "type": "mcq",
+          "q": "Why are triglycerides better than glycogen for long-term energy storage in animals?",
+          "choices": [
+            "They dissolve in water, so they are easy to transport",
+            "They can be broken down faster than glycogen",
+            "They are polar, so they bind a lot of water",
+            "They store about twice as much energy per gram"
+          ],
+          "answer": 3,
+          "explain": "Lipids hold roughly twice the energy per gram of carbohydrates and, being hydrophobic, are stored without water. An energy reserve stored as fat therefore adds much less body mass.",
+          "explainTr": "Lipid'ler gram başına carbohydrate'lerin yaklaşık iki katı enerji depolar ve hydrophobic oldukları için su tutmadan saklanır. Bu yüzden yağ olarak depolanan enerji vücuda çok daha az kütle ekler."
+        },
+        {
+          "id": "bio-b1-1-08",
+          "type": "match",
+          "q": "Match each lipid term to its description.",
+          "pairs": [
+            [
+              "Phospholipid",
+              "Glycerol, two fatty acids and a phosphate group"
+            ],
+            [
+              "Steroid",
+              "Four fused carbon rings"
+            ],
+            [
+              "Saturated fatty acid",
+              "Only single bonds between carbon atoms"
+            ],
+            [
+              "Unsaturated fatty acid",
+              "One or more C=C double bonds"
+            ],
+            [
+              "Adipose tissue",
+              "Stores triglycerides and insulates the body"
+            ]
+          ],
+          "explain": "Cis double bonds bend unsaturated fatty acids, so they pack loosely and are usually liquid (oils). Saturated chains are straight, pack tightly and usually form solid fats.",
+          "explainTr": "Cis double bond'lar unsaturated fatty acid'leri büker; bu yüzden gevşek dizilirler ve genelde sıvıdır (oil). Saturated zincirler düzdür, sıkı dizilir ve genelde katı yağ oluşturur."
+        }
+      ]
+    },
+    {
+      "id": "bio-b1-2",
+      "name": "B1.2 Proteins",
+      "items": [
+        {
+          "id": "bio-b1-2-01",
+          "type": "mcq",
+          "q": "Which bond joins one amino acid to the next in a polypeptide chain?",
+          "choices": [
+            "Glycosidic bond",
+            "Ester bond",
+            "Phosphodiester bond",
+            "Peptide bond"
+          ],
+          "answer": 3,
+          "explain": "A condensation reaction between the carboxyl group of one amino acid and the amine group of the next forms a peptide bond and releases water.",
+          "explainTr": "Bir amino acid'in carboxyl grubu ile sonrakinin amine grubu arasındaki condensation tepkimesi peptide bond oluşturur ve su açığa çıkar."
+        },
+        {
+          "id": "bio-b1-2-02",
+          "type": "cloze",
+          "q": "The genetic code specifies ___ different amino acids for building polypeptides.",
+          "answers": [
+            "20",
+            "twenty"
+          ],
+          "explain": "Because any of the 20 amino acids can occupy each position in a chain, an enormous variety of different polypeptides is possible.",
+          "explainTr": "Zincirdeki her konuma 20 amino acid'den herhangi biri gelebildiği için çok büyük sayıda farklı polypeptide oluşabilir."
+        },
+        {
+          "id": "bio-b1-2-03",
+          "type": "mcq",
+          "q": "Which part of an amino acid is different in each of the 20 types?",
+          "choices": [
+            "The R-group (side chain)",
+            "The amine group",
+            "The carboxyl group",
+            "The central carbon atom"
+          ],
+          "answer": 0,
+          "explain": "All amino acids share the same amine group, carboxyl group and central carbon. Only the R-group varies, and its properties (such as polar or non-polar) decide how the protein folds.",
+          "explainTr": "Bütün amino acid'lerde amine grubu, carboxyl grubu ve merkez karbon aynıdır. Yalnızca R-group değişir; onun özellikleri (polar ya da non-polar gibi) proteinin nasıl katlanacağını belirler."
+        },
+        {
+          "id": "bio-b1-2-04",
+          "type": "cloze",
+          "q": "Amino acids that the body cannot synthesize and must obtain from food are called ___ amino acids.",
+          "answers": [
+            "essential"
+          ],
+          "explain": "Non-essential amino acids can be made in the body from other amino acids. Essential ones cannot be made, so a diet lacking them limits protein synthesis.",
+          "explainTr": "Non-essential amino acid'ler vücutta başka amino acid'lerden üretilebilir. Essential olanlar üretilemez; besinle alınmazlarsa protein sentezi kısıtlanır."
+        },
+        {
+          "id": "bio-b1-2-05",
+          "type": "tf",
+          "q": "Denaturation of a protein breaks the peptide bonds between its amino acids.",
+          "answer": false,
+          "explain": "Heat or extreme pH breaks the weaker interactions that hold the 3D shape, so the protein unfolds. The peptide bonds stay intact, so the amino acid sequence is unchanged.",
+          "explainTr": "Isı veya aşırı pH, 3D şekli tutan zayıf etkileşimleri bozar ve protein açılır (denaturation). Peptide bond'lar kırılmaz; yani amino acid dizisi aynı kalır."
+        },
+        {
+          "id": "bio-b1-2-06",
+          "type": "order",
+          "q": "Put the levels of protein structure in order, from primary to quaternary.",
+          "items": [
+            "Amino acids joined in a specific sequence",
+            "Chain forms α-helices and β-pleated sheets",
+            "Polypeptide folds into its overall 3D shape",
+            "Two or more polypeptides join together"
+          ],
+          "explain": "Each level depends on the one before: the amino acid sequence determines how the chain coils and folds, and folded polypeptides can then combine into one working protein.",
+          "explainTr": "Her düzey bir öncekine bağlıdır: amino acid dizisi (primary structure) zincirin nasıl kıvrılıp katlanacağını belirler. Katlanmış polypeptide'ler de birleşerek çalışan tek bir protein oluşturabilir (quaternary structure).",
+          "hl": true
+        },
+        {
+          "id": "bio-b1-2-07",
+          "type": "match",
+          "q": "Match each term to its description.",
+          "pairs": [
+            [
+              "Collagen",
+              "Fibrous protein that gives tensile strength"
+            ],
+            [
+              "Insulin",
+              "Globular protein hormone"
+            ],
+            [
+              "Haemoglobin",
+              "Conjugated protein that carries oxygen"
+            ],
+            [
+              "Disulfide bond",
+              "Covalent bond between two cysteine R-groups"
+            ],
+            [
+              "Dipeptide",
+              "Two amino acids joined by a peptide bond"
+            ]
+          ],
+          "explain": "Shape fits function: collagen's long, rope-like fibres resist pulling, while compact globular proteins such as insulin are soluble. Haemoglobin is conjugated because it contains non-protein haem groups.",
+          "explainTr": "Şekil görevi belirler: collagen'in uzun, halat gibi lifleri çekmeye dayanır; insulin gibi globular proteinler ise sıkı katlanmış, yuvarlak yapılıdır ve suda çözünür. Haemoglobin, protein olmayan haem grupları içerdiği için conjugated protein'dir."
+        },
+        {
+          "id": "bio-b1-2-08",
+          "type": "mcq",
+          "q": "Which interaction holds α-helices and β-pleated sheets in shape?",
+          "choices": [
+            "Disulfide bonds between cysteine R-groups",
+            "Hydrogen bonds between C=O and N–H groups of the backbone",
+            "Ionic bonds between charged R-groups",
+            "Hydrophobic interactions between non-polar R-groups"
+          ],
+          "answer": 1,
+          "explain": "Secondary structure comes from regular hydrogen bonding along the polypeptide backbone, not from R-groups. R-group interactions come into play in tertiary structure.",
+          "explainTr": "Secondary structure, polypeptide omurgası boyunca düzenli hydrogen bond'lardan oluşur; R-group'lar burada rol oynamaz. R-group etkileşimleri tertiary structure'da devreye girer.",
+          "hl": true
+        }
+      ]
+    },
+    {
+      "id": "bio-a2-2",
+      "name": "A2.2 Cell structure",
+      "items": [
+        {
+          "id": "bio-a2-2-01",
+          "type": "mcq",
+          "q": "Which structure is found in every living cell, both prokaryotic and eukaryotic?",
+          "choices": [
+            "Plasma membrane",
+            "Nucleus",
+            "Mitochondrion",
+            "Cell wall"
+          ],
+          "answer": 0,
+          "explain": "All cells need a plasma membrane to separate the cytoplasm from the surroundings and control what enters and leaves. Nuclei and mitochondria occur only in eukaryotes.",
+          "explainTr": "Her hücrenin, cytoplasm'ı dış ortamdan ayıran ve giriş çıkışı kontrol eden bir plasma membrane'e ihtiyacı vardır. Nucleus ve mitochondria yalnızca eukaryote hücrelerde bulunur."
+        },
+        {
+          "id": "bio-a2-2-02",
+          "type": "mcq",
+          "q": "Where is the DNA of a prokaryotic cell found?",
+          "choices": [
+            "Inside a nucleus",
+            "In the nucleoid region of the cytoplasm",
+            "Inside mitochondria",
+            "Inside the cell wall"
+          ],
+          "answer": 1,
+          "explain": "Prokaryotes have no nuclear membrane, so their loop of DNA lies free in an area of the cytoplasm called the nucleoid.",
+          "explainTr": "Prokaryote'larda nuclear membrane yoktur; bu yüzden halka şeklindeki DNA, cytoplasm'ın nucleoid denen bölgesinde serbest durur."
+        },
+        {
+          "id": "bio-a2-2-03",
+          "type": "cloze",
+          "q": "Ribosomes in prokaryotic cells are ___, smaller than the 80S ribosomes in eukaryotic cytoplasm.",
+          "answers": [
+            "70S",
+            "70 S",
+            "70"
+          ],
+          "explain": "S is a unit for how fast particles sediment in a centrifuge; smaller ribosomes sediment more slowly. The 70S/80S difference is a key way to tell prokaryotes from eukaryotes.",
+          "explainTr": "S, parçacıkların centrifuge'de ne kadar hızlı çöktüğünü gösteren bir birimdir; küçük ribosome'lar daha yavaş çöker. 70S/80S farkı, prokaryote ile eukaryote'u ayırt etmenin temel yollarından biridir."
+        },
+        {
+          "id": "bio-a2-2-04",
+          "type": "tf",
+          "q": "Mature human red blood cells have no nucleus.",
+          "answer": true,
+          "explain": "They lose the nucleus as they mature, which leaves more room for haemoglobin. They are an example of atypical cell structure in eukaryotes.",
+          "explainTr": "Olgunlaşırken nucleus'larını kaybederler; böylece haemoglobin için daha çok yer kalır. Bu hücreler, eukaryote'lardaki atypical cell structure örneğidir."
+        },
+        {
+          "id": "bio-a2-2-05",
+          "type": "match",
+          "q": "Match each type of cell to a feature that identifies it.",
+          "pairs": [
+            [
+              "Plant cell",
+              "Cellulose cell wall and chloroplasts"
+            ],
+            [
+              "Animal cell",
+              "No cell wall; has centrioles"
+            ],
+            [
+              "Fungal cell",
+              "Cell wall made of chitin"
+            ],
+            [
+              "Prokaryotic cell",
+              "No nucleus; 70S ribosomes"
+            ]
+          ],
+          "explain": "Plants, animals and fungi are all eukaryotes but differ in cell walls, plastids, vacuoles and centrioles. Prokaryotes lack a nucleus and membrane-bound organelles altogether.",
+          "explainTr": "Bitki, hayvan ve mantar hücrelerinin hepsi eukaryote'tur; ama cell wall, plastid, vacuole ve centriole bakımından farklıdır. Prokaryote'larda ise nucleus ve zarla çevrili organelle hiç yoktur."
+        },
+        {
+          "id": "bio-a2-2-06",
+          "type": "mcq",
+          "q": "A cell is 60 μm long. In a drawing it is 30 mm long. What is the magnification of the drawing?",
+          "choices": [
+            "×50",
+            "×0.5",
+            "×500",
+            "×2000"
+          ],
+          "answer": 2,
+          "explain": "Magnification = image size ÷ actual size, with both in the same units. 30 mm = 30 000 μm, and 30 000 ÷ 60 = 500.",
+          "explainTr": "Magnification = görüntü boyutu ÷ gerçek boyut; ikisi aynı birimde olmalıdır. 30 mm = 30 000 μm ve 30 000 ÷ 60 = 500."
+        },
+        {
+          "id": "bio-a2-2-07",
+          "type": "match",
+          "q": "Match each microscopy term to its description.",
+          "pairs": [
+            [
+              "Magnification",
+              "Image size divided by actual size"
+            ],
+            [
+              "Resolution",
+              "Ability to see two close points as separate"
+            ],
+            [
+              "Light microscope",
+              "Can show living cells in natural colour"
+            ],
+            [
+              "Electron microscope",
+              "Uses a beam of electrons; very high resolution"
+            ]
+          ],
+          "explain": "Electrons have a much shorter wavelength than light, so an electron microscope can separate much smaller details, such as ribosomes and membranes.",
+          "explainTr": "Electron'ların dalga boyu ışığınkinden çok daha kısadır; bu yüzden electron microscope çok daha küçük ayrıntıları (ribosome, membrane gibi) ayırt edebilir. Buna yüksek resolution denir."
+        },
+        {
+          "id": "bio-a2-2-08",
+          "type": "cloze",
+          "q": "The theory that mitochondria and chloroplasts evolved from prokaryotes taken in by a larger cell is the ___ theory.",
+          "answers": [
+            "endosymbiotic",
+            "endosymbiosis",
+            "endosymbiont"
+          ],
+          "explain": "Evidence: mitochondria and chloroplasts have a double membrane, their own circular DNA and 70S ribosomes, and they divide by binary fission like bacteria.",
+          "explainTr": "Kanıtlar: mitochondria ve chloroplast'ların çift zarı, kendi halkasal DNA'sı ve 70S ribosome'ları vardır; ayrıca bakteriler gibi binary fission ile bölünürler. Bu görüşe endosymbiotic theory denir.",
+          "hl": true
+        }
+      ]
+    },
+    {
+      "id": "bio-b2-1",
+      "name": "B2.1 Membranes and membrane transport",
+      "items": [
+        {
+          "id": "bio-b2-1-01",
+          "type": "mcq",
+          "q": "Which molecules form the bilayer that is the basic structure of all cell membranes?",
+          "choices": [
+            "Triglycerides",
+            "Phospholipids",
+            "Cholesterol molecules",
+            "Glycoproteins"
+          ],
+          "answer": 1,
+          "explain": "In water, phospholipids arrange themselves into two layers: hydrophilic phosphate heads face the water and hydrophobic fatty acid tails face inward.",
+          "explainTr": "Suda phospholipid'ler kendiliğinden iki tabaka oluşturur: hydrophilic phosphate başları suya, hydrophobic fatty acid kuyrukları ise içe bakar."
+        },
+        {
+          "id": "bio-b2-1-02",
+          "type": "cloze",
+          "q": "Molecules such as phospholipids, which have both a hydrophilic part and a hydrophobic part, are described as ___.",
+          "answers": [
+            "amphipathic"
+          ],
+          "explain": "Because one end is attracted to water and the other is not, amphipathic phospholipids naturally form bilayers in water.",
+          "explainTr": "Bir uç suyu çeker, diğeri çekmez; bu yüzden amphipathic olan phospholipid'ler suda kendiliğinden bilayer oluşturur."
+        },
+        {
+          "id": "bio-b2-1-03",
+          "type": "mcq",
+          "q": "Which process moves a substance across a membrane against its concentration gradient, using energy from ATP?",
+          "choices": [
+            "Simple diffusion",
+            "Facilitated diffusion",
+            "Osmosis",
+            "Active transport"
+          ],
+          "answer": 3,
+          "explain": "Moving particles from low to high concentration needs energy, so pump proteins use ATP. Diffusion and osmosis are passive and only go down a gradient.",
+          "explainTr": "Parçacıkları düşük konsantrasyondan yükseğe taşımak enerji ister; bu yüzden pump protein'ler ATP kullanır (active transport). Diffusion ve osmosis pasiftir, yalnızca gradient yönünde olur."
+        },
+        {
+          "id": "bio-b2-1-04",
+          "type": "tf",
+          "q": "Facilitated diffusion uses energy from ATP.",
+          "answer": false,
+          "explain": "Facilitated diffusion is passive: particles move down their concentration gradient through channel proteins. Only active transport uses ATP.",
+          "explainTr": "Facilitated diffusion pasiftir: parçacıklar channel protein'lerden geçerek concentration gradient yönünde hareket eder. ATP'yi yalnızca active transport kullanır."
+        },
+        {
+          "id": "bio-b2-1-05",
+          "type": "cloze",
+          "q": "Channel proteins that let water move rapidly across a membrane are called ___.",
+          "answers": [
+            "aquaporins",
+            "aquaporin"
+          ],
+          "explain": "Water is polar, so it crosses the hydrophobic core of the bilayer only slowly. Aquaporins give it a hydrophilic channel, which makes osmosis much faster.",
+          "explainTr": "Su polar olduğu için bilayer'ın hydrophobic iç kısmından yavaş geçer. Aquaporin'ler suya hydrophilic bir kanal sağlar ve osmosis'i çok hızlandırır."
+        },
+        {
+          "id": "bio-b2-1-06",
+          "type": "match",
+          "q": "Match each type of membrane transport to its description.",
+          "pairs": [
+            [
+              "Simple diffusion",
+              "Particles pass between phospholipids"
+            ],
+            [
+              "Facilitated diffusion",
+              "Passive movement of ions through channel proteins"
+            ],
+            [
+              "Active transport",
+              "Pump proteins use ATP"
+            ],
+            [
+              "Osmosis",
+              "Net movement of water across a membrane"
+            ],
+            [
+              "Endocytosis",
+              "Membrane folds inward to form a vesicle"
+            ]
+          ],
+          "explain": "Small non-polar molecules can slip between phospholipids, but ions and polar molecules need proteins. Very large particles are moved in vesicles instead.",
+          "explainTr": "Küçük non-polar moleküller phospholipid'lerin arasından geçebilir; ion'lar ve polar moleküller ise protein'lere ihtiyaç duyar. Çok büyük parçacıklar vesicle içinde taşınır (endocytosis)."
+        },
+        {
+          "id": "bio-b2-1-07",
+          "type": "mcq",
+          "q": "What is the role of cholesterol in animal cell membranes?",
+          "choices": [
+            "It regulates membrane fluidity",
+            "It forms channels for ions",
+            "It supplies energy for active transport",
+            "It acts as a receptor for hormones"
+          ],
+          "answer": 0,
+          "explain": "Cholesterol sits between phospholipids. It limits their movement at high temperatures and stops them packing tightly at low temperatures, keeping fluidity stable.",
+          "explainTr": "Cholesterol, phospholipid'lerin arasına yerleşir. Yüksek sıcaklıkta hareketlerini kısıtlar, düşük sıcaklıkta sıkı dizilmelerini engeller; böylece membrane fluidity dengede kalır.",
+          "hl": true
+        },
+        {
+          "id": "bio-b2-1-08",
+          "type": "order",
+          "q": "Put the steps of one cycle of the sodium–potassium pump in order.",
+          "items": [
+            "Three Na⁺ bind to the pump from inside the cell",
+            "ATP transfers a phosphate group to the pump",
+            "Pump changes shape and releases Na⁺ outside",
+            "Two K⁺ bind to the pump from outside the cell",
+            "Phosphate group is released from the pump",
+            "Pump returns to original shape; K⁺ released inside"
+          ],
+          "explain": "Energy from ATP changes the pump's shape, so each cycle moves 3 Na⁺ out and 2 K⁺ in, both against their concentration gradients.",
+          "explainTr": "ATP'den gelen enerji pump'ın şeklini değiştirir. Her döngüde 3 Na⁺ dışarı, 2 K⁺ içeri taşınır; ikisi de concentration gradient'e karşıdır (sodium–potassium pump).",
+          "hl": true
+        }
+      ]
+    },
+    {
+      "id": "bio-b2-2",
+      "name": "B2.2 Organelles and compartmentalization",
+      "items": [
+        {
+          "id": "bio-b2-2-01",
+          "type": "mcq",
+          "q": "Which organelle makes most of the ATP in a eukaryotic cell by aerobic respiration?",
+          "choices": [
+            "Chloroplast",
+            "Golgi apparatus",
+            "Lysosome",
+            "Mitochondrion"
+          ],
+          "answer": 3,
+          "explain": "The Krebs cycle and the electron transport chain are located in the mitochondrion, and these stages release most of the energy from glucose.",
+          "explainTr": "Krebs cycle ve electron transport chain mitochondrion'da gerçekleşir; glucose'daki enerjinin çoğu bu aşamalarda açığa çıkar."
+        },
+        {
+          "id": "bio-b2-2-02",
+          "type": "cloze",
+          "q": "Organelles that contain digestive (hydrolytic) enzymes inside a membrane are called ___.",
+          "answers": [
+            "lysosomes",
+            "lysosome"
+          ],
+          "explain": "Keeping these enzymes inside a membrane protects the rest of the cell from being digested. This is one benefit of compartmentalization.",
+          "explainTr": "Bu enzimlerin bir zar içinde tutulması, hücrenin geri kalanını sindirilmekten korur (lysosome). Bu, compartmentalization'ın faydalarından biridir."
+        },
+        {
+          "id": "bio-b2-2-03",
+          "type": "mcq",
+          "q": "What is the main function of the Golgi apparatus?",
+          "choices": [
+            "Synthesizing polypeptides from mRNA",
+            "Processing and packaging proteins into vesicles",
+            "Producing ATP",
+            "Storing the cell's DNA"
+          ],
+          "answer": 1,
+          "explain": "Proteins arriving from the rough ER are modified in the Golgi, then sorted into vesicles for secretion or for delivery to other parts of the cell.",
+          "explainTr": "Rough ER'den gelen proteinler Golgi apparatus'ta değiştirilir, sonra salgılanmak ya da hücrenin başka bölümlerine gönderilmek üzere vesicle'lara paketlenir."
+        },
+        {
+          "id": "bio-b2-2-04",
+          "type": "tf",
+          "q": "Mitochondria and chloroplasts are both surrounded by a double membrane.",
+          "answer": true,
+          "explain": "Each has an outer and an inner membrane. Membranes create small compartments inside the organelle, in which substances such as protons and enzymes can be concentrated.",
+          "explainTr": "İkisinin de bir dış ve bir iç zarı vardır (double membrane). Zarlar organelle'in içinde küçük bölmeler oluşturur; proton ve enzim gibi maddeler bu bölmelerde yoğunlaşabilir."
+        },
+        {
+          "id": "bio-b2-2-05",
+          "type": "cloze",
+          "q": "The fluid-filled space inside the inner membrane of a mitochondrion is called the ___.",
+          "answers": [
+            "matrix",
+            "mitochondrial matrix"
+          ],
+          "explain": "The matrix contains the enzymes for the link reaction and the Krebs cycle, kept concentrated in a small volume.",
+          "explainTr": "Matrix, link reaction ve Krebs cycle enzimlerini içerir; bu enzimler küçük bir hacimde yoğun olarak tutulur."
+        },
+        {
+          "id": "bio-b2-2-06",
+          "type": "match",
+          "q": "Match each structure to its description.",
+          "pairs": [
+            [
+              "Cristae",
+              "Inner mitochondrial membrane folds; large surface area"
+            ],
+            [
+              "Thylakoid",
+              "Membrane sac that holds chlorophyll"
+            ],
+            [
+              "Nuclear pore",
+              "Lets mRNA leave the nucleus"
+            ],
+            [
+              "Free ribosome",
+              "Makes proteins used in the cytoplasm"
+            ],
+            [
+              "Transport vesicle",
+              "Carries materials between organelles"
+            ]
+          ],
+          "explain": "Structure fits function: folded or stacked membranes give more area for membrane-bound reactions, while pores and vesicles move molecules between compartments.",
+          "explainTr": "Yapı göreve uygundur: katlanmış ya da üst üste dizilmiş zarlar, zara bağlı tepkimeler için daha çok yüzey sağlar. Pore'lar ve vesicle'lar ise molekülleri bölmeler arasında taşır.",
+          "hl": true
+        },
+        {
+          "id": "bio-b2-2-07",
+          "type": "mcq",
+          "q": "What is an advantage of having the nucleus separated from the cytoplasm in eukaryotic cells?",
+          "choices": [
+            "Translation can begin before transcription has finished",
+            "DNA replication no longer needs enzymes",
+            "mRNA can be modified before it reaches the ribosomes",
+            "Ribosomes can read the DNA directly"
+          ],
+          "answer": 2,
+          "explain": "The nuclear membrane keeps transcription apart from translation. This gives time for post-transcriptional modification of mRNA before ribosomes translate it.",
+          "explainTr": "Nuclear membrane, transcription ile translation'ı birbirinden ayırır. Böylece mRNA, ribosome'lara ulaşmadan önce düzenlenebilir (post-transcriptional modification)."
+        },
+        {
+          "id": "bio-b2-2-08",
+          "type": "order",
+          "q": "Put the steps in the secretion of a protein in order.",
+          "items": [
+            "Ribosome on the rough ER synthesizes the polypeptide",
+            "Vesicle carries the protein from the rough ER",
+            "Golgi apparatus modifies the protein",
+            "Secretory vesicle moves to the plasma membrane",
+            "Vesicle fuses with the membrane (exocytosis)"
+          ],
+          "explain": "Proteins for export stay inside membranes the whole way: made at the rough ER, processed in the Golgi, then released when a vesicle fuses with the plasma membrane.",
+          "explainTr": "Dışarı salgılanacak proteinler yol boyunca hep zar içinde kalır: rough ER'de yapılır, Golgi apparatus'ta işlenir ve vesicle plasma membrane ile birleşince dışarı verilir (exocytosis)."
+        }
+      ]
+    },
+    {
+      "id": "bio-c1-1",
+      "name": "C1.1 Enzymes and metabolism",
+      "items": [
+        {
+          "id": "bio-c1-1-01",
+          "type": "mcq",
+          "q": "What is the name of the region of an enzyme where the substrate binds?",
+          "choices": [
+            "Allosteric site",
+            "Receptor site",
+            "Active site",
+            "Antigen-binding site"
+          ],
+          "answer": 2,
+          "explain": "The active site has a shape and chemical properties that fit one specific substrate, which is why enzymes are specific to their substrates.",
+          "explainTr": "Active site'ın şekli ve kimyasal özellikleri belirli bir substrate'e uyar. Bu yüzden enzimler kendi substrate'lerine özgüdür (specificity)."
+        },
+        {
+          "id": "bio-c1-1-02",
+          "type": "cloze",
+          "q": "Enzymes speed up reactions by lowering the ___ energy.",
+          "answers": [
+            "activation"
+          ],
+          "explain": "Activation energy is the energy needed to start a reaction. With a lower barrier, more substrate molecules have enough energy to react, so the rate rises.",
+          "explainTr": "Activation energy, bir tepkimeyi başlatmak için gereken enerjidir. Bu engel düşünce daha çok substrate molekülü tepkimeye girecek enerjiye sahip olur ve hız artar."
+        },
+        {
+          "id": "bio-c1-1-03",
+          "type": "tf",
+          "q": "An enzyme is used up in the reaction that it catalyses.",
+          "answer": false,
+          "explain": "The enzyme is unchanged at the end of the reaction and its active site is free again, so one enzyme molecule can be used many times.",
+          "explainTr": "Enzim tepkime sonunda değişmeden kalır ve active site yeniden boşalır. Bu yüzden tek bir enzim molekülü defalarca kullanılabilir."
+        },
+        {
+          "id": "bio-c1-1-04",
+          "type": "order",
+          "q": "Put the steps of enzyme catalysis in order.",
+          "items": [
+            "Substrate collides with the active site",
+            "Enzyme–substrate complex forms",
+            "Substrate is converted into product",
+            "Product leaves the active site",
+            "Enzyme is free to bind another substrate"
+          ],
+          "explain": "Catalysis needs a successful collision between substrate and active site. After the products leave, the unchanged enzyme can repeat the cycle.",
+          "explainTr": "Kataliz için substrate'in active site ile başarılı bir şekilde çarpışması gerekir. Product ayrıldıktan sonra değişmemiş enzim aynı döngüyü tekrarlayabilir."
+        },
+        {
+          "id": "bio-c1-1-05",
+          "type": "mcq",
+          "q": "Why does the rate of an enzyme-catalysed reaction rise as temperature increases towards the optimum?",
+          "choices": [
+            "Molecules move faster, so substrate and active site collide more often",
+            "The enzyme starts to denature",
+            "The activation energy of the reaction increases",
+            "More enzyme molecules are produced"
+          ],
+          "answer": 0,
+          "explain": "Higher temperature gives molecules more kinetic energy, so enzyme–substrate collisions are more frequent. Above the optimum, the enzyme denatures and the rate falls.",
+          "explainTr": "Sıcaklık arttıkça moleküllerin kinetic energy'si artar ve enzim–substrate çarpışmaları sıklaşır. Optimum sıcaklığın üstünde ise enzim denature olur ve hız düşer."
+        },
+        {
+          "id": "bio-c1-1-06",
+          "type": "cloze",
+          "q": "In the ___ model of enzyme action, the active site and the substrate change shape slightly as they bind.",
+          "answers": [
+            "induced-fit",
+            "induced fit"
+          ],
+          "explain": "The active site is not a rigid lock. It moulds around the substrate on binding, which strains the substrate's bonds and helps the reaction happen.",
+          "explainTr": "Active site katı bir kilit değildir. Bağlanma sırasında substrate'in çevresine göre şekil alır (induced-fit); bu, substrate'in bağlarını zorlar ve tepkimeyi kolaylaştırır."
+        },
+        {
+          "id": "bio-c1-1-07",
+          "type": "match",
+          "q": "Match each term to its description.",
+          "pairs": [
+            [
+              "Anabolism",
+              "Builds large molecules from smaller ones"
+            ],
+            [
+              "Catabolism",
+              "Breaks large molecules into smaller ones"
+            ],
+            [
+              "Competitive inhibitor",
+              "Binds to the active site, blocking the substrate"
+            ],
+            [
+              "Non-competitive inhibitor",
+              "Binds to an allosteric site, not the active site"
+            ],
+            [
+              "Denaturation",
+              "Enzyme loses its 3D shape"
+            ]
+          ],
+          "explain": "Anabolic reactions (e.g. condensation) need energy; catabolic reactions (e.g. hydrolysis) release it. Inhibitors differ in where they bind on the enzyme.",
+          "explainTr": "Anabolism tepkimeleri (örneğin condensation) enerji ister; catabolism tepkimeleri (örneğin hydrolysis) enerji açığa çıkarır. Inhibitor'lar ise enzime bağlandıkları yere göre ayrılır.",
+          "hl": true
+        },
+        {
+          "id": "bio-c1-1-08",
+          "type": "mcq",
+          "q": "How can the effect of a competitive inhibitor on an enzyme be reduced?",
+          "choices": [
+            "By lowering the substrate concentration",
+            "By raising the substrate concentration",
+            "By adding more inhibitor",
+            "By heating the enzyme until it denatures"
+          ],
+          "answer": 1,
+          "explain": "The inhibitor and the substrate compete for the same active site. With more substrate, a substrate molecule is more likely than an inhibitor to reach the active site first.",
+          "explainTr": "Competitive inhibitor ve substrate aynı active site için yarışır. Substrate miktarı artınca active site'a önce substrate'in ulaşma olasılığı yükselir ve inhibitor'ın etkisi azalır.",
+          "hl": true
+        }
+      ]
+    },
+    {
+      "id": "bio-c1-2",
+      "name": "C1.2 Cell respiration",
+      "items": [
+        {
+          "id": "bio-c1-2-01",
+          "type": "mcq",
+          "q": "Which molecule carries energy within cells in a form that can be used immediately?",
+          "choices": [
+            "Glucose",
+            "Glycogen",
+            "ATP",
+            "Pyruvate"
+          ],
+          "answer": 2,
+          "explain": "ATP releases a small, usable amount of energy when it is hydrolysed, and it is quickly re-formed. Glucose and glycogen are energy stores that must be respired first.",
+          "explainTr": "ATP, hydrolysis ile küçük ve kullanılabilir miktarda enerji verir, sonra hızla yeniden üretilir. Glucose ve glycogen ise enerji deposudur; önce cell respiration ile işlenmeleri gerekir."
+        },
+        {
+          "id": "bio-c1-2-02",
+          "type": "cloze",
+          "q": "When ATP is hydrolysed, it forms ADP and ___, releasing energy.",
+          "answers": [
+            "phosphate",
+            "inorganic phosphate",
+            "Pi",
+            "phosphate group"
+          ],
+          "explain": "Removing the last phosphate group from ATP releases energy for cell processes. Cell respiration supplies the energy to join ADP and phosphate again.",
+          "explainTr": "ATP'nin son phosphate grubunun ayrılması, hücre işleri için enerji verir. ADP ile phosphate'i yeniden birleştirecek enerjiyi cell respiration sağlar."
+        },
+        {
+          "id": "bio-c1-2-03",
+          "type": "mcq",
+          "q": "Where in the cell does glycolysis take place?",
+          "choices": [
+            "Cytoplasm",
+            "Mitochondrial matrix",
+            "Inner mitochondrial membrane",
+            "Nucleus"
+          ],
+          "answer": 0,
+          "explain": "The enzymes of glycolysis are dissolved in the cytoplasm, and no oxygen or mitochondria are needed. This is why glycolysis also occurs in anaerobic respiration.",
+          "explainTr": "Glycolysis enzimleri cytoplasm'da çözünmüş haldedir; oxygen ya da mitochondria gerekmez. Bu yüzden glycolysis anaerobic respiration'da da gerçekleşir."
+        },
+        {
+          "id": "bio-c1-2-04",
+          "type": "tf",
+          "q": "Anaerobic respiration in human muscle cells produces lactate.",
+          "answer": true,
+          "explain": "Without oxygen, pyruvate is converted to lactate. This regenerates NAD, so glycolysis can keep making a small amount of ATP.",
+          "explainTr": "Oxygen yokken pyruvate, lactate'e dönüştürülür. Böylece NAD yeniden oluşur ve glycolysis az miktarda ATP üretmeye devam edebilir."
+        },
+        {
+          "id": "bio-c1-2-05",
+          "type": "order",
+          "q": "Put the stages of aerobic respiration of glucose in order.",
+          "items": [
+            "Glycolysis",
+            "Link reaction",
+            "Krebs cycle",
+            "Electron transport chain and chemiosmosis"
+          ],
+          "explain": "Glucose is first split to pyruvate, pyruvate becomes acetyl-CoA, the Krebs cycle strips off hydrogen, and that hydrogen finally drives ATP production at the inner membrane.",
+          "explainTr": "Önce glucose pyruvate'a ayrılır (glycolysis), pyruvate acetyl-CoA'ya dönüşür (link reaction), Krebs cycle hydrogen'leri koparır; bu hydrogen'ler en sonda iç zarda ATP üretimini sağlar."
+        },
+        {
+          "id": "bio-c1-2-06",
+          "type": "cloze",
+          "q": "At the end of the electron transport chain in aerobic respiration, electrons are accepted by ___.",
+          "answers": [
+            "oxygen",
+            "O2",
+            "O₂"
+          ],
+          "explain": "Oxygen takes the electrons and combines with protons to form water. Without oxygen, the chain backs up and stops.",
+          "explainTr": "Oxygen electron'ları alır ve proton'larla birleşerek su oluşturur. Oxygen olmazsa electron transport chain tıkanır ve durur."
+        },
+        {
+          "id": "bio-c1-2-07",
+          "type": "match",
+          "q": "Match each molecule to its role in cell respiration.",
+          "pairs": [
+            [
+              "Pyruvate",
+              "Three-carbon product of glycolysis"
+            ],
+            [
+              "Acetyl-CoA",
+              "Delivers a two-carbon group to the Krebs cycle"
+            ],
+            [
+              "Reduced NAD",
+              "Carries hydrogen to the electron transport chain"
+            ],
+            [
+              "ATP synthase",
+              "Makes ATP as protons flow through it"
+            ],
+            [
+              "Oxaloacetate",
+              "Four-carbon compound that accepts the acetyl group"
+            ]
+          ],
+          "explain": "Carbon is passed along as pyruvate and acetyl groups, while the hydrogen that is removed is carried by reduced NAD. The energy of that hydrogen ends up in ATP made by ATP synthase.",
+          "explainTr": "Karbon, pyruvate ve acetyl grupları halinde aktarılır; koparılan hydrogen'i ise reduced NAD taşır. Bu hydrogen'in enerjisi, ATP synthase'ın ürettiği ATP'ye dönüşür.",
+          "hl": true
+        },
+        {
+          "id": "bio-c1-2-08",
+          "type": "mcq",
+          "q": "Into which part of the mitochondrion does the electron transport chain pump protons?",
+          "choices": [
+            "The matrix",
+            "The intermembrane space",
+            "The cytoplasm",
+            "The stroma"
+          ],
+          "answer": 1,
+          "explain": "Protons build up in the narrow intermembrane space, forming a steep gradient. They flow back to the matrix through ATP synthase, which uses this flow to make ATP (chemiosmosis).",
+          "explainTr": "Proton'lar dar intermembrane space'te birikir ve güçlü bir gradient oluşur. ATP synthase'tan geçerek matrix'e geri akarlar; bu akış ATP üretir (chemiosmosis).",
+          "hl": true
+        }
+      ]
+    },
+    {
+      "id": "bio-c1-3",
+      "name": "C1.3 Photosynthesis",
+      "items": [
+        {
+          "id": "bio-c1-3-01",
+          "type": "mcq",
+          "q": "Which two substances are the raw materials for photosynthesis?",
+          "choices": [
+            "Glucose and oxygen",
+            "Carbon dioxide and oxygen",
+            "Water and glucose",
+            "Carbon dioxide and water"
+          ],
+          "answer": 3,
+          "explain": "Light energy is used to join carbon from CO₂ with hydrogen from water to make glucose. Oxygen is released as a by-product.",
+          "explainTr": "Işık enerjisi, CO₂'deki karbonu sudaki hydrogen ile birleştirerek glucose yapmak için kullanılır. Oxygen ise yan ürün olarak açığa çıkar."
+        },
+        {
+          "id": "bio-c1-3-02",
+          "type": "cloze",
+          "q": "The splitting of water molecules using light energy in photosynthesis is called ___.",
+          "answers": [
+            "photolysis",
+            "photolysis of water"
+          ],
+          "explain": "'Photo' means light and 'lysis' means splitting. Photolysis supplies the hydrogen needed to make glucose and releases oxygen as a waste product.",
+          "explainTr": "'Photo' ışık, 'lysis' parçalama demektir. Photolysis, glucose yapmak için gereken hydrogen'i sağlar ve atık ürün olarak oxygen açığa çıkarır."
+        },
+        {
+          "id": "bio-c1-3-03",
+          "type": "tf",
+          "q": "The oxygen released in photosynthesis comes from carbon dioxide.",
+          "answer": false,
+          "explain": "The oxygen comes from water, which is split by photolysis. The carbon from CO₂ ends up in glucose.",
+          "explainTr": "Oxygen, photolysis ile parçalanan sudan gelir. CO₂'deki karbon ise glucose'un yapısına girer."
+        },
+        {
+          "id": "bio-c1-3-04",
+          "type": "mcq",
+          "q": "Which colours of visible light does chlorophyll absorb most strongly?",
+          "choices": [
+            "Green and yellow",
+            "Red and blue",
+            "Green only",
+            "Yellow and orange"
+          ],
+          "answer": 1,
+          "explain": "Chlorophyll absorbs red and blue light and reflects green, which is why leaves look green. Only absorbed light can supply energy for photosynthesis.",
+          "explainTr": "Chlorophyll kırmızı ve mavi ışığı emer, yeşili yansıtır; yapraklar bu yüzden yeşil görünür. Photosynthesis için yalnızca emilen ışık enerji sağlar."
+        },
+        {
+          "id": "bio-c1-3-05",
+          "type": "cloze",
+          "q": "A graph showing the rate of photosynthesis at each wavelength of light is called an ___ spectrum.",
+          "answers": [
+            "action"
+          ],
+          "explain": "An action spectrum shows what the light actually does (the rate), while an absorption spectrum shows how much light the pigments absorb. Their shapes are similar.",
+          "explainTr": "Action spectrum ışığın ne yaptığını (photosynthesis hızını) gösterir; absorption spectrum ise pigmentlerin ne kadar ışık emdiğini gösterir. İki grafiğin şekli birbirine benzer."
+        },
+        {
+          "id": "bio-c1-3-06",
+          "type": "mcq",
+          "q": "At low light intensity, adding more CO₂ does not increase the rate of photosynthesis. Why?",
+          "choices": [
+            "Light is the limiting factor",
+            "CO₂ is the limiting factor",
+            "The enzymes have been denatured",
+            "Oxygen is the limiting factor"
+          ],
+          "answer": 0,
+          "explain": "The rate is set by whichever factor is in shortest supply. When light is scarce, extra CO₂ cannot be used, so the rate stays the same until light increases.",
+          "explainTr": "Hızı, en az bulunan etken belirler (limiting factor). Işık azken fazladan CO₂ kullanılamaz; ışık artana kadar hız aynı kalır."
+        },
+        {
+          "id": "bio-c1-3-07",
+          "type": "match",
+          "q": "Match each structure or molecule to its role in photosynthesis.",
+          "pairs": [
+            [
+              "Thylakoid membrane",
+              "Site of the light-dependent reactions"
+            ],
+            [
+              "Stroma",
+              "Site of the Calvin cycle"
+            ],
+            [
+              "Rubisco",
+              "Enzyme that joins CO₂ to RuBP"
+            ],
+            [
+              "Reduced NADP",
+              "Carries hydrogen to the Calvin cycle"
+            ],
+            [
+              "Photosystem",
+              "Array of pigments that absorbs light energy"
+            ]
+          ],
+          "explain": "The light-dependent reactions in the thylakoids make ATP and reduced NADP. These pass to the stroma, where the Calvin cycle uses them to turn CO₂ into carbohydrate.",
+          "explainTr": "Thylakoid'lerdeki light-dependent reactions, ATP ve reduced NADP üretir. Bunlar stroma'ya geçer; orada Calvin cycle onları kullanarak CO₂'yi carbohydrate'e dönüştürür.",
+          "hl": true
+        },
+        {
+          "id": "bio-c1-3-08",
+          "type": "order",
+          "q": "Put these events of photosynthesis in order, following the path from light energy to glucose.",
+          "items": [
+            "Chlorophyll absorbs light energy",
+            "Light-dependent reactions make ATP and reduced NADP",
+            "Rubisco joins CO₂ to RuBP, forming GP",
+            "GP is reduced to triose phosphate",
+            "Triose phosphate is used to make glucose"
+          ],
+          "explain": "GP (glycerate 3-phosphate) can only be reduced to triose phosphate with ATP and reduced NADP from the light-dependent reactions, so the light stage must supply the Calvin cycle.",
+          "explainTr": "GP (glycerate 3-phosphate), ancak light-dependent reactions'tan gelen ATP ve reduced NADP ile triose phosphate'a indirgenebilir. Yani ışık aşaması Calvin cycle'ı beslemek zorundadır.",
+          "hl": true
+        }
+      ]
+    },
+    {
+      "id": "bio-d1-1",
+      "name": "D1.1 DNA replication",
+      "items": [
+        {
+          "id": "bio-d1-1-01",
+          "type": "mcq",
+          "q": "Which enzyme unwinds the DNA double helix and separates its two strands during replication?",
+          "choices": [
+            "DNA polymerase",
+            "DNA ligase",
+            "Helicase",
+            "Primase"
+          ],
+          "answer": 2,
+          "explain": "Helicase breaks the hydrogen bonds between complementary bases, so each strand is exposed and can act as a template.",
+          "explainTr": "Helicase, complementary base'ler arasındaki hydrogen bond'ları koparır; böylece her zincir açığa çıkar ve template olarak kullanılabilir."
+        },
+        {
+          "id": "bio-d1-1-02",
+          "type": "cloze",
+          "q": "DNA replication is called ___ because each new DNA molecule has one original strand and one new strand.",
+          "answers": [
+            "semi-conservative",
+            "semiconservative",
+            "semi conservative"
+          ],
+          "explain": "Each original strand is kept (conserved) and used as a template for a new partner strand. This is how the base sequence is copied accurately.",
+          "explainTr": "Her eski zincir korunur ve yeni bir eş zincir için template olarak kullanılır; bu yüzden semi-conservative denir. Base dizisi bu sayede doğru kopyalanır."
+        },
+        {
+          "id": "bio-d1-1-03",
+          "type": "mcq",
+          "q": "What is the role of DNA polymerase in replication?",
+          "choices": [
+            "It breaks the hydrogen bonds between the two strands",
+            "It links nucleotides into a new strand, using a template strand",
+            "It copies a gene into mRNA",
+            "It cuts DNA into fragments"
+          ],
+          "answer": 1,
+          "explain": "DNA polymerase moves along a template strand, adding the nucleotide that is complementary to each base and joining it to the growing strand.",
+          "explainTr": "DNA polymerase template zincir boyunca ilerler, her base'in complementary nucleotide'ini ekler ve onu uzayan yeni zincire bağlar."
+        },
+        {
+          "id": "bio-d1-1-04",
+          "type": "tf",
+          "q": "In DNA replication, both strands of the original molecule act as templates.",
+          "answer": true,
+          "explain": "After helicase separates them, each strand guides the building of a new complementary strand. The result is two identical DNA molecules.",
+          "explainTr": "Helicase zincirleri ayırdıktan sonra her biri, yeni bir complementary zincirin yapımına kılavuzluk eder (template). Sonuçta birbirinin aynısı iki DNA molekülü oluşur."
+        },
+        {
+          "id": "bio-d1-1-05",
+          "type": "mcq",
+          "q": "A template DNA strand has the base sequence T A C G. Which bases are added, in the same order, to the new DNA strand?",
+          "choices": [
+            "A T G C",
+            "A U G C",
+            "T A C G",
+            "U A C G"
+          ],
+          "answer": 0,
+          "explain": "Complementary base pairing: A pairs with T, and C pairs with G. Uracil is used only in RNA, never in a new DNA strand.",
+          "explainTr": "Complementary base pairing kuralı: A, T ile; C, G ile eşleşir. Uracil yalnızca RNA'da kullanılır, yeni DNA zincirinde bulunmaz."
+        },
+        {
+          "id": "bio-d1-1-06",
+          "type": "cloze",
+          "q": "Gel ___ is the technique that separates DNA fragments by size using an electric field.",
+          "answers": [
+            "electrophoresis"
+          ],
+          "explain": "DNA is negatively charged, so fragments move towards the positive electrode. Smaller fragments pass through the gel faster and travel further.",
+          "explainTr": "DNA negatif yüklüdür, bu yüzden parçalar pozitif elektroda doğru ilerler. Küçük parçalar jelde daha hızlı hareket eder ve daha uzağa gider (gel electrophoresis)."
+        },
+        {
+          "id": "bio-d1-1-07",
+          "type": "order",
+          "q": "Put the steps of one PCR cycle in order.",
+          "items": [
+            "Heat to about 95 °C: the two DNA strands separate",
+            "Cool to about 55 °C: primers bind to the strands",
+            "Warm to about 72 °C: Taq polymerase adds nucleotides",
+            "The amount of target DNA has doubled"
+          ],
+          "explain": "Heat does the job of helicase by breaking the hydrogen bonds. Cooling lets primers bind, then heat-stable Taq polymerase copies each strand, so the DNA doubles every cycle.",
+          "explainTr": "Isı, helicase'ın işini yaparak hydrogen bond'ları koparır. Soğutma primer'ların bağlanmasını sağlar; ardından ısıya dayanıklı Taq polymerase her zinciri kopyalar ve DNA her döngüde iki katına çıkar."
+        },
+        {
+          "id": "bio-d1-1-08",
+          "type": "match",
+          "q": "Match each term to its role in DNA replication.",
+          "pairs": [
+            [
+              "Leading strand",
+              "Made continuously towards the replication fork"
+            ],
+            [
+              "Lagging strand",
+              "Made in short Okazaki fragments"
+            ],
+            [
+              "Primase",
+              "Makes short RNA primers"
+            ],
+            [
+              "DNA ligase",
+              "Joins Okazaki fragments together"
+            ],
+            [
+              "DNA polymerase I",
+              "Replaces RNA primers with DNA"
+            ]
+          ],
+          "explain": "DNA polymerase can only add nucleotides to the 3′ end, so it builds 5′ to 3′. One strand can therefore be made continuously, but the other must be made in fragments that are joined later.",
+          "explainTr": "DNA polymerase nucleotide'leri yalnızca 3′ ucuna ekleyebilir, yani 5′→3′ yönünde çalışır. Bu yüzden bir zincir kesintisiz yapılır (leading strand), diğeri ise sonradan birleştirilen parçalar halinde yapılır (lagging strand).",
+          "hl": true
+        }
+      ]
+    },
+    {
+      "id": "bio-d2-1",
+      "name": "D2.1 Cell and nuclear division",
+      "items": [
+        {
+          "id": "bio-d2-1-01",
+          "type": "mcq",
+          "q": "What does mitosis produce from one nucleus?",
+          "choices": [
+            "Two genetically identical nuclei",
+            "Two genetically different haploid nuclei",
+            "Four genetically different haploid nuclei",
+            "Four genetically identical nuclei"
+          ],
+          "answer": 0,
+          "explain": "In mitosis the sister chromatids of every chromosome are separated, so each new nucleus receives a full, identical set of chromosomes.",
+          "explainTr": "Mitosis'te her chromosome'un sister chromatid'leri birbirinden ayrılır; böylece her yeni nucleus eksiksiz ve aynı chromosome takımını alır."
+        },
+        {
+          "id": "bio-d2-1-02",
+          "type": "cloze",
+          "q": "The division of the cytoplasm to form two cells, after the nucleus has divided, is called ___.",
+          "answers": [
+            "cytokinesis"
+          ],
+          "explain": "Mitosis only divides the nucleus. Cytokinesis then splits the cytoplasm so that each daughter cell gets one nucleus.",
+          "explainTr": "Mitosis yalnızca nucleus'u böler. Ardından cytokinesis cytoplasm'ı ikiye ayırır ve her yavru hücre bir nucleus alır."
+        },
+        {
+          "id": "bio-d2-1-03",
+          "type": "tf",
+          "q": "DNA is replicated during interphase, before mitosis or meiosis begins.",
+          "answer": true,
+          "explain": "Each chromosome must first be copied so that it consists of two sister chromatids. Only then is there enough DNA to share out between the new nuclei.",
+          "explainTr": "Önce her chromosome kopyalanmalı ve iki sister chromatid'den oluşmalıdır. Ancak o zaman yeni nucleus'lara paylaştırılacak kadar DNA olur."
+        },
+        {
+          "id": "bio-d2-1-04",
+          "type": "mcq",
+          "q": "In which phase of mitosis are sister chromatids pulled apart to opposite poles of the cell?",
+          "choices": [
+            "Prophase",
+            "Metaphase",
+            "Telophase",
+            "Anaphase"
+          ],
+          "answer": 3,
+          "explain": "In anaphase the centromeres split and spindle microtubules shorten, pulling one chromatid of each pair to each pole.",
+          "explainTr": "Anaphase'de centromere'ler ayrılır ve spindle microtubule'leri kısalır; her çiftten bir chromatid bir kutba çekilir."
+        },
+        {
+          "id": "bio-d2-1-05",
+          "type": "order",
+          "q": "Put these events of cell division by mitosis in order.",
+          "items": [
+            "Chromosomes condense and become visible",
+            "Chromosomes line up at the equator of the cell",
+            "Sister chromatids are pulled to opposite poles",
+            "A nuclear membrane forms around each set",
+            "Cytokinesis divides the cytoplasm"
+          ],
+          "explain": "These are prophase, metaphase, anaphase and telophase, followed by cytokinesis. Chromosomes must line up before the chromatids can be shared out equally.",
+          "explainTr": "Bu olaylar sırasıyla prophase, metaphase, anaphase ve telophase'dir; ardından cytokinesis gelir. Chromatid'lerin eşit paylaşılması için chromosome'ların önce ortada dizilmesi gerekir."
+        },
+        {
+          "id": "bio-d2-1-06",
+          "type": "cloze",
+          "q": "In meiosis, the exchange of DNA between non-sister chromatids of homologous chromosomes is called ___.",
+          "answers": [
+            "crossing over",
+            "crossing-over",
+            "crossover"
+          ],
+          "explain": "Crossing over in prophase I swaps sections between maternal and paternal chromosomes. This creates new combinations of alleles and so increases genetic variation.",
+          "explainTr": "Prophase I'de gerçekleşen crossing over, anneden ve babadan gelen chromosome'lar arasında parça değişimi yapar. Böylece yeni allele kombinasyonları oluşur ve genetik çeşitlilik artar."
+        },
+        {
+          "id": "bio-d2-1-07",
+          "type": "match",
+          "q": "Match each term to its meaning.",
+          "pairs": [
+            [
+              "Diploid",
+              "Two sets of chromosomes (2n)"
+            ],
+            [
+              "Haploid",
+              "One set of chromosomes (n)"
+            ],
+            [
+              "Sister chromatids",
+              "Identical copies joined at a centromere"
+            ],
+            [
+              "Homologous chromosomes",
+              "Same genes, but possibly different alleles"
+            ],
+            [
+              "Non-disjunction",
+              "Chromosomes fail to separate in meiosis"
+            ]
+          ],
+          "explain": "Sister chromatids are copies made by replication, so they are identical. Homologous chromosomes come from different parents, so they carry the same genes but may have different alleles.",
+          "explainTr": "Sister chromatid'ler replication ile oluşan kopyalardır, bu yüzden aynıdır. Homologous chromosome'lar ise farklı ebeveynlerden gelir; aynı genleri taşır ama allele'leri farklı olabilir."
+        },
+        {
+          "id": "bio-d2-1-08",
+          "type": "mcq",
+          "q": "A human cell with 46 chromosomes divides by meiosis. How many chromosomes are in each of the cells produced?",
+          "choices": [
+            "46",
+            "92",
+            "23",
+            "44"
+          ],
+          "answer": 2,
+          "explain": "Meiosis is a reduction division: homologous chromosomes are separated, halving the number from diploid (46) to haploid (23). Fertilization then restores 46.",
+          "explainTr": "Meiosis bir reduction division'dır: homologous chromosome'lar ayrılır ve sayı diploid (46) değerinden haploid (23) değerine iner. Fertilization ile sayı yeniden 46 olur."
+        }
+      ]
+    }
+  ]
+}

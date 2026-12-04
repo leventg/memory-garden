@@ -1,0 +1,1469 @@
+{
+  "id": "math-ai",
+  "name": "Mathematics: Applications and Interpretation",
+  "emoji": "📐",
+  "topics": [
+    {
+      "id": "math-ai-1-sf",
+      "name": "1 Standard form, rounding and percentage error",
+      "items": [
+        {
+          "id": "math-ai-1-sf-01",
+          "type": "mcq",
+          "q": "A number in standard form is written as a × 10ᵏ, where k is an integer. Which condition must a satisfy?",
+          "choices": [
+            "0 < a < 1",
+            "1 ≤ a < 10",
+            "10 ≤ a < 100",
+            "a must be a whole number"
+          ],
+          "answer": 1,
+          "explain": "Standard form has exactly one non-zero digit before the decimal point, so a is at least 1 and less than 10.",
+          "explainTr": "Standard form'da ondalık noktadan önce sıfırdan farklı tek bir rakam olur; bu yüzden a en az 1'dir ve 10'dan küçüktür."
+        },
+        {
+          "id": "math-ai-1-sf-02",
+          "type": "mcq",
+          "q": "Which is 45 000 written in standard form?",
+          "choices": [
+            "45 × 10³",
+            "4.5 × 10³",
+            "0.45 × 10⁵",
+            "4.5 × 10⁴"
+          ],
+          "answer": 3,
+          "explain": "Move the decimal point 4 places to reach 4.5, so 45 000 = 4.5 × 10⁴. The first number must be at least 1 and less than 10.",
+          "explainTr": "Ondalık noktayı 4 basamak sola kaydırınca 4.5 elde edilir: 45 000 = 4.5 × 10⁴. Standard form'da ilk sayı en az 1 ve 10'dan küçük olmalıdır."
+        },
+        {
+          "id": "math-ai-1-sf-03",
+          "type": "match",
+          "q": "Match each number to its standard form.",
+          "pairs": [
+            [
+              "3 400",
+              "3.4 × 10³"
+            ],
+            [
+              "340 000",
+              "3.4 × 10⁵"
+            ],
+            [
+              "0.034",
+              "3.4 × 10⁻²"
+            ],
+            [
+              "0.00034",
+              "3.4 × 10⁻⁴"
+            ]
+          ],
+          "explain": "Count how many places the decimal point moves to reach 3.4. Large numbers get a positive power of 10; numbers smaller than 1 get a negative power.",
+          "explainTr": "Ondalık noktanın 3.4'e ulaşmak için kaç basamak kaydığını say. Standard form'da büyük sayılarda 10'un kuvveti pozitif, 1'den küçük sayılarda negatiftir."
+        },
+        {
+          "id": "math-ai-1-sf-04",
+          "type": "tf",
+          "q": "In the percentage error formula, you divide by the approximate value.",
+          "answer": false,
+          "explain": "Percentage error = |(approximate − exact) ÷ exact| × 100 %. The error is compared with the exact value, so the exact value is the denominator.",
+          "explainTr": "Percentage error = |(yaklaşık − gerçek) ÷ gerçek| × 100 %. Hata gerçek değerle karşılaştırılır; bu yüzden paydada exact value bulunur."
+        },
+        {
+          "id": "math-ai-1-sf-05",
+          "type": "cloze",
+          "q": "Rounded to 2 significant figures, 0.04567 is ___.",
+          "answers": [
+            "0.046",
+            "0,046",
+            ".046"
+          ],
+          "explain": "Leading zeros are not significant. The first two significant figures are 4 and 5; the next digit is 6, so the 5 rounds up to 6.",
+          "explainTr": "Baştaki sıfırlar significant figure sayılmaz. İlk iki anlamlı rakam 4 ve 5'tir; sonraki rakam 6 olduğu için 5 yukarı yuvarlanıp 6 olur."
+        },
+        {
+          "id": "math-ai-1-sf-06",
+          "type": "mcq",
+          "q": "Unless a question says otherwise, how should a non-exact final answer be given in IB Maths?",
+          "choices": [
+            "Correct to 3 significant figures",
+            "Correct to 3 decimal places",
+            "Correct to 2 decimal places",
+            "To the nearest whole number"
+          ],
+          "answer": 0,
+          "explain": "The IB instruction is to give answers exactly or correct to three significant figures, unless the question asks for a different accuracy.",
+          "explainTr": "IB kuralı: soru başka bir doğruluk istemiyorsa cevap ya tam (exact) ya da 3 significant figures ile verilir."
+        },
+        {
+          "id": "math-ai-1-sf-07",
+          "type": "order",
+          "q": "Put the steps for calculating a percentage error in order.",
+          "items": [
+            "Identify the exact value and the approximate value",
+            "Subtract: approximate value − exact value",
+            "Divide the result by the exact value",
+            "Multiply by 100 and give it as a positive %"
+          ],
+          "explain": "ε = |(vA − vE) ÷ vE| × 100 %. Work from the inside out: find the difference, divide by the exact value, then turn it into a positive percentage.",
+          "explainTr": "ε = |(vA − vE) ÷ vE| × 100 %. İçten dışa ilerle: farkı bul, exact value'ya böl, sonra pozitif bir yüzdeye çevir. Percentage error hiçbir zaman negatif yazılmaz."
+        },
+        {
+          "id": "math-ai-1-sf-08",
+          "type": "cloze",
+          "q": "A length is exactly 50 cm, but it is measured as 48 cm. The percentage error is ___ %.",
+          "answers": [
+            "4",
+            "4%",
+            "4 %",
+            "4.0",
+            "4,0"
+          ],
+          "explain": "The difference is 2 cm. 2 ÷ 50 = 0.04, and 0.04 × 100 = 4 %.",
+          "explainTr": "Fark 2 cm'dir. 2 ÷ 50 = 0.04 ve 0.04 × 100 = 4 %. Percentage error'da her zaman exact value'ya (50) bölünür."
+        }
+      ]
+    },
+    {
+      "id": "math-ai-1-seq",
+      "name": "1 Arithmetic and geometric sequences",
+      "items": [
+        {
+          "id": "math-ai-1-seq-01",
+          "type": "mcq",
+          "q": "What stays the same between consecutive terms of an arithmetic sequence?",
+          "choices": [
+            "Their ratio",
+            "Their product",
+            "Their difference",
+            "Their sum"
+          ],
+          "answer": 2,
+          "explain": "In an arithmetic sequence you add the same number, the common difference d, each time.",
+          "explainTr": "Arithmetic sequence'te her adımda aynı sayı eklenir; bu sayıya common difference (d) denir."
+        },
+        {
+          "id": "math-ai-1-seq-02",
+          "type": "match",
+          "q": "Match each sequence symbol to its meaning.",
+          "pairs": [
+            [
+              "u₁",
+              "First term"
+            ],
+            [
+              "d",
+              "Common difference"
+            ],
+            [
+              "r",
+              "Common ratio"
+            ],
+            [
+              "n",
+              "Position of the term (term number)"
+            ],
+            [
+              "Sₙ",
+              "Sum of the first n terms"
+            ]
+          ],
+          "explain": "Arithmetic sequences use d (add each time); geometric sequences use r (multiply each time). Sₙ adds up the first n terms.",
+          "explainTr": "Arithmetic sequence'te d kullanılır (her adımda eklenir), geometric sequence'te r kullanılır (her adımda çarpılır). Sₙ ilk n terimin toplamıdır."
+        },
+        {
+          "id": "math-ai-1-seq-03",
+          "type": "tf",
+          "q": "The sequence 2, 4, 8, 16, … is an arithmetic sequence.",
+          "answer": false,
+          "explain": "The differences are 2, 4, 8, so they are not constant. Each term is multiplied by 2, so the sequence is geometric with r = 2.",
+          "explainTr": "Farklar 2, 4, 8'dir; yani sabit değildir. Her terim 2 ile çarpılıyor; bu yüzden dizi r = 2 olan bir geometric sequence'tir."
+        },
+        {
+          "id": "math-ai-1-seq-04",
+          "type": "cloze",
+          "q": "In the arithmetic sequence 5, 8, 11, 14, … the common difference d is ___.",
+          "answers": [
+            "3",
+            "+3",
+            "three"
+          ],
+          "explain": "Subtract any term from the next one: 8 − 5 = 3 and 11 − 8 = 3.",
+          "explainTr": "Bir terimi sonrakinden çıkar: 8 − 5 = 3 ve 11 − 8 = 3. Bu sabit fark common difference'tır."
+        },
+        {
+          "id": "math-ai-1-seq-05",
+          "type": "mcq",
+          "q": "Which formula gives the nth term of a geometric sequence?",
+          "choices": [
+            "uₙ = u₁ + (n − 1)d",
+            "uₙ = u₁ × rⁿ",
+            "uₙ = u₁ × r × n",
+            "uₙ = u₁ × rⁿ⁻¹"
+          ],
+          "answer": 3,
+          "explain": "To get from u₁ to uₙ you multiply by r a total of (n − 1) times, so the power is n − 1, not n.",
+          "explainTr": "Geometric sequence'te u₁'den uₙ'e ulaşmak için r ile (n − 1) kez çarpılır; bu yüzden kuvvet n değil, n − 1'dir."
+        },
+        {
+          "id": "math-ai-1-seq-06",
+          "type": "cloze",
+          "q": "A geometric sequence has u₁ = 2 and r = 3. The value of u₄ is ___.",
+          "answers": [
+            "54"
+          ],
+          "explain": "u₄ = u₁ × r³ = 2 × 27 = 54. The terms are 2, 6, 18, 54.",
+          "explainTr": "u₄ = u₁ × r³ = 2 × 27 = 54. Terimler 2, 6, 18, 54'tür; common ratio ile 3 kez çarpılır."
+        },
+        {
+          "id": "math-ai-1-seq-07",
+          "type": "mcq",
+          "q": "An arithmetic sequence has u₁ = 4 and d = 3. What is u₁₀?",
+          "choices": [
+            "34",
+            "31",
+            "30",
+            "40"
+          ],
+          "answer": 1,
+          "explain": "u₁₀ = u₁ + 9d = 4 + 9 × 3 = 31. You add d nine times, not ten.",
+          "explainTr": "u₁₀ = u₁ + 9d = 4 + 9 × 3 = 31. Common difference 10 kez değil, 9 kez eklenir."
+        },
+        {
+          "id": "math-ai-1-seq-08",
+          "type": "order",
+          "q": "Put the steps for finding the 20th term of 7, 11, 15, … in order.",
+          "items": [
+            "Check that the difference between terms is constant",
+            "Read off u₁ = 7 and d = 4",
+            "Substitute into uₙ = u₁ + (n − 1)d with n = 20",
+            "Calculate 7 + 19 × 4 = 83"
+          ],
+          "explain": "A constant difference means the sequence is arithmetic, so uₙ = u₁ + (n − 1)d applies: u₂₀ = 7 + 19 × 4 = 83.",
+          "explainTr": "Fark sabit olduğu için dizi bir arithmetic sequence'tir ve uₙ = u₁ + (n − 1)d kullanılır: u₂₀ = 7 + 19 × 4 = 83."
+        }
+      ]
+    },
+    {
+      "id": "math-ai-1-fin",
+      "name": "1 Financial maths: compound interest and depreciation",
+      "items": [
+        {
+          "id": "math-ai-1-fin-01",
+          "type": "mcq",
+          "q": "Which statement describes compound interest?",
+          "choices": [
+            "Interest is earned on the original amount only",
+            "Interest is earned on the original amount and on earlier interest",
+            "The same amount of interest is added every year",
+            "The interest rate goes up every year"
+          ],
+          "answer": 1,
+          "explain": "With compound interest, each period's interest is added to the balance, so the next interest is calculated on a larger amount.",
+          "explainTr": "Compound interest'te her dönemin faizi bakiyeye eklenir; bir sonraki faiz daha büyük bir tutar üzerinden hesaplanır."
+        },
+        {
+          "id": "math-ai-1-fin-02",
+          "type": "match",
+          "q": "Match each symbol in FV = PV × (1 + r/(100k))ᵏⁿ to its meaning.",
+          "pairs": [
+            [
+              "PV",
+              "Present value (amount at the start)"
+            ],
+            [
+              "FV",
+              "Future value (amount at the end)"
+            ],
+            [
+              "r",
+              "Nominal annual interest rate in %"
+            ],
+            [
+              "k",
+              "Number of compounding periods per year"
+            ],
+            [
+              "n",
+              "Number of years"
+            ]
+          ],
+          "explain": "Money grows from PV to FV. The yearly rate r is shared over k periods, and there are k × n periods in n years.",
+          "explainTr": "Para PV'den (present value) FV'ye (future value) büyür. Yıllık oran r, k döneme bölünür ve n yılda toplam k × n dönem olur."
+        },
+        {
+          "id": "math-ai-1-fin-03",
+          "type": "mcq",
+          "q": "Interest is compounded quarterly. What is k, the number of compounding periods per year?",
+          "choices": [
+            "2",
+            "3",
+            "4",
+            "12"
+          ],
+          "answer": 2,
+          "explain": "A quarter is three months, and there are four quarters in a year, so k = 4. Monthly compounding would be k = 12.",
+          "explainTr": "Quarterly, üç ayda bir demektir; bir yılda dört çeyrek vardır, yani k = 4. Monthly olsaydı k = 12 olurdu."
+        },
+        {
+          "id": "math-ai-1-fin-04",
+          "type": "tf",
+          "q": "At the same nominal annual rate, compounding monthly gives a larger future value than compounding yearly.",
+          "answer": true,
+          "explain": "More frequent compounding means interest starts earning its own interest sooner, so the final amount is slightly larger.",
+          "explainTr": "Compounding ne kadar sık yapılırsa faiz o kadar erken faiz kazanmaya başlar; bu yüzden future value biraz daha büyük olur."
+        },
+        {
+          "id": "math-ai-1-fin-05",
+          "type": "mcq",
+          "q": "A car loses 20 % of its value each year. Which multiplier is applied each year?",
+          "choices": [
+            "0.8",
+            "1.2",
+            "0.2",
+            "20"
+          ],
+          "answer": 0,
+          "explain": "After losing 20 %, 80 % of the value remains: 1 − 0.20 = 0.8. Depreciation uses a multiplier less than 1.",
+          "explainTr": "Değerin %20'si kaybedilince %80'i kalır: 1 − 0.20 = 0.8. Depreciation'da çarpan 1'den küçüktür."
+        },
+        {
+          "id": "math-ai-1-fin-06",
+          "type": "cloze",
+          "q": "$1000 is invested at 10 % per year, compounded annually. After 2 years its value, in dollars, is ___.",
+          "answers": [
+            "1210",
+            "1 210",
+            "1,210",
+            "1210.00",
+            "$1210"
+          ],
+          "explain": "Multiply by 1.1 each year: 1000 × 1.1 = 1100, then 1100 × 1.1 = 1210. The second year earns interest on 1100, not on 1000.",
+          "explainTr": "Her yıl 1.1 ile çarp: 1000 × 1.1 = 1100, sonra 1100 × 1.1 = 1210. Compound interest'te ikinci yılın faizi 1000 değil, 1100 üzerinden hesaplanır."
+        },
+        {
+          "id": "math-ai-1-fin-07",
+          "type": "order",
+          "q": "Put the steps for finding a future value with the compound interest formula in order.",
+          "items": [
+            "Identify PV, r, k and n from the question",
+            "Calculate the rate per period: r ÷ (100k)",
+            "Add 1 to get the multiplier for one period",
+            "Raise the multiplier to the power k × n",
+            "Multiply by PV to get FV"
+          ],
+          "explain": "FV = PV × (1 + r/(100k))ᵏⁿ. Build the bracket first, apply the power for the total number of periods, then multiply by the starting amount.",
+          "explainTr": "FV = PV × (1 + r/(100k))ᵏⁿ. Önce parantezin içini kur, sonra toplam dönem sayısı kadar kuvvet al, en son başlangıç tutarı PV ile çarp."
+        },
+        {
+          "id": "math-ai-1-fin-08",
+          "type": "cloze",
+          "q": "A laptop costs $800 and depreciates by 50 % each year. After 2 years its value, in dollars, is ___.",
+          "answers": [
+            "200",
+            "$200",
+            "200.00"
+          ],
+          "explain": "Multiply by 0.5 each year: 800 → 400 → 200. Each year's loss is 50 % of the current value, not of the original price.",
+          "explainTr": "Her yıl 0.5 ile çarp: 800 → 400 → 200. Depreciation'da her yılın kaybı ilk fiyatın değil, o andaki değerin %50'sidir."
+        }
+      ]
+    },
+    {
+      "id": "math-ai-2-lin",
+      "name": "2 Straight lines and linear models",
+      "items": [
+        {
+          "id": "math-ai-2-lin-01",
+          "type": "mcq",
+          "q": "In the equation y = mx + c, what does c represent?",
+          "choices": [
+            "The gradient of the line",
+            "The x-intercept",
+            "The y-intercept",
+            "The length of the line"
+          ],
+          "answer": 2,
+          "explain": "When x = 0, y = m × 0 + c = c, so the line crosses the y-axis at (0, c).",
+          "explainTr": "x = 0 olduğunda y = c olur; yani doğru y-eksenini (0, c) noktasında keser. Buna y-intercept denir."
+        },
+        {
+          "id": "math-ai-2-lin-02",
+          "type": "tf",
+          "q": "Parallel lines have equal gradients.",
+          "answer": true,
+          "explain": "The gradient measures steepness and direction. Lines that never meet must rise at exactly the same rate.",
+          "explainTr": "Gradient, doğrunun dikliğini ve yönünü ölçer. Hiç kesişmeyen (parallel) doğrular tam olarak aynı oranda yükselir."
+        },
+        {
+          "id": "math-ai-2-lin-03",
+          "type": "mcq",
+          "q": "What is the gradient of the line through (1, 2) and (3, 8)?",
+          "choices": [
+            "1/3",
+            "3",
+            "6",
+            "2"
+          ],
+          "answer": 1,
+          "explain": "Gradient = change in y ÷ change in x = (8 − 2) ÷ (3 − 1) = 6 ÷ 2 = 3.",
+          "explainTr": "Gradient = y'deki değişim ÷ x'teki değişim = (8 − 2) ÷ (3 − 1) = 6 ÷ 2 = 3."
+        },
+        {
+          "id": "math-ai-2-lin-04",
+          "type": "match",
+          "q": "Match each equation to the description of its line.",
+          "pairs": [
+            [
+              "y = 3x + 1",
+              "Gradient 3, y-intercept 1"
+            ],
+            [
+              "y = x + 3",
+              "Gradient 1, y-intercept 3"
+            ],
+            [
+              "y = −3x",
+              "Gradient −3, passes through the origin"
+            ],
+            [
+              "y = 4",
+              "Horizontal line"
+            ],
+            [
+              "x = 4",
+              "Vertical line"
+            ]
+          ],
+          "explain": "In y = mx + c, m is the gradient and c is the y-intercept. y = constant is horizontal (gradient 0); x = constant is vertical.",
+          "explainTr": "y = mx + c'de m gradient, c ise y-intercept'tir. y = sabit yatay bir doğrudur (gradient 0); x = sabit dikey bir doğrudur."
+        },
+        {
+          "id": "math-ai-2-lin-05",
+          "type": "cloze",
+          "q": "A line has gradient 2. A line perpendicular to it has gradient ___.",
+          "answers": [
+            "−1/2",
+            "-1/2",
+            "–1/2",
+            "−0.5",
+            "-0.5",
+            "−0,5",
+            "-0,5",
+            "−½",
+            "-½"
+          ],
+          "explain": "Perpendicular gradients multiply to −1, so take the negative reciprocal: 2 × (−1/2) = −1.",
+          "explainTr": "Perpendicular doğruların gradient'leri çarpımı −1'dir; bu yüzden negatif tersini al: 2 × (−1/2) = −1."
+        },
+        {
+          "id": "math-ai-2-lin-06",
+          "type": "mcq",
+          "q": "A taxi fare is modelled by C = 2.5d + 4, where C is the cost in dollars and d is the distance in km. What does 2.5 represent?",
+          "choices": [
+            "The fixed fee at the start of the trip",
+            "The total cost of a 4 km trip",
+            "The distance travelled for each dollar",
+            "The cost of each extra kilometre"
+          ],
+          "answer": 3,
+          "explain": "2.5 is the gradient: the cost rises by $2.50 for every extra km. The fixed starting fee is the y-intercept, 4.",
+          "explainTr": "2.5 gradient'tir: her ek km için ücret 2.50 dolar artar. Sabit açılış ücreti ise y-intercept olan 4'tür."
+        },
+        {
+          "id": "math-ai-2-lin-07",
+          "type": "order",
+          "q": "Put the steps for finding the equation of a line through two given points in order.",
+          "items": [
+            "Calculate the gradient m = (y₂ − y₁) ÷ (x₂ − x₁)",
+            "Write y = mx + c with your value of m",
+            "Substitute one point's x and y values",
+            "Solve the equation for c",
+            "Write the final equation with m and c"
+          ],
+          "explain": "You need m before c: once the gradient is known, any point on the line gives one equation with c as the only unknown.",
+          "explainTr": "Önce m, sonra c bulunur: gradient bilindikten sonra doğru üzerindeki herhangi bir nokta, tek bilinmeyeni c olan bir denklem verir."
+        },
+        {
+          "id": "math-ai-2-lin-08",
+          "type": "cloze",
+          "q": "The line y = 2x − 6 crosses the x-axis at x = ___.",
+          "answers": [
+            "3",
+            "x=3",
+            "x = 3",
+            "(3,0)",
+            "(3, 0)"
+          ],
+          "explain": "On the x-axis y = 0, so 0 = 2x − 6, which gives 2x = 6 and x = 3.",
+          "explainTr": "x-ekseninde y = 0'dır: 0 = 2x − 6, buradan 2x = 6 ve x = 3 bulunur. Bu nokta x-intercept'tir."
+        }
+      ]
+    },
+    {
+      "id": "math-ai-2-fn",
+      "name": "2 Functions: domain, range, inverse and key features",
+      "items": [
+        {
+          "id": "math-ai-2-fn-01",
+          "type": "mcq",
+          "q": "What is the domain of a function?",
+          "choices": [
+            "The set of all output values",
+            "The set of all allowed input values",
+            "The point where the graph crosses the y-axis",
+            "The largest value the function reaches"
+          ],
+          "answer": 1,
+          "explain": "The domain is every x-value you are allowed to put into the function.",
+          "explainTr": "Domain, fonksiyona girdi olarak koyabileceğin tüm x değerlerinin kümesidir."
+        },
+        {
+          "id": "math-ai-2-fn-02",
+          "type": "cloze",
+          "q": "The set of all output values of a function is called its ___.",
+          "answers": [
+            "range"
+          ],
+          "explain": "Inputs (x-values) make up the domain; the outputs (y-values) they produce make up the range.",
+          "explainTr": "Girdiler (x değerleri) domain'i, bunların ürettiği çıktılar (y değerleri) ise range'i oluşturur."
+        },
+        {
+          "id": "math-ai-2-fn-03",
+          "type": "mcq",
+          "q": "f(x) = 2x + 3. What is f(4)?",
+          "choices": [
+            "9",
+            "14",
+            "27",
+            "11"
+          ],
+          "answer": 3,
+          "explain": "Replace x with 4: f(4) = 2 × 4 + 3 = 8 + 3 = 11.",
+          "explainTr": "x yerine 4 yaz: f(4) = 2 × 4 + 3 = 8 + 3 = 11. f(4), girdi (input) 4 iken fonksiyonun çıktısıdır (output)."
+        },
+        {
+          "id": "math-ai-2-fn-04",
+          "type": "match",
+          "q": "Match each key feature of a graph to its description.",
+          "pairs": [
+            [
+              "x-intercept (zero)",
+              "Point where y = 0"
+            ],
+            [
+              "y-intercept",
+              "Point where x = 0"
+            ],
+            [
+              "Local maximum",
+              "Point higher than all the points near it"
+            ],
+            [
+              "Vertical asymptote",
+              "Line x = a that the graph approaches"
+            ],
+            [
+              "Horizontal asymptote",
+              "Line y = b that the graph approaches"
+            ]
+          ],
+          "explain": "Intercepts are where the graph meets an axis. Asymptotes are lines the graph gets closer and closer to: x = a is vertical, y = b is horizontal.",
+          "explainTr": "Intercept, grafiğin ekseni kestiği noktadır. Asymptote, grafiğin giderek yaklaştığı doğrudur: x = a dikey, y = b yataydır."
+        },
+        {
+          "id": "math-ai-2-fn-05",
+          "type": "tf",
+          "q": "The graph of f⁻¹ is the reflection of the graph of f in the line y = x.",
+          "answer": true,
+          "explain": "An inverse swaps inputs and outputs, so every point (a, b) on f becomes (b, a) on f⁻¹. Swapping coordinates is a reflection in y = x.",
+          "explainTr": "Inverse function girdi ile çıktıyı yer değiştirir: f üzerindeki her (a, b) noktası f⁻¹ üzerinde (b, a) olur. Bu, y = x doğrusuna göre yansımadır."
+        },
+        {
+          "id": "math-ai-2-fn-06",
+          "type": "order",
+          "q": "Put the steps for finding the inverse of a function in order.",
+          "items": [
+            "Write the function as y = f(x)",
+            "Swap x and y",
+            "Rearrange to make y the subject",
+            "Replace y with f⁻¹(x)"
+          ],
+          "explain": "Swapping x and y reverses the roles of input and output; rearranging then gives the new output in terms of the new input.",
+          "explainTr": "x ile y'yi yer değiştirmek girdi ve çıktının rollerini tersine çevirir; sonra y yalnız bırakılarak inverse function bulunur."
+        },
+        {
+          "id": "math-ai-2-fn-07",
+          "type": "mcq",
+          "q": "f(x) = 2x + 6. What is f⁻¹(x)?",
+          "choices": [
+            "(x − 6)/2",
+            "x/2 − 6",
+            "2x − 6",
+            "1/(2x + 6)"
+          ],
+          "answer": 0,
+          "explain": "f multiplies by 2, then adds 6. The inverse undoes this in reverse order: subtract 6 first, then divide by 2.",
+          "explainTr": "f önce 2 ile çarpar, sonra 6 ekler. Inverse bunu ters sırayla geri alır: önce 6 çıkar, sonra 2'ye böl."
+        },
+        {
+          "id": "math-ai-2-fn-08",
+          "type": "cloze",
+          "q": "f(x) = 3x − 2. The value of f⁻¹(10) is ___.",
+          "answers": [
+            "4",
+            "x=4",
+            "x = 4"
+          ],
+          "explain": "f⁻¹(10) is the input that gives the output 10. Solve 3x − 2 = 10: 3x = 12, so x = 4.",
+          "explainTr": "f⁻¹(10), çıktısı 10 olan girdidir (inverse function). 3x − 2 = 10 denklemini çöz: 3x = 12, yani x = 4."
+        }
+      ]
+    },
+    {
+      "id": "math-ai-2-mod",
+      "name": "2 Quadratic, exponential and other models",
+      "items": [
+        {
+          "id": "math-ai-2-mod-01",
+          "type": "mcq",
+          "q": "Which type of model has a graph in the shape of a parabola?",
+          "choices": [
+            "Linear",
+            "Exponential",
+            "Sinusoidal",
+            "Quadratic"
+          ],
+          "answer": 3,
+          "explain": "A quadratic model f(x) = ax² + bx + c has one turning point (the vertex) and a line of symmetry, which gives a parabola.",
+          "explainTr": "Quadratic model f(x) = ax² + bx + c'nin tek bir dönüm noktası (vertex) ve bir simetri ekseni vardır; bu yüzden grafiği paraboldür."
+        },
+        {
+          "id": "math-ai-2-mod-02",
+          "type": "match",
+          "q": "Match each type of model to its general form.",
+          "pairs": [
+            [
+              "Linear",
+              "f(x) = mx + c"
+            ],
+            [
+              "Quadratic",
+              "f(x) = ax² + bx + c"
+            ],
+            [
+              "Cubic",
+              "f(x) = ax³ + bx² + cx + d"
+            ],
+            [
+              "Exponential",
+              "f(x) = k × aˣ + c"
+            ],
+            [
+              "Sinusoidal",
+              "f(x) = a sin(bx) + d"
+            ]
+          ],
+          "explain": "Look at where x is: highest power 1 is linear, 2 is quadratic, 3 is cubic; x in the exponent is exponential; x inside sin is sinusoidal.",
+          "explainTr": "x'in nerede olduğuna bak: en büyük kuvvet 1 ise linear, 2 ise quadratic, 3 ise cubic; x üsteyse exponential; x sin içindeyse sinusoidal."
+        },
+        {
+          "id": "math-ai-2-mod-03",
+          "type": "mcq",
+          "q": "For f(x) = ax² + bx + c, which is the equation of the axis of symmetry?",
+          "choices": [
+            "x = b/(2a)",
+            "x = −b/a",
+            "x = −b/(2a)",
+            "x = c"
+          ],
+          "answer": 2,
+          "explain": "The axis of symmetry is the vertical line through the vertex. For any quadratic it is x = −b/(2a), as given in the formula booklet.",
+          "explainTr": "Axis of symmetry, vertex'ten geçen dikey doğrudur. Her quadratic için x = −b/(2a)'dır; bu formül formula booklet'te de verilir."
+        },
+        {
+          "id": "math-ai-2-mod-04",
+          "type": "tf",
+          "q": "f(x) = 3 × 0.8ˣ models exponential growth.",
+          "answer": false,
+          "explain": "The base 0.8 is between 0 and 1, so each step multiplies the value by 0.8 and it shrinks: exponential decay. Growth needs a base greater than 1.",
+          "explainTr": "Taban 0.8, 0 ile 1 arasındadır; her adımda değer 0.8 ile çarpılır ve küçülür: bu exponential decay'dir. Growth için taban 1'den büyük olmalıdır."
+        },
+        {
+          "id": "math-ai-2-mod-05",
+          "type": "cloze",
+          "q": "For the exponential model f(x) = 5 × 2ˣ, the initial value f(0) is ___.",
+          "answers": [
+            "5",
+            "five"
+          ],
+          "explain": "Any non-zero number to the power 0 is 1, so f(0) = 5 × 2⁰ = 5 × 1 = 5.",
+          "explainTr": "Sıfırdan farklı her sayının 0. kuvveti 1'dir: f(0) = 5 × 2⁰ = 5 × 1 = 5. Bu, modelin initial value'sudur."
+        },
+        {
+          "id": "math-ai-2-mod-06",
+          "type": "mcq",
+          "q": "The graph of f(x) = 2ˣ + 3 has a horizontal asymptote. What is its equation?",
+          "choices": [
+            "y = 0",
+            "y = 3",
+            "y = 2",
+            "x = 3"
+          ],
+          "answer": 1,
+          "explain": "As x becomes very negative, 2ˣ gets closer and closer to 0, so f(x) approaches 0 + 3 = 3.",
+          "explainTr": "x çok negatif olduğunda 2ˣ giderek 0'a yaklaşır; bu yüzden f(x), 0 + 3 = 3'e yaklaşır. Horizontal asymptote y = 3'tür."
+        },
+        {
+          "id": "math-ai-2-mod-07",
+          "type": "cloze",
+          "q": "A population is modelled by P = 200 × 1.5ᵗ, where t is the time in years. When t = 2, P = ___.",
+          "answers": [
+            "450"
+          ],
+          "explain": "1.5² = 2.25, and 200 × 2.25 = 450. Or step by step: 200 → 300 → 450.",
+          "explainTr": "1.5² = 2.25 ve 200 × 2.25 = 450. Adım adım: 200 → 300 → 450. Exponential model'de her yıl aynı sayıyla çarpılır."
+        },
+        {
+          "id": "math-ai-2-mod-08",
+          "type": "order",
+          "q": "Put the steps for finding the vertex of y = ax² + bx + c in order.",
+          "items": [
+            "Identify the values of a, b and c",
+            "Calculate x = −b ÷ (2a)",
+            "Substitute this x-value into the equation to find y",
+            "Write the vertex as the point (x, y)"
+          ],
+          "explain": "The vertex lies on the axis of symmetry x = −b/(2a); putting that x back into the function gives its y-coordinate.",
+          "explainTr": "Vertex, axis of symmetry x = −b/(2a) üzerindedir; bu x değeri fonksiyonda yerine konunca vertex'in y koordinatı bulunur."
+        }
+      ]
+    },
+    {
+      "id": "math-ai-3-trig",
+      "name": "3 Right-angled and non-right-angled trigonometry",
+      "items": [
+        {
+          "id": "math-ai-3-trig-01",
+          "type": "mcq",
+          "q": "In a right-angled triangle, which ratio equals sin θ?",
+          "choices": [
+            "adjacent ÷ hypotenuse",
+            "opposite ÷ adjacent",
+            "opposite ÷ hypotenuse",
+            "hypotenuse ÷ opposite"
+          ],
+          "answer": 2,
+          "explain": "SOH CAH TOA: Sine = Opposite ÷ Hypotenuse, Cosine = Adjacent ÷ Hypotenuse, Tangent = Opposite ÷ Adjacent.",
+          "explainTr": "SOH CAH TOA: Sine = Opposite ÷ Hypotenuse, Cosine = Adjacent ÷ Hypotenuse, Tangent = Opposite ÷ Adjacent. Opposite, açının karşısındaki kenardır."
+        },
+        {
+          "id": "math-ai-3-trig-02",
+          "type": "mcq",
+          "q": "An angle of elevation is measured…",
+          "choices": [
+            "upward from the horizontal",
+            "downward from the horizontal",
+            "outward from the vertical",
+            "between the two shorter sides"
+          ],
+          "answer": 0,
+          "explain": "Elevation means looking up: it is the angle between the horizontal and the line of sight to an object above you. Depression is the same idea looking down.",
+          "explainTr": "Elevation yukarı bakmak demektir: yatay ile yukarıdaki nesneye bakış doğrultusu arasındaki açıdır. Angle of depression ise aşağı bakarken ölçülür."
+        },
+        {
+          "id": "math-ai-3-trig-03",
+          "type": "cloze",
+          "q": "A right-angled triangle has shorter sides of 6 cm and 8 cm. Its hypotenuse is ___ cm.",
+          "answers": [
+            "10",
+            "10.0",
+            "ten"
+          ],
+          "explain": "Pythagoras: c² = 6² + 8² = 36 + 64 = 100, so c = √100 = 10.",
+          "explainTr": "Pythagoras: c² = 6² + 8² = 36 + 64 = 100, yani c = √100 = 10. Hypotenuse her zaman en uzun kenardır."
+        },
+        {
+          "id": "math-ai-3-trig-04",
+          "type": "match",
+          "q": "Match what you know about a triangle to the best method for finding the unknown.",
+          "pairs": [
+            [
+              "Right angle; two sides known, need the third",
+              "Pythagoras' theorem"
+            ],
+            [
+              "Right angle; one side and one angle known",
+              "SOH CAH TOA"
+            ],
+            [
+              "No right angle; two angles and one side known",
+              "Sine rule"
+            ],
+            [
+              "No right angle; two sides and the angle between",
+              "Cosine rule"
+            ]
+          ],
+          "explain": "With a right angle: Pythagoras for sides only, SOH CAH TOA when an angle is involved. Otherwise the sine rule needs a side and its opposite angle; the cosine rule fits two sides with the included angle.",
+          "explainTr": "Dik açı varsa: yalnız kenarlar için Pythagoras, açı da varsa SOH CAH TOA. Dik açı yoksa: sine rule için bir kenar ve karşısındaki açı gerekir; iki kenar ve aradaki açı varsa cosine rule kullanılır."
+        },
+        {
+          "id": "math-ai-3-trig-05",
+          "type": "tf",
+          "q": "The cosine rule can be used to find an angle when all three sides of a triangle are known.",
+          "answer": true,
+          "explain": "Rearranged, the cosine rule gives cos A = (b² + c² − a²) ÷ (2bc), which needs only the three side lengths.",
+          "explainTr": "Cosine rule yeniden düzenlenince cos A = (b² + c² − a²) ÷ (2bc) olur; bunun için yalnızca üç kenar uzunluğu yeterlidir."
+        },
+        {
+          "id": "math-ai-3-trig-06",
+          "type": "mcq",
+          "q": "Which formula gives the area of a triangle with sides a and b and included angle C?",
+          "choices": [
+            "½ab cos C",
+            "ab sin C",
+            "½(a + b) sin C",
+            "½ab sin C"
+          ],
+          "answer": 3,
+          "explain": "b sin C is the height of the triangle when a is the base, so area = ½ × base × height = ½ab sin C.",
+          "explainTr": "Taban a alınınca b sin C üçgenin yüksekliğidir; bu yüzden area = ½ × taban × yükseklik = ½ab sin C olur."
+        },
+        {
+          "id": "math-ai-3-trig-07",
+          "type": "order",
+          "q": "Put the steps for finding a missing side in a right-angled triangle in order.",
+          "items": [
+            "Label the sides: opposite, adjacent, hypotenuse",
+            "Choose the ratio that links the known and unknown sides",
+            "Write the equation, e.g. sin θ = opp ÷ hyp",
+            "Rearrange to make the unknown side the subject",
+            "Calculate on the GDC and round to 3 s.f."
+          ],
+          "explain": "Labelling the sides relative to the angle tells you which of sin, cos or tan connects what you know to what you need.",
+          "explainTr": "Kenarları açıya göre adlandırmak (opposite, adjacent, hypotenuse), sin, cos ve tan'dan hangisinin bilineni bilinmeyene bağladığını gösterir."
+        },
+        {
+          "id": "math-ai-3-trig-08",
+          "type": "cloze",
+          "q": "A triangle has sides of 4 cm and 5 cm with an included angle of 30°. Its area is ___ cm².",
+          "answers": [
+            "5",
+            "5.0",
+            "5,0"
+          ],
+          "explain": "Area = ½ab sin C = ½ × 4 × 5 × sin 30° = 10 × 0.5 = 5.",
+          "explainTr": "Area = ½ab sin C = ½ × 4 × 5 × sin 30° = 10 × 0.5 = 5. sin 30° = 0.5 olduğunu hatırla."
+        }
+      ]
+    },
+    {
+      "id": "math-ai-3-geo",
+      "name": "3 Volume, surface area and 3D geometry",
+      "items": [
+        {
+          "id": "math-ai-3-geo-01",
+          "type": "mcq",
+          "q": "Which expression gives the volume of any prism?",
+          "choices": [
+            "Perimeter of cross-section × length",
+            "Area of cross-section × length",
+            "⅓ × area of cross-section × length",
+            "Area of cross-section + length"
+          ],
+          "answer": 1,
+          "explain": "A prism has the same cross-section all the way along, so its volume is that area multiplied by the length.",
+          "explainTr": "Prism'in kesiti (cross-section) boyunca hep aynıdır; bu yüzden volume, kesit alanı ile uzunluğun çarpımıdır."
+        },
+        {
+          "id": "math-ai-3-geo-02",
+          "type": "match",
+          "q": "Match each solid to its volume formula.",
+          "pairs": [
+            [
+              "Cuboid",
+              "l × w × h"
+            ],
+            [
+              "Cylinder",
+              "πr²h"
+            ],
+            [
+              "Cone",
+              "⅓πr²h"
+            ],
+            [
+              "Sphere",
+              "(4/3)πr³"
+            ],
+            [
+              "Hemisphere",
+              "(2/3)πr³"
+            ]
+          ],
+          "explain": "Cylinder = circular base area × height. A cone is one third of that cylinder, and a hemisphere is half of a sphere.",
+          "explainTr": "Cylinder = daire taban alanı × yükseklik. Cone bu silindirin üçte biridir; hemisphere ise sphere'in yarısıdır."
+        },
+        {
+          "id": "math-ai-3-geo-03",
+          "type": "cloze",
+          "q": "A cuboid measures 2 cm by 3 cm by 5 cm. Its volume is ___ cm³.",
+          "answers": [
+            "30"
+          ],
+          "explain": "Volume of a cuboid = length × width × height = 2 × 3 × 5 = 30.",
+          "explainTr": "Cuboid'in volume'u = uzunluk × genişlik × yükseklik = 2 × 3 × 5 = 30."
+        },
+        {
+          "id": "math-ai-3-geo-04",
+          "type": "tf",
+          "q": "A cone has one third of the volume of a cylinder with the same radius and height.",
+          "answer": true,
+          "explain": "Cylinder: V = πr²h. Cone: V = ⅓πr²h. A pyramid has the same relationship with a prism of equal base and height.",
+          "explainTr": "Cylinder: V = πr²h. Cone: V = ⅓πr²h. Aynı ilişki, tabanı ve yüksekliği eşit olan pyramid ile prism arasında da vardır."
+        },
+        {
+          "id": "math-ai-3-geo-05",
+          "type": "mcq",
+          "q": "Which formula gives the surface area of a sphere of radius r?",
+          "choices": [
+            "πr²",
+            "2πr²",
+            "(4/3)πr³",
+            "4πr²"
+          ],
+          "answer": 3,
+          "explain": "A sphere's surface area is four times the area of a circle with the same radius. (4/3)πr³ is its volume.",
+          "explainTr": "Sphere'in surface area'sı aynı yarıçaplı dairenin alanının dört katıdır. (4/3)πr³ ise volume formülüdür."
+        },
+        {
+          "id": "math-ai-3-geo-06",
+          "type": "cloze",
+          "q": "A cube has edges of length 2 cm. Its total surface area is ___ cm².",
+          "answers": [
+            "24"
+          ],
+          "explain": "Each face is a 2 × 2 square with area 4 cm², and a cube has 6 faces: 6 × 4 = 24.",
+          "explainTr": "Her yüz 2 × 2'lik bir karedir ve alanı 4 cm²'dir; küpün 6 yüzü vardır: 6 × 4 = 24. Surface area, tüm yüzlerin alanları toplamıdır."
+        },
+        {
+          "id": "math-ai-3-geo-07",
+          "type": "mcq",
+          "q": "A cuboid measures 3 cm × 4 cm × 12 cm. How long is its space diagonal (from one corner to the opposite corner)?",
+          "choices": [
+            "5 cm",
+            "19 cm",
+            "13 cm",
+            "169 cm"
+          ],
+          "answer": 2,
+          "explain": "Space diagonal = √(3² + 4² + 12²) = √(9 + 16 + 144) = √169 = 13. It is Pythagoras used in three dimensions.",
+          "explainTr": "Space diagonal = √(3² + 4² + 12²) = √(9 + 16 + 144) = √169 = 13. Bu, Pythagoras'ın üç boyutta kullanılmasıdır."
+        },
+        {
+          "id": "math-ai-3-geo-08",
+          "type": "order",
+          "q": "Put the steps for finding the angle between a cuboid's space diagonal and its base in order.",
+          "items": [
+            "Sketch the right-angled triangle containing the angle",
+            "Use Pythagoras to find the diagonal of the base",
+            "Write tan θ = height ÷ base diagonal",
+            "Use tan⁻¹ on the GDC to find θ"
+          ],
+          "explain": "The triangle is made by the space diagonal, the base diagonal and the vertical edge. The height is opposite the angle and the base diagonal is adjacent.",
+          "explainTr": "Üçgen; space diagonal, taban köşegeni ve dikey kenardan oluşur. Yükseklik açının karşısındadır (opposite), taban köşegeni ise komşusudur (adjacent)."
+        }
+      ]
+    },
+    {
+      "id": "math-ai-4-desc",
+      "name": "4 Descriptive statistics",
+      "items": [
+        {
+          "id": "math-ai-4-desc-01",
+          "type": "mcq",
+          "q": "Which measure is the middle value of a data set once it is put in order?",
+          "choices": [
+            "Mean",
+            "Median",
+            "Mode",
+            "Range"
+          ],
+          "answer": 1,
+          "explain": "The median splits ordered data in half: 50 % of the values are below it and 50 % are above it.",
+          "explainTr": "Median, sıralanmış veriyi ikiye böler: değerlerin %50'si altında, %50'si üstündedir."
+        },
+        {
+          "id": "math-ai-4-desc-02",
+          "type": "cloze",
+          "q": "The mean of 2, 4, 6 and 8 is ___.",
+          "answers": [
+            "5",
+            "5.0",
+            "five"
+          ],
+          "explain": "Mean = sum ÷ number of values = (2 + 4 + 6 + 8) ÷ 4 = 20 ÷ 4 = 5.",
+          "explainTr": "Mean = toplam ÷ veri sayısı = (2 + 4 + 6 + 8) ÷ 4 = 20 ÷ 4 = 5."
+        },
+        {
+          "id": "math-ai-4-desc-03",
+          "type": "mcq",
+          "q": "How is the interquartile range (IQR) calculated?",
+          "choices": [
+            "Q₃ − Q₁",
+            "Q₃ + Q₁",
+            "Maximum − minimum",
+            "Q₃ ÷ Q₁"
+          ],
+          "answer": 0,
+          "explain": "The IQR is the spread of the middle 50 % of the data, from the lower quartile Q₁ to the upper quartile Q₃.",
+          "explainTr": "IQR, verinin ortadaki %50'sinin yayılımıdır: lower quartile Q₁'den upper quartile Q₃'e kadar olan aralık."
+        },
+        {
+          "id": "math-ai-4-desc-04",
+          "type": "order",
+          "q": "Put the five values shown on a box-and-whisker plot in order from left to right.",
+          "items": [
+            "Minimum",
+            "Lower quartile Q₁",
+            "Median",
+            "Upper quartile Q₃",
+            "Maximum"
+          ],
+          "explain": "The box runs from Q₁ to Q₃ with the median marked inside; the whiskers reach out to the minimum and the maximum.",
+          "explainTr": "Kutu Q₁'den Q₃'e uzanır ve içinde median işaretlidir; bıyıklar (whiskers) minimum ve maximum değere kadar gider."
+        },
+        {
+          "id": "math-ai-4-desc-05",
+          "type": "match",
+          "q": "Match each GDC one-variable statistics output to its meaning.",
+          "pairs": [
+            [
+              "x̄",
+              "Mean of the data"
+            ],
+            [
+              "σx",
+              "Standard deviation"
+            ],
+            [
+              "n",
+              "Number of data values"
+            ],
+            [
+              "Med",
+              "Median"
+            ],
+            [
+              "Q₁",
+              "Lower quartile"
+            ]
+          ],
+          "explain": "x̄ (x-bar) is the mean, σx is the standard deviation used in this course, n counts the data values, and Q₁ is the value that 25 % of the data lie below.",
+          "explainTr": "x̄ (x-bar) mean'dir, σx bu derste kullanılan standard deviation'dır, n veri sayısıdır; Q₁ (lower quartile) ise verinin %25'inin altında kaldığı değerdir."
+        },
+        {
+          "id": "math-ai-4-desc-06",
+          "type": "tf",
+          "q": "The median is strongly affected by one extreme outlier.",
+          "answer": false,
+          "explain": "The median depends only on the middle position, so one extreme value barely changes it. The mean uses every value, so it is pulled towards an outlier.",
+          "explainTr": "Median yalnızca ortadaki konuma bağlıdır; tek bir uç değer onu neredeyse hiç değiştirmez. Mean ise tüm değerleri kullandığı için outlier'a doğru kayar."
+        },
+        {
+          "id": "math-ai-4-desc-07",
+          "type": "cloze",
+          "q": "The median of the data 4, 9, 5, 4, 8 is ___.",
+          "answers": [
+            "5",
+            "five"
+          ],
+          "explain": "Order the data first: 4, 4, 5, 8, 9. The middle (third) value is 5.",
+          "explainTr": "Önce veriyi sırala: 4, 4, 5, 8, 9. Ortadaki (üçüncü) değer 5'tir. Median bulmadan önce veri mutlaka sıralanır."
+        },
+        {
+          "id": "math-ai-4-desc-08",
+          "type": "mcq",
+          "q": "A data set has Q₁ = 10 and Q₃ = 18. Above which value is a data point classed as an outlier?",
+          "choices": [
+            "22",
+            "26",
+            "27",
+            "30"
+          ],
+          "answer": 3,
+          "explain": "IQR = 18 − 10 = 8. Upper boundary = Q₃ + 1.5 × IQR = 18 + 12 = 30.",
+          "explainTr": "IQR = 18 − 10 = 8. Üst sınır = Q₃ + 1.5 × IQR = 18 + 12 = 30. Bundan büyük değerler outlier sayılır."
+        }
+      ]
+    },
+    {
+      "id": "math-ai-4-corr",
+      "name": "4 Correlation and regression",
+      "items": [
+        {
+          "id": "math-ai-4-corr-01",
+          "type": "mcq",
+          "q": "Between which two values does Pearson's correlation coefficient r always lie?",
+          "choices": [
+            "0 and 1",
+            "−1 and 1",
+            "0 and 100",
+            "−100 and 100"
+          ],
+          "answer": 1,
+          "explain": "r = 1 is a perfect positive linear correlation, r = −1 is a perfect negative one, and r = 0 means no linear correlation.",
+          "explainTr": "r = 1 mükemmel pozitif, r = −1 mükemmel negatif linear correlation demektir; r = 0 ise doğrusal ilişki olmadığını gösterir."
+        },
+        {
+          "id": "math-ai-4-corr-02",
+          "type": "match",
+          "q": "Match each value of r to the correlation it describes.",
+          "pairs": [
+            [
+              "r = 0.98",
+              "Strong positive"
+            ],
+            [
+              "r = −0.95",
+              "Strong negative"
+            ],
+            [
+              "r = 0.3",
+              "Weak positive"
+            ],
+            [
+              "r = −0.3",
+              "Weak negative"
+            ],
+            [
+              "r = 0",
+              "No linear correlation"
+            ]
+          ],
+          "explain": "The sign of r gives the direction (up or down). The closer r is to 1 or −1, the stronger the linear relationship.",
+          "explainTr": "r'nin işareti yönü gösterir (artan ya da azalan). r, 1'e veya −1'e ne kadar yakınsa linear correlation o kadar güçlüdür."
+        },
+        {
+          "id": "math-ai-4-corr-03",
+          "type": "tf",
+          "q": "A strong correlation between two variables proves that one causes the other.",
+          "answer": false,
+          "explain": "Correlation only shows that two variables change together. A third factor, or coincidence, could explain the pattern.",
+          "explainTr": "Correlation yalnızca iki değişkenin birlikte değiştiğini gösterir. Bunun nedeni üçüncü bir etken ya da tesadüf olabilir; causation kanıtlanmış olmaz."
+        },
+        {
+          "id": "math-ai-4-corr-04",
+          "type": "cloze",
+          "q": "Using a regression line to predict a value outside the range of the data is called ___.",
+          "answers": [
+            "extrapolation",
+            "extrapolating",
+            "extrapolate"
+          ],
+          "explain": "Outside the data range there is no evidence that the linear pattern continues, so these predictions are unreliable. Predicting inside the range is interpolation.",
+          "explainTr": "Veri aralığının dışında doğrusal ilişkinin sürdüğüne dair kanıt yoktur; bu yüzden extrapolation güvenilir değildir. Aralığın içindeki tahmin interpolation'dır."
+        },
+        {
+          "id": "math-ai-4-corr-05",
+          "type": "mcq",
+          "q": "Which coefficient is used when the data are ranked, or when the trend is always increasing but not linear?",
+          "choices": [
+            "Pearson's r",
+            "The gradient of the regression line",
+            "Spearman's rank coefficient rₛ",
+            "The standard deviation"
+          ],
+          "answer": 2,
+          "explain": "Spearman's rₛ is Pearson's r calculated on the ranks, so it measures whether one variable consistently goes up (or down) as the other goes up.",
+          "explainTr": "Spearman's rₛ, sıra numaraları (ranks) üzerinden hesaplanan Pearson r'dir; biri artarken diğerinin sürekli artıp artmadığını (ya da azaldığını) ölçer."
+        },
+        {
+          "id": "math-ai-4-corr-06",
+          "type": "order",
+          "q": "Put the steps for making a prediction with a regression line on the GDC in order.",
+          "items": [
+            "Enter the x-values and y-values into two lists",
+            "Run linear regression (y = ax + b) on the GDC",
+            "Read off a, b and the value of r",
+            "Write the equation y = ax + b using those values",
+            "Substitute the given x-value to predict y"
+          ],
+          "explain": "The GDC finds the line of best fit from the lists. Only when you have its equation can you substitute an x-value to predict y.",
+          "explainTr": "GDC listelerden en uygun doğruyu (regression line) bulur. Ancak denklemi elde ettikten sonra x değerini yerine koyup y'yi tahmin edebilirsin."
+        },
+        {
+          "id": "math-ai-4-corr-07",
+          "type": "cloze",
+          "q": "A regression line is y = 2x + 5. The predicted value of y when x = 10 is ___.",
+          "answers": [
+            "25"
+          ],
+          "explain": "Substitute x = 10: y = 2 × 10 + 5 = 25.",
+          "explainTr": "x = 10 yerine koy: y = 2 × 10 + 5 = 25. Regression line ile tahmin, x'i denklemde yerine koymaktır."
+        },
+        {
+          "id": "math-ai-4-corr-08",
+          "type": "mcq",
+          "q": "A regression line is h = 6t + 50, where h is a seedling's height in mm after t weeks. What does 50 represent?",
+          "choices": [
+            "The predicted height in mm at t = 0",
+            "The growth in mm each week",
+            "The number of weeks to reach 6 mm",
+            "The strength of the correlation"
+          ],
+          "answer": 0,
+          "explain": "When t = 0, h = 6 × 0 + 50 = 50, so 50 is the predicted starting height. The gradient 6 is the growth per week.",
+          "explainTr": "t = 0 iken h = 50 olur; yani 50, tahmin edilen başlangıç boyudur (y-intercept). Gradient olan 6 ise haftalık büyümedir."
+        }
+      ]
+    },
+    {
+      "id": "math-ai-4-prob",
+      "name": "4 Probability",
+      "items": [
+        {
+          "id": "math-ai-4-prob-01",
+          "type": "mcq",
+          "q": "A bag holds 3 red and 7 blue counters. One counter is picked at random. What is P(red)?",
+          "choices": [
+            "3/7",
+            "7/10",
+            "1/3",
+            "3/10"
+          ],
+          "answer": 3,
+          "explain": "P = favourable outcomes ÷ total outcomes. There are 3 red counters out of 3 + 7 = 10 in total.",
+          "explainTr": "Probability = istenen sonuç sayısı ÷ toplam sonuç sayısı. Toplam 3 + 7 = 10 pulun 3'ü kırmızıdır."
+        },
+        {
+          "id": "math-ai-4-prob-02",
+          "type": "match",
+          "q": "Match each probability notation to its meaning.",
+          "pairs": [
+            [
+              "P(A′)",
+              "A does not happen"
+            ],
+            [
+              "P(A ∩ B)",
+              "Both A and B happen"
+            ],
+            [
+              "P(A ∪ B)",
+              "A or B or both happen"
+            ],
+            [
+              "P(A | B)",
+              "A happens, given that B has happened"
+            ],
+            [
+              "n(A)",
+              "Number of outcomes in A"
+            ]
+          ],
+          "explain": "′ is the complement (not), ∩ is the intersection (and), ∪ is the union (or), and the bar | is read as 'given'.",
+          "explainTr": "′ complement'tir (değil), ∩ intersection'dır (ve), ∪ union'dır (veya), dik çizgi | ise 'given' (verildiğinde) diye okunur."
+        },
+        {
+          "id": "math-ai-4-prob-03",
+          "type": "cloze",
+          "q": "P(A) = 0.3. The probability that A does not happen, P(A′), is ___.",
+          "answers": [
+            "0.7",
+            "0,7",
+            ".7",
+            "0.70",
+            "7/10",
+            "70%"
+          ],
+          "explain": "An event either happens or it does not, so P(A) + P(A′) = 1 and P(A′) = 1 − 0.3 = 0.7.",
+          "explainTr": "Bir olay ya gerçekleşir ya gerçekleşmez; bu yüzden P(A) + P(A′) = 1 ve P(A′) = 1 − 0.3 = 0.7 olur (complement)."
+        },
+        {
+          "id": "math-ai-4-prob-04",
+          "type": "tf",
+          "q": "If A and B are mutually exclusive, then P(A ∩ B) = 0.",
+          "answer": true,
+          "explain": "Mutually exclusive events cannot happen at the same time, so the probability of both happening is zero.",
+          "explainTr": "Mutually exclusive olaylar aynı anda gerçekleşemez; bu yüzden ikisinin birlikte olma olasılığı sıfırdır."
+        },
+        {
+          "id": "math-ai-4-prob-05",
+          "type": "mcq",
+          "q": "Which rule is true when A and B are independent events?",
+          "choices": [
+            "P(A ∩ B) = P(A) × P(B)",
+            "P(A ∩ B) = P(A) + P(B)",
+            "P(A ∩ B) = 0",
+            "P(A ∪ B) = P(A) × P(B)"
+          ],
+          "answer": 0,
+          "explain": "Independent means one event does not change the chance of the other, so the probability of both is found by multiplying.",
+          "explainTr": "Independent, bir olayın diğerinin olasılığını değiştirmemesi demektir; ikisinin birlikte olma olasılığı çarpılarak bulunur."
+        },
+        {
+          "id": "math-ai-4-prob-06",
+          "type": "cloze",
+          "q": "An event has probability 0.2 in each trial. In 50 trials, the expected number of times it happens is ___.",
+          "answers": [
+            "10",
+            "ten"
+          ],
+          "explain": "Expected number = number of trials × probability = 50 × 0.2 = 10.",
+          "explainTr": "Expected number = deneme sayısı × olasılık = 50 × 0.2 = 10."
+        },
+        {
+          "id": "math-ai-4-prob-07",
+          "type": "order",
+          "q": "Put the steps for using a tree diagram for two events in order.",
+          "items": [
+            "Draw and label the branches for the first event",
+            "Draw and label second-event branches from each end",
+            "Multiply along the branches of each path",
+            "Add the results of the paths you need"
+          ],
+          "explain": "Multiply along a path ('and'), then add the different paths that give the outcome you want ('or').",
+          "explainTr": "Tree diagram'da bir yol boyunca olasılıklar çarpılır ('ve'); istenen sonucu veren farklı yollar ise toplanır ('veya')."
+        },
+        {
+          "id": "math-ai-4-prob-08",
+          "type": "mcq",
+          "q": "P(A) = 0.5, P(B) = 0.4 and P(A ∩ B) = 0.2. What is P(A ∪ B)?",
+          "choices": [
+            "0.9",
+            "0.2",
+            "0.7",
+            "1.1"
+          ],
+          "answer": 2,
+          "explain": "P(A ∪ B) = P(A) + P(B) − P(A ∩ B) = 0.5 + 0.4 − 0.2 = 0.7. Subtract the overlap so it is not counted twice.",
+          "explainTr": "P(A ∪ B) = P(A) + P(B) − P(A ∩ B) = 0.5 + 0.4 − 0.2 = 0.7. Kesişim (intersection) iki kez sayılmasın diye çıkarılır."
+        }
+      ]
+    },
+    {
+      "id": "math-ai-5-diff",
+      "name": "5 Introduction to differentiation",
+      "items": [
+        {
+          "id": "math-ai-5-diff-01",
+          "type": "mcq",
+          "q": "What does the derivative f′(a) tell you about the graph of f at x = a?",
+          "choices": [
+            "The y-coordinate of the point",
+            "The area under the curve",
+            "The gradient of the tangent",
+            "The x-intercept of the curve"
+          ],
+          "answer": 2,
+          "explain": "The derivative is the rate of change of f: the gradient of the curve, and of its tangent, at that point.",
+          "explainTr": "Derivative, f'nin değişim hızıdır: o noktada eğrinin ve tangent'ın gradient'ini verir."
+        },
+        {
+          "id": "math-ai-5-diff-02",
+          "type": "mcq",
+          "q": "f(x) = axⁿ. Which expression is f′(x)?",
+          "choices": [
+            "axⁿ⁻¹",
+            "anxⁿ",
+            "axⁿ⁺¹ ÷ (n + 1)",
+            "anxⁿ⁻¹"
+          ],
+          "answer": 3,
+          "explain": "Power rule: multiply by the power, then reduce the power by 1.",
+          "explainTr": "Power rule: önce kuvvetle çarp, sonra kuvveti 1 azalt."
+        },
+        {
+          "id": "math-ai-5-diff-03",
+          "type": "match",
+          "q": "Match each function to its derivative.",
+          "pairs": [
+            [
+              "x²",
+              "2x"
+            ],
+            [
+              "x³",
+              "3x²"
+            ],
+            [
+              "x⁴",
+              "4x³"
+            ],
+            [
+              "4x",
+              "4"
+            ],
+            [
+              "6",
+              "0"
+            ]
+          ],
+          "explain": "Use the power rule: bring the power down and reduce it by 1. The line 4x has constant gradient 4, and a constant has gradient 0.",
+          "explainTr": "Power rule'u kullan: kuvveti öne al ve 1 azalt. 4x doğrusunun gradient'i hep 4'tür; sabit bir sayının gradient'i ise 0'dır."
+        },
+        {
+          "id": "math-ai-5-diff-04",
+          "type": "tf",
+          "q": "The derivative of a constant function, such as f(x) = 7, is 0.",
+          "answer": true,
+          "explain": "The graph of f(x) = 7 is a horizontal line, and a horizontal line has gradient 0 everywhere.",
+          "explainTr": "f(x) = 7'nin grafiği yatay bir doğrudur; yatay doğrunun gradient'i her yerde 0'dır."
+        },
+        {
+          "id": "math-ai-5-diff-05",
+          "type": "cloze",
+          "q": "If y = 5x², then dy/dx = ___.",
+          "answers": [
+            "10x",
+            "10 x",
+            "10*x",
+            "10×x",
+            "10·x"
+          ],
+          "explain": "Multiply the coefficient by the power and reduce the power by 1: 5 × 2 × x¹ = 10x.",
+          "explainTr": "Katsayıyı kuvvetle çarp ve kuvveti 1 azalt: 5 × 2 × x¹ = 10x (power rule)."
+        },
+        {
+          "id": "math-ai-5-diff-06",
+          "type": "mcq",
+          "q": "f′(x) > 0 for every x in an interval. What does this tell you about f on that interval?",
+          "choices": [
+            "f is increasing",
+            "f is decreasing",
+            "f has a local maximum",
+            "f is negative"
+          ],
+          "answer": 0,
+          "explain": "A positive derivative means a positive gradient, so the graph goes uphill from left to right.",
+          "explainTr": "Derivative pozitifse gradient de pozitiftir; yani grafik soldan sağa doğru yükselir (increasing)."
+        },
+        {
+          "id": "math-ai-5-diff-07",
+          "type": "order",
+          "q": "Put the steps for finding a local maximum or minimum point of y = f(x) in order.",
+          "items": [
+            "Differentiate to find f′(x)",
+            "Set f′(x) = 0",
+            "Solve the equation for x",
+            "Substitute x into f(x) to find y"
+          ],
+          "explain": "At a local maximum or minimum the tangent is horizontal, so the gradient f′(x) is 0. The original function then gives the y-coordinate.",
+          "explainTr": "Local maximum ya da minimum'da tangent yataydır; yani gradient f′(x) = 0 olur. y koordinatı ise asıl fonksiyon f(x)'ten bulunur."
+        },
+        {
+          "id": "math-ai-5-diff-08",
+          "type": "cloze",
+          "q": "f(x) = x² + 3x. The gradient of the curve at x = 1 is ___.",
+          "answers": [
+            "5",
+            "five"
+          ],
+          "explain": "f′(x) = 2x + 3, so f′(1) = 2 × 1 + 3 = 5.",
+          "explainTr": "f′(x) = 2x + 3, yani f′(1) = 2 × 1 + 3 = 5. Bir noktadaki gradient, x değeri derivative'de yerine konarak bulunur."
+        }
+      ]
+    }
+  ]
+}

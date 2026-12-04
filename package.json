@@ -1,0 +1,13 @@
+{
+  "name": "ib-garden",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "description": "IB dersleri için aralıklı tekrar oyunu (PWA, bağımlılıksız)",
+  "scripts": {
+    "start": "node tools/serve.mjs",
+    "test": "node --test tests/*.test.js",
+    "validate": "node tools/validate-content.mjs"
+  }
+}

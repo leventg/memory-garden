@@ -1,0 +1,1518 @@
+{
+  "id": "bm",
+  "name": "Business Management",
+  "emoji": "💼",
+  "topics": [
+    {
+      "id": "bm-1-1",
+      "name": "1.1 What is a business?",
+      "items": [
+        {
+          "id": "bm-1-1-01",
+          "type": "mcq",
+          "q": "Which sector of the economy extracts raw materials from nature, for example by farming, fishing or mining?",
+          "choices": [
+            "Primary sector",
+            "Secondary sector",
+            "Tertiary sector",
+            "Quaternary sector"
+          ],
+          "answer": 0,
+          "explain": "Primary sector businesses take natural resources straight from the land or sea. The other sectors then process, sell or use them.",
+          "explainTr": "Primary sector, doğal kaynakları doğrudan topraktan ya da denizden çıkarır (tarım, balıkçılık, madencilik). Diğer sektörler bu ham maddeleri işler ya da satar."
+        },
+        {
+          "id": "bm-1-1-02",
+          "type": "tf",
+          "q": "Only organizations that make physical goods count as businesses.",
+          "answer": false,
+          "explain": "A business satisfies needs and wants with goods or services. A hairdresser or a bank sells no physical product but is still a business.",
+          "explainTr": "Bir business, ihtiyaç ve istekleri goods (mal) ya da services (hizmet) ile karşılar. Kuaför ya da banka fiziksel ürün satmaz ama yine de bir business'tır."
+        },
+        {
+          "id": "bm-1-1-03",
+          "type": "cloze",
+          "q": "Businesses that provide services, such as shops, hotels and airlines, belong to the ___ sector.",
+          "answers": [
+            "tertiary",
+            "tertiary sector"
+          ],
+          "explain": "The tertiary sector sells services rather than extracting raw materials (primary) or manufacturing goods (secondary).",
+          "explainTr": "Tertiary sector hizmet satar; ham madde çıkarmaz (primary) ve mal üretmez (secondary). Mağaza, otel ve havayolu bu yüzden tertiary sayılır."
+        },
+        {
+          "id": "bm-1-1-04",
+          "type": "mcq",
+          "q": "Which sector covers knowledge-based activities such as research and development and IT consultancy?",
+          "choices": [
+            "Secondary sector",
+            "Quaternary sector",
+            "Primary sector",
+            "Tertiary sector"
+          ],
+          "answer": 1,
+          "explain": "The quaternary sector is the part of the economy built on knowledge and information, such as research, IT and consultancy, rather than on physical goods or everyday services.",
+          "explainTr": "Quaternary sector, bilgiye ve uzmanlığa dayanan işleri kapsar: araştırma-geliştirme, bilişim, danışmanlık. Fiziksel mal ya da gündelik hizmet üretmez."
+        },
+        {
+          "id": "bm-1-1-05",
+          "type": "cloze",
+          "q": "A person who takes the risk of setting up and running a new business is called an ___.",
+          "answers": [
+            "entrepreneur"
+          ],
+          "explain": "Entrepreneurs spot an opportunity, organize the resources and accept the risk of failure in the hope of earning a reward.",
+          "explainTr": "Entrepreneur (girişimci) bir fırsatı görür, kaynakları bir araya getirir ve kazanç umuduyla başarısızlık riskini üstlenir."
+        },
+        {
+          "id": "bm-1-1-06",
+          "type": "match",
+          "q": "Match each business function to its main role.",
+          "pairs": [
+            [
+              "Human resources",
+              "Recruits, trains and looks after employees"
+            ],
+            [
+              "Finance and accounts",
+              "Manages money and keeps financial records"
+            ],
+            [
+              "Marketing",
+              "Finds out and meets customer needs"
+            ],
+            [
+              "Operations",
+              "Makes the good or delivers the service"
+            ]
+          ],
+          "explain": "Every business relies on these four functions working together: people, money, customers and production.",
+          "explainTr": "Her business dört temel function'a dayanır: human resources (insan), finance and accounts (para), marketing (müşteri) ve operations (üretim). Birlikte çalışmaları gerekir."
+        },
+        {
+          "id": "bm-1-1-07",
+          "type": "mcq",
+          "q": "Which of these is a common challenge for a new start-up business?",
+          "choices": [
+            "Diseconomies of scale",
+            "Too many levels of hierarchy",
+            "Difficulty raising enough finance",
+            "Having too much retained profit"
+          ],
+          "answer": 2,
+          "explain": "A start-up has no trading record and few assets, so banks and investors see it as risky and are reluctant to lend or invest.",
+          "explainTr": "Yeni kurulan bir start-up'ın geçmişi ve varlığı azdır; bankalar ve yatırımcılar onu riskli görür. Bu yüzden finance bulmak en yaygın zorluktur."
+        },
+        {
+          "id": "bm-1-1-08",
+          "type": "order",
+          "q": "Put the stages of the chain of production for a chocolate bar in order, from first to last.",
+          "items": [
+            "Cocoa beans are grown and harvested",
+            "Beans are transported to a factory",
+            "Factory turns the beans into chocolate bars",
+            "Bars are delivered to shops",
+            "Shops sell the bars to consumers"
+          ],
+          "explain": "Production moves from the primary sector (growing) to the secondary sector (manufacturing) and ends in the tertiary sector (retail), with transport linking the stages.",
+          "explainTr": "Üretim zinciri primary sector'da (yetiştirme) başlar, secondary sector'da (fabrika) devam eder ve tertiary sector'da (perakende satış) biter. Taşıma bu aşamaları birbirine bağlar."
+        }
+      ]
+    },
+    {
+      "id": "bm-1-2",
+      "name": "1.2 Types of business entities",
+      "items": [
+        {
+          "id": "bm-1-2-01",
+          "type": "mcq",
+          "q": "Which type of business is owned and controlled by a single person?",
+          "choices": [
+            "Partnership",
+            "Cooperative",
+            "Sole trader",
+            "Publicly held company"
+          ],
+          "answer": 2,
+          "explain": "A sole trader is the only owner, so that person makes all the decisions and keeps all the profit.",
+          "explainTr": "Sole trader işletmenin tek sahibidir; bu yüzden bütün kararları kendisi verir ve kârın tamamı ona kalır."
+        },
+        {
+          "id": "bm-1-2-02",
+          "type": "tf",
+          "q": "A sole trader has unlimited liability for the debts of the business.",
+          "answer": true,
+          "explain": "The law does not separate a sole trader from the business, so personal belongings such as a house can be used to pay business debts.",
+          "explainTr": "Hukuken sole trader ile işletmesi ayrı sayılmaz. Bu yüzden unlimited liability vardır: işletmenin borçları için evi gibi kişisel varlıkları da kullanılabilir."
+        },
+        {
+          "id": "bm-1-2-03",
+          "type": "cloze",
+          "q": "Shareholders of a company can lose only the money they invested in it. This protection is called ___ liability.",
+          "answers": [
+            "limited"
+          ],
+          "explain": "A company is a separate legal entity from its owners, so its debts belong to the company and not to the shareholders personally.",
+          "explainTr": "Şirket, sahiplerinden ayrı bir tüzel kişidir; borçlar şirkete aittir. Limited liability sayesinde shareholder yalnızca yatırdığı parayı kaybedebilir."
+        },
+        {
+          "id": "bm-1-2-04",
+          "type": "mcq",
+          "q": "Which type of business can sell its shares to the general public on a stock exchange?",
+          "choices": [
+            "Publicly held company",
+            "Privately held company",
+            "Partnership",
+            "Public sector organization"
+          ],
+          "answer": 0,
+          "explain": "Only a publicly held company may offer shares to anyone on a stock exchange. A privately held company cannot sell shares to the general public, and the public sector is owned by the government.",
+          "explainTr": "Yalnızca publicly held company hisselerini borsada herkese satabilir. Privately held company hisselerini halka satamaz. Public sector ise devlete ait kuruluşlardır; ikisini karıştırma."
+        },
+        {
+          "id": "bm-1-2-05",
+          "type": "cloze",
+          "q": "Organizations that are owned and controlled by the government belong to the ___ sector.",
+          "answers": [
+            "public",
+            "state"
+          ],
+          "explain": "The public sector is run by the state, usually to provide services such as schools or hospitals. The private sector is owned by individuals.",
+          "explainTr": "Public sector devletin sahip olduğu ve yönettiği kuruluşlardır (devlet okulu, hastane gibi). Private sector ise kişilere aittir."
+        },
+        {
+          "id": "bm-1-2-06",
+          "type": "mcq",
+          "q": "Which type of business is owned and run by its members, who each have one vote?",
+          "choices": [
+            "Privately held company",
+            "Partnership",
+            "Non-governmental organization (NGO)",
+            "Cooperative"
+          ],
+          "answer": 3,
+          "explain": "A cooperative exists to benefit its members, so control is democratic: one member, one vote, however much each person has invested.",
+          "explainTr": "Cooperative üyelerinin yararı için vardır. Bu yüzden yönetim demokratiktir: ne kadar yatırım yaparsa yapsın her üyenin bir oyu olur."
+        },
+        {
+          "id": "bm-1-2-07",
+          "type": "match",
+          "q": "Match each term to its meaning.",
+          "pairs": [
+            [
+              "Shareholder",
+              "A part-owner of a company"
+            ],
+            [
+              "Dividend",
+              "Share of profit paid to a company's owners"
+            ],
+            [
+              "Unlimited liability",
+              "Personal assets can be used to pay business debts"
+            ],
+            [
+              "Private sector",
+              "Businesses owned by individuals, not the state"
+            ],
+            [
+              "NGO",
+              "Non-profit body working for a social cause"
+            ]
+          ],
+          "explain": "These terms describe who owns a business, how owners are rewarded and how much risk they carry.",
+          "explainTr": "Bu terimler bir işletmenin kime ait olduğunu, sahiplerin nasıl kazandığını (dividend) ve ne kadar risk aldığını (unlimited liability) anlatır."
+        },
+        {
+          "id": "bm-1-2-08",
+          "type": "match",
+          "q": "Match each situation to the type of business entity.",
+          "pairs": [
+            [
+              "A plumber who owns the whole business alone",
+              "Sole trader"
+            ],
+            [
+              "Three lawyers who jointly own a law firm",
+              "Partnership"
+            ],
+            [
+              "A family firm whose shares are not sold to the public",
+              "Privately held company"
+            ],
+            [
+              "A firm whose shares trade on the stock exchange",
+              "Publicly held company"
+            ],
+            [
+              "Farmers who own a dairy together, one vote each",
+              "Cooperative"
+            ]
+          ],
+          "explain": "The number of owners, whether there are shares and who is allowed to buy them tell you which type of entity it is.",
+          "explainTr": "Kaç sahibi olduğuna, hisse (shares) olup olmadığına ve hisseleri kimin alabildiğine bakarak business entity türünü ayırt edebilirsin."
+        }
+      ]
+    },
+    {
+      "id": "bm-1-3",
+      "name": "1.3 Business objectives",
+      "items": [
+        {
+          "id": "bm-1-3-01",
+          "type": "mcq",
+          "q": "Which statement sets out where a business ultimately wants to be in the long-term future?",
+          "choices": [
+            "Mission statement",
+            "Vision statement",
+            "Tactical objective",
+            "Organizational chart"
+          ],
+          "answer": 1,
+          "explain": "A vision statement is aspirational and looks far ahead. A mission statement is about the present purpose of the business.",
+          "explainTr": "Vision statement geleceğe bakar: işletmenin uzun vadede olmak istediği yeri anlatır. Mission statement ise bugünkü amacını söyler."
+        },
+        {
+          "id": "bm-1-3-02",
+          "type": "cloze",
+          "q": "A ___ statement explains the present purpose of a business: what it does and who it serves.",
+          "answers": [
+            "mission"
+          ],
+          "explain": "The mission is about now, so it guides everyday decisions. The vision is the long-term dream the mission works towards.",
+          "explainTr": "Mission statement bugünle ilgilidir ve günlük kararlara yön verir. Vision ise mission'ın ulaşmaya çalıştığı uzun vadeli hayaldir."
+        },
+        {
+          "id": "bm-1-3-03",
+          "type": "tf",
+          "q": "Tactical objectives are short-term targets that help a business reach its strategic objectives.",
+          "answer": true,
+          "explain": "Strategic objectives are long-term goals for the whole organization. Tactical objectives break them into smaller, short-term steps.",
+          "explainTr": "Strategic objective tüm işletme için uzun vadeli hedeftir. Tactical objective bu büyük hedefi kısa vadeli, küçük adımlara böler."
+        },
+        {
+          "id": "bm-1-3-04",
+          "type": "cloze",
+          "q": "CSR stands for corporate social ___.",
+          "answers": [
+            "responsibility"
+          ],
+          "explain": "CSR means a business accepts a duty towards society and the environment, not only towards its owners.",
+          "explainTr": "CSR (corporate social responsibility), işletmenin yalnızca sahiplerine değil, topluma ve çevreye karşı da sorumluluk üstlenmesi demektir."
+        },
+        {
+          "id": "bm-1-3-05",
+          "type": "mcq",
+          "q": "Which of these is a strategic objective?",
+          "choices": [
+            "Raise this month's sales by 5%",
+            "Cut overtime hours next week",
+            "Become the market leader in Europe within ten years",
+            "Answer every customer email within one day"
+          ],
+          "answer": 2,
+          "explain": "It is long-term and concerns the direction of the whole business. The other three are short-term, narrow targets, so they are not strategic.",
+          "explainTr": "Bu hedef uzun vadelidir ve tüm işletmenin yönünü belirler; yani strategic objective'dir. Diğer üçü kısa vadeli ve dar hedeflerdir, strategic değildir."
+        },
+        {
+          "id": "bm-1-3-06",
+          "type": "match",
+          "q": "Match each type of business objective to an example.",
+          "pairs": [
+            [
+              "Growth",
+              "Open 20 new stores in three years"
+            ],
+            [
+              "Profit",
+              "Increase profit by 10% this year"
+            ],
+            [
+              "Protecting shareholder value",
+              "Keep the share price and dividends steady"
+            ],
+            [
+              "Ethical objective",
+              "Buy only from suppliers that treat workers fairly"
+            ]
+          ],
+          "explain": "Each example shows what the objective increases or protects: size, earnings, the owners' investment or doing what is morally right.",
+          "explainTr": "Her örnek, hedefin neyi artırdığını ya da koruduğunu gösterir: büyüklük (growth), kazanç (profit), sahiplerin yatırımı (shareholder value) ya da ahlaken doğru olan (ethical objective)."
+        },
+        {
+          "id": "bm-1-3-07",
+          "type": "mcq",
+          "q": "A clothing company funds local schools and cuts its carbon emissions, although this reduces profit. What is this behaviour called?",
+          "choices": [
+            "Corporate social responsibility",
+            "Profit maximization",
+            "Market penetration",
+            "Protecting shareholder value"
+          ],
+          "answer": 0,
+          "explain": "The company is accepting costs in order to benefit society and the environment, which is the idea behind CSR.",
+          "explainTr": "Şirket, topluma ve çevreye yarar sağlamak için maliyete katlanıyor. CSR (corporate social responsibility) tam olarak budur."
+        },
+        {
+          "id": "bm-1-3-08",
+          "type": "order",
+          "q": "Order these from the broadest and longest-term to the most specific and shortest-term.",
+          "items": [
+            "Vision statement",
+            "Strategic objectives",
+            "Tactical objectives",
+            "Day-to-day operational targets"
+          ],
+          "explain": "The vision gives the overall direction, strategic objectives turn it into long-term goals, and tactical and day-to-day targets break those into ever smaller steps.",
+          "explainTr": "Vision genel yönü verir; strategic objectives bunu uzun vadeli hedeflere çevirir; tactical objectives ve günlük hedefler de bunları giderek küçülen adımlara böler."
+        }
+      ]
+    },
+    {
+      "id": "bm-1-4",
+      "name": "1.4 Stakeholders",
+      "items": [
+        {
+          "id": "bm-1-4-01",
+          "type": "mcq",
+          "q": "What is a stakeholder?",
+          "choices": [
+            "A person who owns shares in a company",
+            "Any person or group with an interest in, or affected by, a business",
+            "A manager who runs the business day to day",
+            "A business that competes for the same customers"
+          ],
+          "answer": 1,
+          "explain": "The term is wide: employees, customers, suppliers and the local community all have a 'stake' because the business affects them. Owning shares is only one way to be a stakeholder.",
+          "explainTr": "Stakeholder geniş bir terimdir: çalışanlar, müşteriler, tedarikçiler ve yerel halk işletmeden etkilendiği için stakeholder'dır. Hisse sahibi olmak bunun yalnızca bir yoludur."
+        },
+        {
+          "id": "bm-1-4-02",
+          "type": "tf",
+          "q": "All stakeholders of a company are shareholders.",
+          "answer": false,
+          "explain": "It is the other way round: every shareholder is a stakeholder, but customers, employees and suppliers are stakeholders without owning any shares.",
+          "explainTr": "Tam tersi: her shareholder bir stakeholder'dır. Ama müşteriler, çalışanlar ve tedarikçiler hisse sahibi olmadan da stakeholder'dır."
+        },
+        {
+          "id": "bm-1-4-03",
+          "type": "cloze",
+          "q": "Employees, managers and shareholders are ___ stakeholders because they are part of the business.",
+          "answers": [
+            "internal"
+          ],
+          "explain": "Internal stakeholders work in or own the business. External stakeholders, such as customers and suppliers, are outside it but still affected by it.",
+          "explainTr": "Internal stakeholder işletmenin içindedir: orada çalışır ya da ona sahiptir. Müşteri ve tedarikçi gibi external stakeholder'lar dışarıdadır ama yine de etkilenir."
+        },
+        {
+          "id": "bm-1-4-04",
+          "type": "mcq",
+          "q": "Which of these is an external stakeholder of a business?",
+          "choices": [
+            "Employees",
+            "Managers",
+            "Shareholders",
+            "The local community"
+          ],
+          "answer": 3,
+          "explain": "The local community does not work in or own the business, but it is affected by the jobs, traffic and pollution the business creates.",
+          "explainTr": "Local community işletmede çalışmaz ve ona sahip değildir; bu yüzden external stakeholder'dır. Yine de işletmenin yarattığı iş, trafik ve kirlilikten etkilenir."
+        },
+        {
+          "id": "bm-1-4-05",
+          "type": "cloze",
+          "q": "People who own part of a company by holding its shares are called ___.",
+          "answers": [
+            "shareholders",
+            "shareholder",
+            "stockholders"
+          ],
+          "explain": "Each share is a small piece of ownership, so its holder is a part-owner who may receive dividends and vote at company meetings.",
+          "explainTr": "Her share (hisse) şirketin küçük bir parçasıdır. Hisseyi elinde tutan shareholder şirketin ortağıdır; dividend alabilir ve oy kullanabilir."
+        },
+        {
+          "id": "bm-1-4-06",
+          "type": "mcq",
+          "q": "Shareholders want higher dividends, while employees want higher wages. What does this show?",
+          "choices": [
+            "Stakeholders can have conflicting interests",
+            "Stakeholders always want the same outcome",
+            "Only shareholders count as stakeholders",
+            "Employees are external stakeholders"
+          ],
+          "answer": 0,
+          "explain": "Higher wages raise costs and lower the profit available for dividends, so one group gains at the other's expense. This is a stakeholder conflict.",
+          "explainTr": "Ücretler artarsa maliyet yükselir ve dividend için kalan kâr azalır. Bir grubun kazancı diğerinin kaybı olur; buna stakeholder conflict denir."
+        },
+        {
+          "id": "bm-1-4-07",
+          "type": "match",
+          "q": "Match each stakeholder group to its main interest in a business.",
+          "pairs": [
+            [
+              "Employees",
+              "Job security and fair pay"
+            ],
+            [
+              "Customers",
+              "Good quality products at fair prices"
+            ],
+            [
+              "Suppliers",
+              "Regular orders and being paid on time"
+            ],
+            [
+              "Government",
+              "Tax revenue and obeying the law"
+            ],
+            [
+              "Shareholders",
+              "Dividends and a rising share price"
+            ]
+          ],
+          "explain": "Each group wants something different from the business, which is why their interests can clash.",
+          "explainTr": "Her stakeholder grubu işletmeden farklı bir şey bekler: çalışan iş güvencesi, müşteri kalite, shareholder dividend ister. Çıkarların çatışabilmesinin nedeni budur."
+        },
+        {
+          "id": "bm-1-4-08",
+          "type": "match",
+          "q": "Match each business decision to the stakeholder group most likely to object.",
+          "pairs": [
+            [
+              "Cutting jobs to reduce costs",
+              "Employees"
+            ],
+            [
+              "Raising prices sharply",
+              "Customers"
+            ],
+            [
+              "Paying invoices 90 days late",
+              "Suppliers"
+            ],
+            [
+              "Cutting the dividend to fund expansion",
+              "Shareholders"
+            ],
+            [
+              "Running noisy night shifts at the factory",
+              "Local community"
+            ]
+          ],
+          "explain": "A decision that helps one group often costs another, so managers have to balance competing stakeholder interests.",
+          "explainTr": "Bir gruba yarayan karar çoğu zaman başka bir gruba zarar verir. Yöneticiler bu yüzden stakeholder çıkarlarını dengelemek zorundadır."
+        }
+      ]
+    },
+    {
+      "id": "bm-1-5",
+      "name": "1.5 Growth and evolution",
+      "items": [
+        {
+          "id": "bm-1-5-01",
+          "type": "mcq",
+          "q": "A bakery opens two new branches using its own retained profit. What type of growth is this?",
+          "choices": [
+            "External growth",
+            "Internal (organic) growth",
+            "A takeover",
+            "A joint venture"
+          ],
+          "answer": 1,
+          "explain": "The business is expanding with its own resources and without involving any other business, which is what makes growth internal.",
+          "explainTr": "İşletme başka bir işletmeyi işe karıştırmadan, kendi kaynaklarıyla büyüyor. Internal (organic) growth budur; external growth'ta başka bir işletme de vardır."
+        },
+        {
+          "id": "bm-1-5-02",
+          "type": "cloze",
+          "q": "The fall in average cost per unit as a business increases its scale of output is called ___ of scale.",
+          "answers": [
+            "economies",
+            "economy"
+          ],
+          "explain": "A larger firm can spread its fixed costs over more units and buy in bulk, so each unit becomes cheaper to make.",
+          "explainTr": "Büyük firma sabit maliyetleri daha çok ürüne yayar ve toplu alımda indirim alır; birim başına maliyet düşer. Buna economies of scale denir."
+        },
+        {
+          "id": "bm-1-5-03",
+          "type": "tf",
+          "q": "In a merger, two businesses agree to combine into one single business.",
+          "answer": true,
+          "explain": "A merger is a mutual agreement between both sides. In a takeover, one business buys control of the other, sometimes against its wishes.",
+          "explainTr": "Merger'da iki taraf da anlaşarak birleşir. Takeover'da ise bir işletme diğerinin kontrolünü satın alır; bazen karşı taraf istemese bile."
+        },
+        {
+          "id": "bm-1-5-04",
+          "type": "cloze",
+          "q": "When a business grows too large and its average cost per unit starts to rise, it suffers ___ of scale.",
+          "answers": [
+            "diseconomies",
+            "diseconomy"
+          ],
+          "explain": "Very large firms become harder to coordinate and communicate in, so inefficiency pushes the cost of each unit up.",
+          "explainTr": "Çok büyük firmalarda iletişim ve koordinasyon zorlaşır; verimsizlik birim maliyeti yükseltir. Buna diseconomies of scale denir."
+        },
+        {
+          "id": "bm-1-5-05",
+          "type": "mcq",
+          "q": "Which of these is a reason for a business to stay small?",
+          "choices": [
+            "To gain economies of scale",
+            "To increase its market power",
+            "The owner keeps control and stays close to customers",
+            "To spread risk across many markets"
+          ],
+          "answer": 2,
+          "explain": "A small business is easier to control and can give personal service. The other three are benefits of growing larger.",
+          "explainTr": "Küçük işletmeyi kontrol etmek kolaydır ve müşteriye kişisel hizmet verilebilir. Diğer üç seçenek büyümenin avantajlarıdır."
+        },
+        {
+          "id": "bm-1-5-06",
+          "type": "mcq",
+          "q": "Two companies set up a new, separate business that they own together, while both stay independent. What is this?",
+          "choices": [
+            "A merger",
+            "A strategic alliance",
+            "A takeover",
+            "A joint venture"
+          ],
+          "answer": 3,
+          "explain": "A joint venture creates a new legal entity owned by the partners. A strategic alliance is only an agreement to cooperate, with no new company.",
+          "explainTr": "Joint venture'da ortakların birlikte sahip olduğu yeni bir şirket kurulur. Strategic alliance ise yalnızca iş birliği anlaşmasıdır; yeni şirket kurulmaz."
+        },
+        {
+          "id": "bm-1-5-07",
+          "type": "match",
+          "q": "Match each method of external growth to its description.",
+          "pairs": [
+            [
+              "Merger",
+              "Two firms agree to combine into one"
+            ],
+            [
+              "Takeover",
+              "One firm buys a controlling stake in another"
+            ],
+            [
+              "Strategic alliance",
+              "Firms cooperate without forming a new company"
+            ],
+            [
+              "Franchising",
+              "Paying to use another firm's brand and business model"
+            ]
+          ],
+          "explain": "All four involve another business, which is what makes them external growth. They differ in who owns and controls what afterwards.",
+          "explainTr": "Dördünde de başka bir işletme vardır; bu yüzden hepsi external growth'tur. Aralarındaki fark, sonunda kimin neye sahip olduğu ve neyi kontrol ettiğidir."
+        },
+        {
+          "id": "bm-1-5-08",
+          "type": "match",
+          "q": "Match each situation to the correct concept.",
+          "pairs": [
+            [
+              "A supplier gives a discount for bulk buying",
+              "Internal economy of scale"
+            ],
+            [
+              "Communication slows as the firm becomes huge",
+              "Internal diseconomy of scale"
+            ],
+            [
+              "Skilled workers move to the area as the industry grows",
+              "External economy of scale"
+            ],
+            [
+              "Local roads become congested as the industry grows",
+              "External diseconomy of scale"
+            ]
+          ],
+          "explain": "Internal effects come from the firm's own size. External effects come from the growth of the whole industry and affect every firm in it.",
+          "explainTr": "Internal etkiler firmanın kendi büyüklüğünden doğar. External etkiler ise tüm sektörün büyümesinden gelir ve sektördeki her firmayı etkiler."
+        }
+      ]
+    },
+    {
+      "id": "bm-2-1",
+      "name": "2.1 Introduction to human resource management",
+      "items": [
+        {
+          "id": "bm-2-1-01",
+          "type": "mcq",
+          "q": "What is the main role of human resource management (HRM)?",
+          "choices": [
+            "Recording the income and spending of the business",
+            "Promoting products to customers",
+            "Organizing how goods are produced",
+            "Making sure the business has the right people with the right skills"
+          ],
+          "answer": 3,
+          "explain": "HRM manages the workforce: recruiting, training, rewarding and keeping staff so that the business can meet its objectives.",
+          "explainTr": "HRM işgücünü yönetir: işe alma, eğitim, ödüllendirme ve çalışanı elde tutma. Amaç, doğru becerilere sahip doğru kişilerin işletmede olmasıdır."
+        },
+        {
+          "id": "bm-2-1-02",
+          "type": "cloze",
+          "q": "Work based on short-term, freelance tasks instead of permanent jobs is known as the ___ economy.",
+          "answers": [
+            "gig"
+          ],
+          "explain": "The name comes from musicians' one-off 'gigs': workers are paid per task, which gives flexibility but little job security.",
+          "explainTr": "Gig economy'de çalışan, kalıcı iş yerine görev başına ücret alır. Esneklik sağlar ama iş güvencesi azdır."
+        },
+        {
+          "id": "bm-2-1-03",
+          "type": "tf",
+          "q": "An ageing population is an example of demographic change.",
+          "answer": true,
+          "explain": "Demographic change is any shift in the size or make-up of the population, such as its age structure. It alters the supply of workers available to firms.",
+          "explainTr": "Demographic change, nüfusun büyüklüğündeki ya da yapısındaki (örneğin yaş dağılımı) değişimdir. İşletmelerin bulabileceği işgücünü etkiler."
+        },
+        {
+          "id": "bm-2-1-04",
+          "type": "cloze",
+          "q": "The ability of workers to move between different jobs or locations is called labour ___.",
+          "answers": [
+            "mobility"
+          ],
+          "explain": "Mobile workers are easier to recruit and redeploy. If workers cannot or will not move, firms struggle to fill vacancies.",
+          "explainTr": "Labour mobility yüksekse işletme eleman bulmakta zorlanmaz. Çalışanlar iş ya da şehir değiştiremiyorsa açık pozisyonlar boş kalır."
+        },
+        {
+          "id": "bm-2-1-05",
+          "type": "mcq",
+          "q": "Which arrangement lets employees choose when they start and finish work, within agreed limits?",
+          "choices": [
+            "Job rotation",
+            "Flexi-time",
+            "Delayering",
+            "Piece rate"
+          ],
+          "answer": 1,
+          "explain": "With flexi-time the total hours stay the same but staff decide when to work them, which helps them fit work around their lives.",
+          "explainTr": "Flexi-time'da toplam çalışma saati aynı kalır, ama çalışan işe başlama ve bitirme saatini kendi seçer. Böylece işi hayatına daha kolay uydurur."
+        },
+        {
+          "id": "bm-2-1-06",
+          "type": "mcq",
+          "q": "Which of these is a common reason why employees resist change at work?",
+          "choices": [
+            "Fear of the unknown, such as losing their job",
+            "Clear communication from managers",
+            "Being involved in planning the change",
+            "Receiving training for new tasks"
+          ],
+          "answer": 0,
+          "explain": "People resist when they feel uncertain or threatened. The other three options are ways in which managers reduce resistance.",
+          "explainTr": "İnsanlar belirsizlik ya da tehdit hissedince değişime direnir (resistance to change). Diğer üç seçenek, yöneticilerin bu direnci azaltma yollarıdır."
+        },
+        {
+          "id": "bm-2-1-07",
+          "type": "match",
+          "q": "Match each situation to the factor that influences HR planning.",
+          "pairs": [
+            [
+              "More staff retire as the population ages",
+              "Demographic change"
+            ],
+            [
+              "Workers are unwilling to relocate to another city",
+              "Low labour mobility"
+            ],
+            [
+              "Skilled workers arrive from other countries",
+              "Immigration"
+            ],
+            [
+              "Staff ask to choose their own working hours",
+              "Flexi-time"
+            ],
+            [
+              "Drivers are paid per delivery through an app",
+              "Gig economy"
+            ]
+          ],
+          "explain": "HR planning has to respond to changes in who is available to work and in how people want to work.",
+          "explainTr": "HR planning, kimlerin çalışmaya hazır olduğundaki ve insanların nasıl çalışmak istediğindeki değişimlere uyum sağlamak zorundadır."
+        },
+        {
+          "id": "bm-2-1-08",
+          "type": "match",
+          "q": "Match each strategy for reducing resistance to change to what managers do.",
+          "pairs": [
+            [
+              "Communication",
+              "Explain clearly why the change is needed"
+            ],
+            [
+              "Participation",
+              "Involve employees in planning the change"
+            ],
+            [
+              "Training",
+              "Teach staff the skills the change requires"
+            ],
+            [
+              "Negotiation",
+              "Agree a deal with staff, such as extra rewards"
+            ]
+          ],
+          "explain": "Each strategy removes a cause of resistance: lack of information, lack of a say, lack of skills or fear of losing out.",
+          "explainTr": "Her strateji direncin bir nedenini ortadan kaldırır: bilgi eksikliği (communication), söz hakkı olmaması (participation), beceri eksikliği (training) ya da kayıp korkusu (negotiation)."
+        }
+      ]
+    },
+    {
+      "id": "bm-2-2",
+      "name": "2.2 Organizational structure",
+      "items": [
+        {
+          "id": "bm-2-2-01",
+          "type": "mcq",
+          "q": "What does span of control mean?",
+          "choices": [
+            "The number of levels in the hierarchy",
+            "The route by which orders pass down an organization",
+            "The number of subordinates who report directly to one manager",
+            "Passing authority for a task to a subordinate"
+          ],
+          "answer": 2,
+          "explain": "Span of control counts the people one manager is directly responsible for. A wide span means many subordinates, a narrow span means few.",
+          "explainTr": "Span of control, bir yöneticiye doğrudan bağlı çalışan sayısıdır. Wide span çok kişi, narrow span az kişi demektir."
+        },
+        {
+          "id": "bm-2-2-02",
+          "type": "cloze",
+          "q": "Passing authority for a task from a manager down to a subordinate is called ___.",
+          "answers": [
+            "delegation",
+            "delegating"
+          ],
+          "explain": "Delegation frees up the manager's time and can motivate the subordinate, although the manager remains responsible for the result.",
+          "explainTr": "Delegation yöneticiye zaman kazandırır ve çalışanı motive edebilir. Ama sonucun sorumluluğu yine yöneticide kalır."
+        },
+        {
+          "id": "bm-2-2-03",
+          "type": "tf",
+          "q": "A tall organizational structure usually has wide spans of control.",
+          "answer": false,
+          "explain": "A tall structure has many levels of hierarchy, so each manager supervises only a few people: spans are narrow. Wide spans belong to flat structures.",
+          "explainTr": "Tall structure'da çok sayıda hiyerarşi seviyesi vardır; her yönetici az kişiyi yönetir, yani span of control dardır (narrow). Wide span, flat structure'a özgüdür."
+        },
+        {
+          "id": "bm-2-2-04",
+          "type": "cloze",
+          "q": "Removing one or more levels of management from the hierarchy is called ___.",
+          "answers": [
+            "delayering",
+            "de-layering"
+          ],
+          "explain": "Taking out layers makes the structure flatter, which cuts management costs and shortens the chain of command.",
+          "explainTr": "Delayering ile yönetim katmanları çıkarılır; yapı daha flat olur, yönetim maliyeti düşer ve chain of command kısalır."
+        },
+        {
+          "id": "bm-2-2-05",
+          "type": "match",
+          "q": "Match each term to its meaning.",
+          "pairs": [
+            [
+              "Chain of command",
+              "Route by which orders pass down the hierarchy"
+            ],
+            [
+              "Levels of hierarchy",
+              "Number of layers of authority"
+            ],
+            [
+              "Bureaucracy",
+              "Many rules, procedures and paperwork"
+            ],
+            [
+              "Centralization",
+              "Decisions kept with senior managers at the top"
+            ],
+            [
+              "Decentralization",
+              "Decisions passed down to lower levels"
+            ]
+          ],
+          "explain": "These terms describe how authority and decision-making are arranged inside an organization.",
+          "explainTr": "Bu terimler bir organizasyonda yetkinin ve karar vermenin nasıl düzenlendiğini anlatır: kararı kim verir, emirler hangi yoldan iner, kaç katman vardır."
+        },
+        {
+          "id": "bm-2-2-06",
+          "type": "mcq",
+          "q": "An engineer reports to her department head and also to a project manager. Which structure is this?",
+          "choices": [
+            "Matrix structure",
+            "Tall structure",
+            "Centralized structure",
+            "Structure by region"
+          ],
+          "answer": 0,
+          "explain": "A matrix structure puts staff from different departments into project teams, so each person answers to two managers.",
+          "explainTr": "Matrix structure'da farklı departmanlardan çalışanlar proje ekiplerinde bir araya gelir. Bu yüzden her çalışanın iki yöneticisi olur."
+        },
+        {
+          "id": "bm-2-2-07",
+          "type": "order",
+          "q": "Put these roles in order from the top of the chain of command to the bottom.",
+          "items": [
+            "Chief executive officer (CEO)",
+            "Sales director",
+            "Regional sales manager",
+            "Sales team supervisor",
+            "Sales assistant"
+          ],
+          "explain": "Authority flows downwards: each level gives instructions to the one below and is accountable to the one above.",
+          "explainTr": "Chain of command'da yetki yukarıdan aşağı akar: her seviye altındakine talimat verir ve üstündekine hesap verir."
+        },
+        {
+          "id": "bm-2-2-08",
+          "type": "mcq",
+          "q": "In Handy's Shamrock Organization, which group are the full-time, permanent staff who are essential to the business?",
+          "choices": [
+            "Peripheral workers",
+            "Core workers",
+            "Outsourced workers",
+            "Franchisees"
+          ],
+          "answer": 1,
+          "explain": "Handy's shamrock has three leaves. The core is the small permanent team; peripheral workers are temporary or part-time, and outsourced workers are outside contractors.",
+          "explainTr": "Handy'nin Shamrock Organization modelinde üç yaprak vardır. Core workers küçük, kalıcı çekirdek ekiptir; peripheral workers geçici ya da yarı zamanlıdır; outsourced workers dışarıdan hizmet verir."
+        }
+      ]
+    },
+    {
+      "id": "bm-2-3",
+      "name": "2.3 Leadership and management",
+      "items": [
+        {
+          "id": "bm-2-3-01",
+          "type": "mcq",
+          "q": "Which leadership style gives employees the most freedom to make their own decisions?",
+          "choices": [
+            "Autocratic",
+            "Paternalistic",
+            "Democratic",
+            "Laissez-faire"
+          ],
+          "answer": 3,
+          "explain": "Laissez-faire is French for 'let them do it': the leader steps back and leaves staff to decide how to do their work.",
+          "explainTr": "Laissez-faire Fransızca 'bırakın yapsınlar' demektir. Lider geri çekilir; işin nasıl yapılacağına çalışanlar karar verir."
+        },
+        {
+          "id": "bm-2-3-02",
+          "type": "tf",
+          "q": "A democratic leader involves employees in decision-making.",
+          "answer": true,
+          "explain": "Democratic leaders ask for staff opinions before deciding, which tends to improve motivation but makes decisions slower.",
+          "explainTr": "Democratic leader karar vermeden önce çalışanların fikrini alır. Bu motivasyonu artırır ama karar vermeyi yavaşlatır."
+        },
+        {
+          "id": "bm-2-3-03",
+          "type": "cloze",
+          "q": "A leader who makes every decision alone and expects orders to be obeyed uses an ___ leadership style.",
+          "answers": [
+            "autocratic",
+            "authoritarian"
+          ],
+          "explain": "Autocratic leaders keep all the authority themselves. This is quick in a crisis but can demotivate staff who want a say.",
+          "explainTr": "Autocratic leader bütün yetkiyi kendinde tutar. Kriz anında hızlıdır ama söz hakkı isteyen çalışanların motivasyonunu düşürebilir."
+        },
+        {
+          "id": "bm-2-3-04",
+          "type": "cloze",
+          "q": "A leader who acts like a parent, deciding what is best for the employees, uses a ___ leadership style.",
+          "answers": [
+            "paternalistic"
+          ],
+          "explain": "The word comes from the Latin for 'father'. The leader still makes the decisions but does so with the employees' welfare in mind.",
+          "explainTr": "Paternalistic sözcüğü Latince 'baba'dan gelir. Kararı yine lider verir, ama çalışanların iyiliğini düşünerek verir."
+        },
+        {
+          "id": "bm-2-3-05",
+          "type": "match",
+          "q": "Match each leadership style to its description.",
+          "pairs": [
+            [
+              "Autocratic",
+              "Leader decides alone and gives orders"
+            ],
+            [
+              "Democratic",
+              "Staff take part in making decisions"
+            ],
+            [
+              "Laissez-faire",
+              "Staff are left to decide for themselves"
+            ],
+            [
+              "Paternalistic",
+              "Leader decides, guided by staff welfare"
+            ],
+            [
+              "Situational",
+              "Style changes to fit the circumstances"
+            ]
+          ],
+          "explain": "The styles differ in how much say employees have and in how far the leader adapts to the situation.",
+          "explainTr": "Leadership style'lar, çalışanların ne kadar söz hakkı olduğuna ve liderin duruma ne kadar uyum sağladığına göre ayrılır."
+        },
+        {
+          "id": "bm-2-3-06",
+          "type": "mcq",
+          "q": "A manager launches a product because of a gut feeling based on experience, not because of data. What is this approach called?",
+          "choices": [
+            "Scientific thinking",
+            "Intuitive thinking",
+            "Delegation",
+            "Democratic leadership"
+          ],
+          "answer": 1,
+          "explain": "Intuitive thinking relies on instinct and experience. Scientific thinking bases decisions on data and evidence.",
+          "explainTr": "Intuitive thinking sezgiye ve deneyime dayanır. Scientific thinking ise kararları veriye ve kanıta dayandırır."
+        },
+        {
+          "id": "bm-2-3-07",
+          "type": "mcq",
+          "q": "Which activity is most typical of leadership rather than management?",
+          "choices": [
+            "Planning budgets and schedules",
+            "Checking that procedures are followed",
+            "Inspiring people with a vision of the future",
+            "Organizing resources to meet set targets"
+          ],
+          "answer": 2,
+          "explain": "Leaders focus on people and direction: they inspire and motivate. Managers focus on tasks: planning, organizing and controlling.",
+          "explainTr": "Leadership insanlara ve yöne odaklanır: ilham verir, motive eder. Management ise görevlere odaklanır: planlama, organize etme ve kontrol."
+        },
+        {
+          "id": "bm-2-3-08",
+          "type": "order",
+          "q": "Order these leadership styles from the least to the most freedom given to employees.",
+          "items": [
+            "Autocratic",
+            "Paternalistic",
+            "Democratic",
+            "Laissez-faire"
+          ],
+          "explain": "Autocratic leaders give orders, paternalistic leaders decide but consider staff, democratic leaders share decisions, and laissez-faire leaders hand decisions over.",
+          "explainTr": "Autocratic lider emir verir; paternalistic lider kararı kendi verir ama çalışanı düşünür; democratic lider kararı paylaşır; laissez-faire lider kararı çalışana bırakır."
+        }
+      ]
+    },
+    {
+      "id": "bm-2-4",
+      "name": "2.4 Motivation and demotivation",
+      "items": [
+        {
+          "id": "bm-2-4-01",
+          "type": "mcq",
+          "q": "Which theorist developed scientific management, arguing that workers are motivated mainly by money?",
+          "choices": [
+            "Maslow",
+            "Herzberg",
+            "Taylor",
+            "McClelland"
+          ],
+          "answer": 2,
+          "explain": "Taylor saw workers as 'economic' beings, so he linked pay directly to output in order to make them more productive.",
+          "explainTr": "Taylor'a göre çalışanı asıl motive eden paradır. Bu yüzden scientific management'ta ücreti doğrudan üretim miktarına bağladı."
+        },
+        {
+          "id": "bm-2-4-02",
+          "type": "tf",
+          "q": "According to Herzberg, improving hygiene factors such as pay and working conditions motivates employees.",
+          "answer": false,
+          "explain": "Hygiene factors only prevent dissatisfaction. Herzberg argued that real motivation comes from the job itself, through achievement and recognition.",
+          "explainTr": "Herzberg'e göre hygiene factors (ücret, çalışma koşulları) yalnızca memnuniyetsizliği önler. Gerçek motivasyon işin kendisinden, başarı ve takdirden gelir."
+        },
+        {
+          "id": "bm-2-4-03",
+          "type": "cloze",
+          "q": "Herzberg called the factors that truly increase job satisfaction, such as recognition and responsibility, ___.",
+          "answers": [
+            "motivators",
+            "motivator",
+            "motivating factors",
+            "motivation factors"
+          ],
+          "explain": "Motivators come from the job itself and satisfy psychological needs, so they create lasting motivation.",
+          "explainTr": "Motivators işin kendisinden gelir (takdir, sorumluluk, başarı) ve psikolojik ihtiyaçları karşılar; bu yüzden kalıcı motivasyon yaratır."
+        },
+        {
+          "id": "bm-2-4-04",
+          "type": "order",
+          "q": "Put the levels of Maslow's hierarchy of needs in order, from the lowest to the highest.",
+          "items": [
+            "Physiological needs",
+            "Safety needs",
+            "Love and belonging needs",
+            "Esteem needs",
+            "Self-actualization"
+          ],
+          "explain": "Maslow argued that people satisfy basic survival needs first and only then are motivated by higher needs.",
+          "explainTr": "Maslow'a göre insan önce temel hayatta kalma ihtiyaçlarını (physiological, safety) karşılar; ancak ondan sonra daha üst ihtiyaçlar motive eder."
+        },
+        {
+          "id": "bm-2-4-05",
+          "type": "cloze",
+          "q": "A payment to sales staff based on the value of what they sell is called ___.",
+          "answers": [
+            "commission"
+          ],
+          "explain": "Commission ties pay to the sales made, so it rewards staff directly for selling more.",
+          "explainTr": "Commission, ücreti yapılan satışa bağlar; çalışan ne kadar çok satarsa o kadar çok kazanır."
+        },
+        {
+          "id": "bm-2-4-06",
+          "type": "mcq",
+          "q": "Which three needs make up McClelland's acquired needs theory?",
+          "choices": [
+            "Achievement, power and affiliation",
+            "Autonomy, competence and relatedness",
+            "Physiological, safety and esteem",
+            "Pay, security and status"
+          ],
+          "answer": 0,
+          "explain": "McClelland said these three needs are learned through life experience and that one of them is usually dominant in each person.",
+          "explainTr": "McClelland'a göre achievement, power ve affiliation ihtiyaçları yaşam deneyimiyle öğrenilir ve her insanda genellikle biri baskındır."
+        },
+        {
+          "id": "bm-2-4-07",
+          "type": "mcq",
+          "q": "In Deci and Ryan's self-determination theory, which need is about feeling in control of your own actions?",
+          "choices": [
+            "Competence",
+            "Relatedness",
+            "Affiliation",
+            "Autonomy"
+          ],
+          "answer": 3,
+          "explain": "Autonomy means acting from your own choice. Competence is feeling capable, and relatedness is feeling connected to other people.",
+          "explainTr": "Autonomy, kendi seçimine göre hareket etmektir. Competence kendini yeterli hissetmek, relatedness ise başkalarıyla bağ kurmaktır."
+        },
+        {
+          "id": "bm-2-4-08",
+          "type": "match",
+          "q": "Match each theorist to the idea.",
+          "pairs": [
+            [
+              "Taylor",
+              "Scientific management: pay linked to output"
+            ],
+            [
+              "Maslow",
+              "Hierarchy of five levels of needs"
+            ],
+            [
+              "Herzberg",
+              "Motivators and hygiene factors"
+            ],
+            [
+              "Adams",
+              "Equity: fairness compared with others"
+            ],
+            [
+              "Vroom",
+              "Expectancy: effort depends on expected reward"
+            ]
+          ],
+          "explain": "Taylor focused on pay, Maslow and Herzberg on needs, and Adams and Vroom on how workers think about fairness and expected rewards.",
+          "explainTr": "Taylor ücrete, Maslow ve Herzberg ihtiyaçlara odaklanır. Adams (equity theory) ve Vroom (expectancy theory) ise çalışanın adalet ve beklenen ödül hakkında nasıl düşündüğüne bakar."
+        }
+      ]
+    },
+    {
+      "id": "bm-3-2",
+      "name": "3.2 Sources of finance",
+      "items": [
+        {
+          "id": "bm-3-2-01",
+          "type": "mcq",
+          "q": "Which of these is an internal source of finance?",
+          "choices": [
+            "Bank overdraft",
+            "Retained profit",
+            "Trade credit",
+            "Share capital"
+          ],
+          "answer": 1,
+          "explain": "Retained profit is money the business has already earned and kept, so it comes from inside. The other three come from banks, suppliers or investors.",
+          "explainTr": "Retained profit işletmenin kendi kazanıp elinde tuttuğu paradır; yani internal source of finance'tır. Diğer üçü bankadan, tedarikçiden ya da yatırımcıdan gelir."
+        },
+        {
+          "id": "bm-3-2-02",
+          "type": "tf",
+          "q": "Share capital must be repaid to shareholders with interest.",
+          "answer": false,
+          "explain": "Share capital is permanent: it is never repaid. Shareholders are rewarded with dividends, which are paid from profit and are not guaranteed. Interest is paid on loans.",
+          "explainTr": "Share capital kalıcıdır, geri ödenmez. Shareholder'lar kârdan dividend alır; bu da garanti değildir. Interest (faiz) ise loan için ödenir."
+        },
+        {
+          "id": "bm-3-2-03",
+          "type": "cloze",
+          "q": "Receiving supplies now and paying the supplier later, for example after 30 days, is called trade ___.",
+          "answers": [
+            "credit"
+          ],
+          "explain": "The supplier is in effect lending to the business for a short time, which helps its cash flow without any interest charge.",
+          "explainTr": "Trade credit'te tedarikçi işletmeye kısa süreliğine borç vermiş gibi olur. Faiz ödenmez ve cash flow rahatlar."
+        },
+        {
+          "id": "bm-3-2-04",
+          "type": "cloze",
+          "q": "Raising small amounts of money from a large number of people, usually online, is called ___.",
+          "answers": [
+            "crowdfunding",
+            "crowd funding",
+            "crowd-funding"
+          ],
+          "explain": "Many small contributions from 'the crowd' add up to a large sum, which helps start-ups that banks consider too risky.",
+          "explainTr": "Crowdfunding'de kalabalıktan gelen çok sayıda küçük katkı büyük bir toplam oluşturur. Bankaların riskli bulduğu start-up'lar için işe yarar."
+        },
+        {
+          "id": "bm-3-2-05",
+          "type": "mcq",
+          "q": "A business needs to cover a cash shortage that will last two weeks. Which source of finance is most appropriate?",
+          "choices": [
+            "Share capital",
+            "A ten-year bank loan",
+            "Bank overdraft",
+            "Sale of its factory"
+          ],
+          "answer": 2,
+          "explain": "An overdraft is flexible short-term finance: the firm borrows only what it needs for as long as it needs. Long-term sources are a poor match for a short-term need.",
+          "explainTr": "Overdraft esnek ve kısa vadeli bir kaynaktır: işletme yalnızca ihtiyacı kadar ve gerektiği süre borçlanır. Kısa süreli ihtiyaç için uzun vadeli kaynak uygun değildir."
+        },
+        {
+          "id": "bm-3-2-06",
+          "type": "mcq",
+          "q": "What are wealthy individuals called who invest their own money in start-ups in return for a share of ownership?",
+          "choices": [
+            "Business angels",
+            "Microfinance providers",
+            "Trade creditors",
+            "Franchisors"
+          ],
+          "answer": 0,
+          "explain": "Business angels risk their personal wealth on young firms with high growth potential and often give advice as well as money.",
+          "explainTr": "Business angels kendi servetlerini büyüme potansiyeli yüksek genç firmalara yatırır; karşılığında ortak olur ve çoğu zaman tavsiye de verir."
+        },
+        {
+          "id": "bm-3-2-07",
+          "type": "match",
+          "q": "Match each source of finance to its description.",
+          "pairs": [
+            [
+              "Personal funds",
+              "The owner's own savings put into the business"
+            ],
+            [
+              "Sale of assets",
+              "Selling items the business no longer needs"
+            ],
+            [
+              "Microfinance",
+              "Small loans for people who cannot use ordinary banks"
+            ],
+            [
+              "Loan capital",
+              "Borrowed sum repaid with interest over time"
+            ]
+          ],
+          "explain": "Personal funds and sale of assets are internal sources because the money comes from the owner or the business itself. Microfinance and loan capital are external.",
+          "explainTr": "Personal funds ve sale of assets internal source'tur; para sahibinden ya da işletmenin kendisinden gelir. Microfinance ve loan capital ise external source'tur."
+        },
+        {
+          "id": "bm-3-2-08",
+          "type": "match",
+          "q": "Match each source of finance to its main drawback.",
+          "pairs": [
+            [
+              "Share capital",
+              "Existing owners' control is diluted"
+            ],
+            [
+              "Overdraft",
+              "Bank can demand repayment at short notice"
+            ],
+            [
+              "Leasing",
+              "The business never owns the asset"
+            ],
+            [
+              "Retained profit",
+              "Less profit is left to pay dividends"
+            ]
+          ],
+          "explain": "Every source has a cost: giving up control, the risk of sudden repayment, never owning the asset or smaller payouts to owners.",
+          "explainTr": "Her finance kaynağının bir bedeli vardır: kontrolün azalması (share capital), ani geri ödeme riski (overdraft), varlığa sahip olamama (leasing) ya da daha az dividend (retained profit)."
+        }
+      ]
+    },
+    {
+      "id": "bm-3-3",
+      "name": "3.3 Costs and revenues",
+      "items": [
+        {
+          "id": "bm-3-3-01",
+          "type": "mcq",
+          "q": "Which type of cost does not change when the level of output changes?",
+          "choices": [
+            "Variable cost",
+            "Fixed cost",
+            "Total cost",
+            "Average cost per unit"
+          ],
+          "answer": 1,
+          "explain": "Fixed costs, such as rent, have to be paid whatever the output, so they stay the same in the short term.",
+          "explainTr": "Fixed cost, üretim miktarı değişse de değişmeyen maliyettir (örneğin kira). Kaç ürün yapılırsa yapılsın ödenir."
+        },
+        {
+          "id": "bm-3-3-02",
+          "type": "tf",
+          "q": "Fixed costs fall to zero when a business produces nothing.",
+          "answer": false,
+          "explain": "Costs such as rent and insurance are not linked to output, so they must still be paid even when output is zero. Only variable costs fall to zero.",
+          "explainTr": "Kira ve sigorta gibi fixed costs üretime bağlı değildir; hiç üretim olmasa bile ödenir. Üretim sıfırken sıfıra inen yalnızca variable costs'tur."
+        },
+        {
+          "id": "bm-3-3-03",
+          "type": "cloze",
+          "q": "Total costs = total fixed costs + total ___ costs.",
+          "answers": [
+            "variable"
+          ],
+          "explain": "Every cost either changes with output or does not, so adding the two groups together gives the total.",
+          "explainTr": "Her maliyet ya üretimle değişir (variable) ya da değişmez (fixed). İkisini toplayınca total costs bulunur."
+        },
+        {
+          "id": "bm-3-3-04",
+          "type": "mcq",
+          "q": "Which of these is an indirect cost (overhead) for a furniture maker?",
+          "choices": [
+            "Wood used in each table",
+            "Wages of carpenters paid per table made",
+            "Varnish applied to each chair",
+            "Rent of the head office"
+          ],
+          "answer": 3,
+          "explain": "Office rent supports the whole business and cannot be traced to any one table or chair. The other costs clearly belong to specific products.",
+          "explainTr": "Ofis kirası tüm işletmeye hizmet eder; tek bir masa ya da sandalyeye bağlanamaz. Bu yüzden indirect cost'tur (overhead). Diğerleri belirli bir ürüne aittir, yani direct cost."
+        },
+        {
+          "id": "bm-3-3-05",
+          "type": "cloze",
+          "q": "Fixed costs are €200 and the variable cost is €5 per unit. The total cost of producing 30 units is €___.",
+          "answers": [
+            "350",
+            "€350"
+          ],
+          "explain": "Total variable costs are 30 × 5 = 150. Adding the fixed costs of 200 gives 350.",
+          "explainTr": "Total variable costs = 30 × 5 = 150. Buna fixed costs 200 eklenir: total cost = 350."
+        },
+        {
+          "id": "bm-3-3-06",
+          "type": "mcq",
+          "q": "A café sells 100 coffees at €3 each and 50 cakes at €4 each. What is its total revenue?",
+          "choices": [
+            "€500",
+            "€350",
+            "€150",
+            "€1050"
+          ],
+          "answer": 0,
+          "explain": "Revenue is price × quantity for each revenue stream: 100 × 3 = 300 and 50 × 4 = 200. Adding the two streams gives 500.",
+          "explainTr": "Her revenue stream için gelir = fiyat × miktar: 100 × 3 = 300 ve 50 × 4 = 200. İkisi toplanınca total revenue 500 olur."
+        },
+        {
+          "id": "bm-3-3-07",
+          "type": "match",
+          "q": "Match each term to its definition.",
+          "pairs": [
+            [
+              "Fixed cost",
+              "Does not change with the level of output"
+            ],
+            [
+              "Variable cost",
+              "Changes in proportion to output"
+            ],
+            [
+              "Direct cost",
+              "Can be traced to a specific product"
+            ],
+            [
+              "Indirect cost (overhead)",
+              "Cannot be traced to a single product"
+            ],
+            [
+              "Total revenue",
+              "Price multiplied by quantity sold"
+            ]
+          ],
+          "explain": "Fixed and variable describe how a cost reacts to output. Direct and indirect describe whether a cost can be linked to one product.",
+          "explainTr": "Fixed ve variable, maliyetin üretim miktarına nasıl tepki verdiğini anlatır. Direct ve indirect ise maliyetin tek bir ürüne bağlanıp bağlanamadığını anlatır."
+        },
+        {
+          "id": "bm-3-3-08",
+          "type": "match",
+          "q": "A firm sells 20 units at €10 each. Fixed costs are €50 and the variable cost is €4 per unit. Match each item to its value.",
+          "pairs": [
+            [
+              "Total revenue",
+              "€200"
+            ],
+            [
+              "Total variable costs",
+              "€80"
+            ],
+            [
+              "Total costs",
+              "€130"
+            ],
+            [
+              "Profit",
+              "€70"
+            ]
+          ],
+          "explain": "Revenue is 20 × 10 = 200. Variable costs are 20 × 4 = 80, so total costs are 50 + 80 = 130. Profit is 200 − 130 = 70.",
+          "explainTr": "Total revenue = 20 × 10 = 200. Total variable costs = 20 × 4 = 80; total costs = 50 + 80 = 130. Profit = 200 − 130 = 70."
+        }
+      ]
+    },
+    {
+      "id": "bm-tool",
+      "name": "Business Management Toolkit (SWOT, STEEPLE, Ansoff, BCG)",
+      "items": [
+        {
+          "id": "bm-tool-01",
+          "type": "mcq",
+          "q": "In a SWOT analysis, which two elements are internal to the business?",
+          "choices": [
+            "Opportunities and threats",
+            "Strengths and opportunities",
+            "Strengths and weaknesses",
+            "Weaknesses and threats"
+          ],
+          "answer": 2,
+          "explain": "Strengths and weaknesses are things the business itself controls, such as its staff or brand. Opportunities and threats come from the outside environment.",
+          "explainTr": "Strengths ve weaknesses işletmenin kendi kontrolündeki şeylerdir (çalışanlar, marka). Opportunities ve threats ise dış çevreden gelir."
+        },
+        {
+          "id": "bm-tool-02",
+          "type": "tf",
+          "q": "A STEEPLE analysis examines factors in the external environment of a business.",
+          "answer": true,
+          "explain": "Social, technological, economic, environmental, political, legal and ethical factors are all outside the firm's direct control.",
+          "explainTr": "STEEPLE'daki social, technological, economic, environmental, political, legal ve ethical faktörlerin hepsi işletmenin doğrudan kontrolü dışındadır; yani external'dır."
+        },
+        {
+          "id": "bm-tool-03",
+          "type": "cloze",
+          "q": "In the BCG matrix, a product with a high market share in a low-growth market is called a cash ___.",
+          "answers": [
+            "cow"
+          ],
+          "explain": "It needs little investment because the market is mature, yet its high share brings in steady cash that can be 'milked' to fund other products.",
+          "explainTr": "Cash cow olgun bir pazarda olduğu için az yatırım ister; yüksek pazar payı sayesinde düzenli nakit getirir. Bu nakit başka ürünleri finanse etmek için 'sağılır'."
+        },
+        {
+          "id": "bm-tool-04",
+          "type": "cloze",
+          "q": "A new competitor opening next door would be recorded in a SWOT analysis as a ___.",
+          "answers": [
+            "threat",
+            "threats"
+          ],
+          "explain": "It comes from outside the business and could harm it, which is the definition of a threat. A weakness would be an internal problem.",
+          "explainTr": "Yeni rakip işletmenin dışından gelir ve ona zarar verebilir; threat'in tanımı budur. Weakness ise işletmenin kendi içindeki bir sorundur."
+        },
+        {
+          "id": "bm-tool-05",
+          "type": "mcq",
+          "q": "A firm starts selling its existing product in a new country. Which Ansoff matrix strategy is this?",
+          "choices": [
+            "Market penetration",
+            "Market development",
+            "Product development",
+            "Diversification"
+          ],
+          "answer": 1,
+          "explain": "The product stays the same and only the market is new, so the firm is developing a new market.",
+          "explainTr": "Ürün aynı kalıyor, yalnızca pazar yeni. Mevcut ürünü yeni pazara götürmek market development'tır."
+        },
+        {
+          "id": "bm-tool-06",
+          "type": "mcq",
+          "q": "In the BCG matrix, what is a product with a low market share in a high-growth market called?",
+          "choices": [
+            "Star",
+            "Cash cow",
+            "Dog",
+            "Question mark"
+          ],
+          "answer": 3,
+          "explain": "The market is attractive but the product is weak in it, so it is uncertain whether investing will turn it into a star. That doubt gives it the name.",
+          "explainTr": "Pazar hızla büyüyor ama ürünün payı düşük; yatırım yapılırsa star olur mu, belli değil. Bu belirsizlik yüzünden adı question mark'tır."
+        },
+        {
+          "id": "bm-tool-07",
+          "type": "match",
+          "q": "Match each Ansoff matrix strategy to its combination of products and markets.",
+          "pairs": [
+            [
+              "Market penetration",
+              "Existing products in existing markets"
+            ],
+            [
+              "Product development",
+              "New products in existing markets"
+            ],
+            [
+              "Market development",
+              "Existing products in new markets"
+            ],
+            [
+              "Diversification",
+              "New products in new markets"
+            ]
+          ],
+          "explain": "The name tells you what is new: the product, the market, both or neither. The more that is new, the higher the risk.",
+          "explainTr": "Stratejinin adı neyin yeni olduğunu söyler: ürün, pazar, ikisi ya da hiçbiri. Ne kadar çok şey yeniyse risk o kadar yüksektir; en riskli olan diversification'dır."
+        },
+        {
+          "id": "bm-tool-08",
+          "type": "match",
+          "q": "Match each STEEPLE factor to an example.",
+          "pairs": [
+            [
+              "Social",
+              "An ageing population"
+            ],
+            [
+              "Technological",
+              "New automation software becomes available"
+            ],
+            [
+              "Economic",
+              "A rise in interest rates"
+            ],
+            [
+              "Environmental",
+              "More frequent droughts and floods"
+            ],
+            [
+              "Legal",
+              "A new law raises the minimum wage"
+            ]
+          ],
+          "explain": "Each example is an outside change that the business cannot control but has to respond to.",
+          "explainTr": "Her örnek, işletmenin kontrol edemediği ama uyum sağlamak zorunda olduğu bir dış değişimdir. STEEPLE bu değişimleri sınıflandırmaya yarar."
+        }
+      ]
+    }
+  ]
+}

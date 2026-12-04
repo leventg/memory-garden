@@ -1,0 +1,50 @@
+{
+  "groups": [
+    { "id": "g1", "name": "Studies in language and literature" },
+    { "id": "g2", "name": "Language acquisition" },
+    { "id": "g3", "name": "Individuals and societies" },
+    { "id": "g4", "name": "Sciences" },
+    { "id": "g5", "name": "Mathematics" },
+    { "id": "g6", "name": "The arts" },
+    { "id": "core", "name": "Core" }
+  ],
+  "subjects": [
+    { "id": "lang-a-lit", "group": "g1", "name": "Language A: Literature", "emoji": "📖", "flower": 4, "levels": ["SL", "HL"] },
+    { "id": "lang-a-ll", "group": "g1", "name": "Language A: Language and Literature", "emoji": "📰", "flower": 5, "levels": ["SL", "HL"] },
+    { "id": "lit-perf", "group": "g1", "name": "Literature and Performance", "emoji": "🎭", "flower": 6, "levels": ["SL"] },
+
+    { "id": "lang-b", "group": "g2", "name": "Language B", "emoji": "💬", "flower": 1, "levels": ["SL", "HL"] },
+    { "id": "lang-ab", "group": "g2", "name": "Language ab initio", "emoji": "🗣️", "flower": 7, "levels": ["SL"] },
+    { "id": "classics", "group": "g2", "name": "Classical Languages", "emoji": "🏛️", "flower": 2, "levels": ["SL", "HL"] },
+
+    { "id": "bm", "group": "g3", "name": "Business Management", "emoji": "💼", "flower": 2, "levels": ["SL", "HL"], "pack": "bm.json" },
+    { "id": "econ", "group": "g3", "name": "Economics", "emoji": "📈", "flower": 3, "levels": ["SL", "HL"] },
+    { "id": "geo", "group": "g3", "name": "Geography", "emoji": "🌍", "flower": 5, "levels": ["SL", "HL"] },
+    { "id": "glopo", "group": "g3", "name": "Global Politics", "emoji": "🕊️", "flower": 6, "levels": ["SL", "HL"] },
+    { "id": "hist", "group": "g3", "name": "History", "emoji": "🏺", "flower": 7, "levels": ["SL", "HL"] },
+    { "id": "digsoc", "group": "g3", "name": "Digital Society", "emoji": "📱", "flower": 0, "levels": ["SL", "HL"] },
+    { "id": "phil", "group": "g3", "name": "Philosophy", "emoji": "🦉", "flower": 4, "levels": ["SL", "HL"] },
+    { "id": "psy", "group": "g3", "name": "Psychology", "emoji": "🧠", "flower": 1, "levels": ["SL", "HL"], "pack": "psy.json" },
+    { "id": "anthro", "group": "g3", "name": "Social and Cultural Anthropology", "emoji": "🧭", "flower": 3, "levels": ["SL", "HL"] },
+    { "id": "worldrel", "group": "g3", "name": "World Religions", "emoji": "☮️", "flower": 2, "levels": ["SL"] },
+
+    { "id": "bio", "group": "g4", "name": "Biology", "emoji": "🧬", "flower": 0, "levels": ["SL", "HL"], "pack": "bio.json" },
+    { "id": "chem", "group": "g4", "name": "Chemistry", "emoji": "⚗️", "flower": 6, "levels": ["SL", "HL"] },
+    { "id": "phys", "group": "g4", "name": "Physics", "emoji": "🔭", "flower": 5, "levels": ["SL", "HL"] },
+    { "id": "cs", "group": "g4", "name": "Computer Science", "emoji": "💻", "flower": 7, "levels": ["SL", "HL"] },
+    { "id": "dt", "group": "g4", "name": "Design Technology", "emoji": "🛠️", "flower": 3, "levels": ["SL", "HL"] },
+    { "id": "ess", "group": "g4", "name": "Environmental Systems and Societies", "emoji": "🌿", "flower": 4, "levels": ["SL", "HL"] },
+    { "id": "sehs", "group": "g4", "name": "Sports, Exercise and Health Science", "emoji": "🏃", "flower": 1, "levels": ["SL", "HL"] },
+
+    { "id": "math-aa", "group": "g5", "name": "Mathematics: Analysis and Approaches", "emoji": "∑", "flower": 6, "levels": ["SL", "HL"] },
+    { "id": "math-ai", "group": "g5", "name": "Mathematics: Applications and Interpretation", "emoji": "📐", "flower": 3, "levels": ["SL", "HL"], "pack": "math-ai.json" },
+
+    { "id": "dance", "group": "g6", "name": "Dance", "emoji": "💃", "flower": 0, "levels": ["SL", "HL"] },
+    { "id": "film", "group": "g6", "name": "Film", "emoji": "🎬", "flower": 5, "levels": ["SL", "HL"] },
+    { "id": "music", "group": "g6", "name": "Music", "emoji": "🎼", "flower": 4, "levels": ["SL", "HL"] },
+    { "id": "theatre", "group": "g6", "name": "Theatre", "emoji": "🎟️", "flower": 2, "levels": ["SL", "HL"] },
+    { "id": "visarts", "group": "g6", "name": "Visual Arts", "emoji": "🎨", "flower": 1, "levels": ["SL", "HL"] },
+
+    { "id": "tok", "group": "core", "name": "Theory of Knowledge", "emoji": "💡", "flower": 7, "levels": [] }
+  ]
+}

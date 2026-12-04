@@ -1,0 +1,1471 @@
+{
+  "id": "psy",
+  "name": "Psychology",
+  "emoji": "🧠",
+  "topics": [
+    {
+      "id": "psy-bio-brain",
+      "name": "Biological: Brain and behaviour (localization, neuroplasticity)",
+      "items": [
+        {
+          "id": "psy-bio-brain-01",
+          "type": "mcq",
+          "q": "What does the theory of localization of function claim?",
+          "choices": [
+            "Every behaviour uses the whole brain equally",
+            "Specific brain areas are responsible for specific functions",
+            "Brain areas can never change their function",
+            "Behaviour is controlled by hormones, not the brain"
+          ],
+          "answer": 1,
+          "explain": "Localization links particular functions (e.g. speech, memory) to particular brain areas. Evidence comes from cases where damage to one area harms one specific ability.",
+          "explainTr": "Localization, belirli işlevlerin (konuşma, hafıza gibi) belirli beyin bölgelerine bağlı olduğunu söyler. Kanıtı: tek bir bölge hasar görünce tek bir yetenek bozulur."
+        },
+        {
+          "id": "psy-bio-brain-02",
+          "type": "cloze",
+          "q": "The brain's ability to change its structure in response to experience is called ___.",
+          "answers": [
+            "neuroplasticity",
+            "plasticity",
+            "neural plasticity",
+            "brain plasticity"
+          ],
+          "explain": "Neurons form new connections when they are used often and lose connections that are not used, so learning physically reshapes the brain.",
+          "explainTr": "Neuroplasticity, beynin deneyimle yapısını değiştirebilmesidir. Sık kullanılan nöron bağlantıları güçlenir, kullanılmayanlar zayıflar."
+        },
+        {
+          "id": "psy-bio-brain-03",
+          "type": "match",
+          "q": "Match each brain area to its main function.",
+          "pairs": [
+            [
+              "Hippocampus",
+              "Forming new long-term memories"
+            ],
+            [
+              "Amygdala",
+              "Processing fear and other emotions"
+            ],
+            [
+              "Broca's area",
+              "Producing speech"
+            ],
+            [
+              "Wernicke's area",
+              "Understanding language"
+            ],
+            [
+              "Occipital lobe",
+              "Processing visual information"
+            ]
+          ],
+          "explain": "These pairings are classic evidence for localization: damage to each area tends to disrupt its own function while other functions stay intact.",
+          "explainTr": "Bu eşleşmeler localization için klasik kanıttır: her bölgenin hasarı kendi işlevini bozar, diğer işlevler genelde korunur."
+        },
+        {
+          "id": "psy-bio-brain-04",
+          "type": "mcq",
+          "q": "After brain surgery, HM could not form new long-term memories of facts and events. Which structure's removal is this linked to?",
+          "choices": [
+            "Cerebellum",
+            "Occipital lobe",
+            "Hippocampus",
+            "Brain stem"
+          ],
+          "answer": 2,
+          "explain": "Milner's case study of HM showed that the hippocampus is needed to turn short-term memories into new long-term ones; his older memories and his ability to learn skills were largely spared.",
+          "explainTr": "Milner'ın HM vaka çalışması, hippocampus'un kısa süreli anıları yeni uzun süreli anılara dönüştürmek için gerekli olduğunu gösterdi; eski anıları ve beceri öğrenmesi büyük ölçüde korunmuştu."
+        },
+        {
+          "id": "psy-bio-brain-05",
+          "type": "tf",
+          "q": "Neuroplasticity stops completely once a person becomes an adult.",
+          "answer": false,
+          "explain": "The adult brain still changes with experience. Maguire et al. (2000) found structural differences in adult taxi drivers that were linked to years of navigating.",
+          "explainTr": "Yetişkin beyni de deneyimle değişir. Maguire et al. (2000), yetişkin taksi şoförlerinde yıllarca yol bulmaya bağlı yapısal farklar buldu; yani neuroplasticity yetişkinlikte de sürer."
+        },
+        {
+          "id": "psy-bio-brain-06",
+          "type": "mcq",
+          "q": "In Maguire et al. (2000), which brain area was larger in London taxi drivers than in controls?",
+          "choices": [
+            "Posterior hippocampus",
+            "Anterior hippocampus",
+            "Amygdala",
+            "Prefrontal cortex"
+          ],
+          "answer": 0,
+          "explain": "The posterior hippocampus is involved in spatial memory. Its volume also correlated with years of taxi driving, which suggests that experience changed the brain.",
+          "explainTr": "Posterior hippocampus mekânsal hafızayla ilgilidir. Hacmi taksicilik yılıyla birlikte artıyordu; bu da deneyimin beyni değiştirdiğini düşündürür."
+        },
+        {
+          "id": "psy-bio-brain-07",
+          "type": "cloze",
+          "q": "Rosenzweig, Bennett & Diamond (1972): rats raised in an enriched environment developed a thicker cerebral ___.",
+          "answers": [
+            "cortex",
+            "cerebral cortex",
+            "frontal cortex"
+          ],
+          "explain": "Toys and companions gave the rats more stimulation, which led to more neural connections and so a thicker, heavier cortex than in deprived rats.",
+          "explainTr": "Oyuncaklar ve diğer sıçanlar daha fazla uyarım sağladı; bu da daha çok nöron bağlantısı ve yoksun ortamdaki sıçanlara göre daha kalın bir cortex demekti."
+        },
+        {
+          "id": "psy-bio-brain-08",
+          "type": "order",
+          "q": "Put the steps of Rosenzweig, Bennett & Diamond's (1972) rat study in order.",
+          "items": [
+            "Rats are randomly allocated to cages",
+            "Rats live in enriched or deprived cages for weeks",
+            "Rats are killed and their brains removed",
+            "Cortex thickness is compared between the groups"
+          ],
+          "explain": "Random allocation comes first so the groups start out equal; only then can a later difference in the cortex be explained by the environment.",
+          "explainTr": "Önce random allocation yapılır ki gruplar başlangıçta denk olsun; ancak o zaman cortex'teki fark ortama bağlanabilir."
+        }
+      ]
+    },
+    {
+      "id": "psy-bio-neuro",
+      "name": "Biological: Neurotransmission",
+      "items": [
+        {
+          "id": "psy-bio-neuro-01",
+          "type": "mcq",
+          "q": "What is the name of the tiny gap between two neurons where chemical signals cross?",
+          "choices": [
+            "Axon",
+            "Dendrite",
+            "Myelin sheath",
+            "Synapse"
+          ],
+          "answer": 3,
+          "explain": "Neurons do not touch. The electrical signal cannot jump the gap, so neurotransmitters carry the message across the synapse.",
+          "explainTr": "Nöronlar birbirine değmez. Elektrik sinyali boşluğu atlayamaz; mesajı synapse üzerinden neurotransmitter'lar taşır."
+        },
+        {
+          "id": "psy-bio-neuro-02",
+          "type": "cloze",
+          "q": "Chemical messengers that carry a signal from one neuron to the next are called ___.",
+          "answers": [
+            "neurotransmitters",
+            "neurotransmitter"
+          ],
+          "explain": "They are released from the sending neuron and bind to receptors on the receiving neuron, which is how neurons communicate.",
+          "explainTr": "Neurotransmitter'lar gönderen nörondan salınır ve alıcı nörondaki receptor'lara bağlanır; nöronlar bu şekilde iletişim kurar."
+        },
+        {
+          "id": "psy-bio-neuro-03",
+          "type": "order",
+          "q": "Put the steps of neurotransmission in order.",
+          "items": [
+            "Action potential travels down the axon",
+            "Vesicles release neurotransmitter into the synapse",
+            "Neurotransmitter binds to post-synaptic receptors",
+            "Post-synaptic neuron is excited or inhibited",
+            "Leftover neurotransmitter is reabsorbed (reuptake)"
+          ],
+          "explain": "The electrical signal triggers a chemical release; the chemical must bind before it can affect the next neuron, and reuptake then clears the synapse.",
+          "explainTr": "Elektrik sinyali kimyasal salınımı tetikler; kimyasal madde bağlanmadan sonraki nöronu etkileyemez, ardından reuptake synapse'ı temizler."
+        },
+        {
+          "id": "psy-bio-neuro-04",
+          "type": "mcq",
+          "q": "A drug that binds to a receptor and mimics the effect of a neurotransmitter is called an...",
+          "choices": [
+            "Antagonist",
+            "Agonist",
+            "Enzyme",
+            "Antibody"
+          ],
+          "answer": 1,
+          "explain": "An agonist activates the receptor like the natural neurotransmitter does, so it increases that neurotransmitter's effect. An antagonist does the opposite by blocking the receptor.",
+          "explainTr": "Agonist, receptor'ı doğal neurotransmitter gibi etkinleştirir ve etkisini artırır. Antagonist ise receptor'ı bloke ederek tersini yapar."
+        },
+        {
+          "id": "psy-bio-neuro-05",
+          "type": "tf",
+          "q": "An inhibitory neurotransmitter makes the receiving neuron more likely to fire.",
+          "answer": false,
+          "explain": "Inhibitory neurotransmitters such as GABA make the next neuron less likely to fire; excitatory ones such as glutamate make firing more likely.",
+          "explainTr": "GABA gibi inhibitory neurotransmitter'lar sonraki nöronun ateşleme olasılığını azaltır; glutamate gibi excitatory olanlar ise artırır."
+        },
+        {
+          "id": "psy-bio-neuro-06",
+          "type": "cloze",
+          "q": "The process in which the sending neuron reabsorbs neurotransmitter from the synapse is called ___.",
+          "answers": [
+            "reuptake",
+            "re-uptake",
+            "re uptake"
+          ],
+          "explain": "Taking the neurotransmitter back into the pre-synaptic neuron ends the signal and lets the chemical be reused.",
+          "explainTr": "Reuptake'te neurotransmitter pre-synaptic nörona geri alınır; böylece sinyal sona erer ve madde yeniden kullanılabilir."
+        },
+        {
+          "id": "psy-bio-neuro-07",
+          "type": "match",
+          "q": "Match each neurotransmitter to a role it is known for.",
+          "pairs": [
+            [
+              "Serotonin",
+              "Regulating mood and sleep"
+            ],
+            [
+              "Dopamine",
+              "Reward and motivation"
+            ],
+            [
+              "Acetylcholine",
+              "Memory formation and muscle movement"
+            ],
+            [
+              "GABA",
+              "Main inhibitory signal in the brain"
+            ],
+            [
+              "Glutamate",
+              "Main excitatory signal in the brain"
+            ]
+          ],
+          "explain": "Each neurotransmitter fits only its own receptors, so each is linked with different behaviours. Real behaviour usually involves several of them working together.",
+          "explainTr": "Her neurotransmitter yalnızca kendi receptor'larına uyar, bu yüzden farklı davranışlarla ilişkilidir. Gerçek davranışta genelde birkaçı birlikte rol oynar."
+        },
+        {
+          "id": "psy-bio-neuro-08",
+          "type": "mcq",
+          "q": "An SSRI blocks the reuptake of serotonin. What is the direct effect at the synapse?",
+          "choices": [
+            "More serotonin stays in the synapse",
+            "Less serotonin stays in the synapse",
+            "Serotonin receptors are destroyed",
+            "Serotonin is changed into dopamine"
+          ],
+          "answer": 0,
+          "explain": "If serotonin cannot be reabsorbed, it stays in the synapse longer and keeps binding to receptors, so its signal is stronger.",
+          "explainTr": "Serotonin geri alınamazsa synapse'ta daha uzun kalır ve receptor'lara bağlanmaya devam eder; yani sinyali güçlenir."
+        }
+      ]
+    },
+    {
+      "id": "psy-bio-horm",
+      "name": "Biological: Hormones and behaviour",
+      "items": [
+        {
+          "id": "psy-bio-horm-01",
+          "type": "mcq",
+          "q": "How do hormones reach their target cells?",
+          "choices": [
+            "Across the synapse",
+            "Along the axons of neurons",
+            "Through the bloodstream",
+            "Through the air between individuals"
+          ],
+          "answer": 2,
+          "explain": "Endocrine glands release hormones into the blood, which carries them around the body. That is why hormones can affect organs far from the gland.",
+          "explainTr": "Endocrine bezler hormonları kana salar ve kan onları tüm vücuda taşır. Bu yüzden hormonlar bezden uzaktaki organları da etkileyebilir."
+        },
+        {
+          "id": "psy-bio-horm-02",
+          "type": "cloze",
+          "q": "Glands that release hormones into the blood make up the ___ system.",
+          "answers": [
+            "endocrine",
+            "endocrine system"
+          ],
+          "explain": "The endocrine system is the body's chemical signalling network; it works alongside the faster nervous system.",
+          "explainTr": "Endocrine system vücudun kimyasal haberleşme ağıdır; daha hızlı çalışan sinir sistemiyle birlikte çalışır."
+        },
+        {
+          "id": "psy-bio-horm-03",
+          "type": "match",
+          "q": "Match each hormone to the function it is best known for.",
+          "pairs": [
+            [
+              "Cortisol",
+              "Long-term stress response"
+            ],
+            [
+              "Adrenaline",
+              "Immediate fight-or-flight arousal"
+            ],
+            [
+              "Oxytocin",
+              "Social bonding and trust"
+            ],
+            [
+              "Melatonin",
+              "Regulating the sleep–wake cycle"
+            ],
+            [
+              "Testosterone",
+              "Linked to aggression and dominance"
+            ]
+          ],
+          "explain": "Each hormone binds only to cells with matching receptors, so each has its own typical effects on the body and on behaviour.",
+          "explainTr": "Her hormon yalnızca uygun receptor taşıyan hücrelere bağlanır; bu yüzden her birinin vücut ve davranış üzerinde kendine özgü etkileri vardır."
+        },
+        {
+          "id": "psy-bio-horm-04",
+          "type": "tf",
+          "q": "Hormones usually act more slowly than neurotransmitters, but their effects last longer.",
+          "answer": true,
+          "explain": "Hormones must travel through the blood, which takes time, and they stay in the bloodstream for a while. Neurotransmitters cross a tiny gap in milliseconds.",
+          "explainTr": "Hormonlar kanla taşındığı için etkileri daha geç başlar ve kanda bir süre kaldıkları için uzun sürer. Neurotransmitter'lar ise minik boşluğu milisaniyede geçer."
+        },
+        {
+          "id": "psy-bio-horm-05",
+          "type": "mcq",
+          "q": "A chemical released by one individual that may affect the behaviour of another member of the same species is a...",
+          "choices": [
+            "Hormone",
+            "Neurotransmitter",
+            "Agonist",
+            "Pheromone"
+          ],
+          "answer": 3,
+          "explain": "Hormones and neurotransmitters act inside one body. A pheromone acts between individuals; whether humans have true pheromones is still debated.",
+          "explainTr": "Hormon ve neurotransmitter tek bir vücudun içinde etki eder. Pheromone ise bireyler arasında etki eder; insanlarda gerçek pheromone olup olmadığı hâlâ tartışmalıdır."
+        },
+        {
+          "id": "psy-bio-horm-06",
+          "type": "cloze",
+          "q": "Cortisol and adrenaline are both released by the ___ glands.",
+          "answers": [
+            "adrenal",
+            "adrenals",
+            "suprarenal"
+          ],
+          "explain": "The adrenal glands sit on top of the kidneys and are the body's main source of stress hormones.",
+          "explainTr": "Adrenal glands böbreklerin üstünde yer alır ve vücudun temel stres hormonu kaynağıdır."
+        },
+        {
+          "id": "psy-bio-horm-07",
+          "type": "mcq",
+          "q": "Why does a hormone affect some cells but not others?",
+          "choices": [
+            "Only target cells have receptors for that hormone",
+            "Hormones only reach cells next to the gland",
+            "Hormones travel only along neurons",
+            "Non-target cells are too small to respond"
+          ],
+          "answer": 0,
+          "explain": "The blood carries a hormone everywhere, but it can only act where it fits a receptor, like a key that opens only matching locks.",
+          "explainTr": "Kan hormonu her yere taşır, ama hormon yalnızca uyduğu receptor'ın olduğu hücrede etki eder; tıpkı yalnızca kendi kilidini açan bir anahtar gibi."
+        },
+        {
+          "id": "psy-bio-horm-08",
+          "type": "order",
+          "q": "Put the steps of the stress (HPA axis) response in order.",
+          "items": [
+            "A stressor is perceived",
+            "Hypothalamus signals the pituitary gland",
+            "Pituitary gland releases ACTH into the blood",
+            "Adrenal glands release cortisol"
+          ],
+          "explain": "HPA stands for hypothalamus–pituitary–adrenal, which is the order the signal travels: each gland triggers the next one.",
+          "explainTr": "HPA, hypothalamus–pituitary–adrenal demektir; sinyal de bu sırayla ilerler: her bez bir sonrakini tetikler."
+        }
+      ]
+    },
+    {
+      "id": "psy-bio-gen",
+      "name": "Biological: Genetics and behaviour",
+      "items": [
+        {
+          "id": "psy-bio-gen-01",
+          "type": "mcq",
+          "q": "What is a genotype?",
+          "choices": [
+            "An individual's observable characteristics",
+            "An individual's genetic make-up",
+            "A trait shared by all members of a species",
+            "A change in behaviour caused by learning"
+          ],
+          "answer": 1,
+          "explain": "Genotype is the set of genes a person inherits. It is the starting code, not the visible result.",
+          "explainTr": "Genotype, kişinin kalıtımla aldığı gen takımıdır. Görünen sonuç değil, başlangıçtaki koddur."
+        },
+        {
+          "id": "psy-bio-gen-02",
+          "type": "cloze",
+          "q": "The observable characteristics produced when genes interact with the environment are the ___.",
+          "answers": [
+            "phenotype",
+            "phenotypes"
+          ],
+          "explain": "Two people with the same genes can still look or behave differently, because the environment affects how genes are expressed.",
+          "explainTr": "Aynı genlere sahip iki kişi yine de farklı görünebilir ya da davranabilir; çünkü çevre genlerin nasıl ifade edildiğini etkiler. Bu görünen sonuç phenotype'tır."
+        },
+        {
+          "id": "psy-bio-gen-03",
+          "type": "mcq",
+          "q": "About what proportion of their genes do monozygotic (identical) twins share?",
+          "choices": [
+            "About 25%",
+            "About 50%",
+            "About 75%",
+            "About 100%"
+          ],
+          "answer": 3,
+          "explain": "Monozygotic twins come from one fertilised egg that splits, so they start with the same DNA. This makes them useful for separating the effects of genes and environment.",
+          "explainTr": "Monozygotic ikizler tek bir döllenmiş yumurtanın bölünmesiyle oluşur, bu yüzden DNA'ları aynıdır. Bu, gen ve çevre etkisini ayırmada işe yarar."
+        },
+        {
+          "id": "psy-bio-gen-04",
+          "type": "match",
+          "q": "Match each genetics term to its meaning.",
+          "pairs": [
+            [
+              "Monozygotic twins",
+              "Develop from one fertilised egg"
+            ],
+            [
+              "Dizygotic twins",
+              "Develop from two separate eggs"
+            ],
+            [
+              "Adoption study",
+              "Compares a child with biological and adoptive parents"
+            ],
+            [
+              "Heritability",
+              "Share of trait variation in a group due to genes"
+            ],
+            [
+              "Epigenetics",
+              "Environment alters gene expression, not the DNA code"
+            ]
+          ],
+          "explain": "Twin and adoption studies both try to separate genetic from environmental influence; heritability and epigenetics describe how the two combine.",
+          "explainTr": "Twin ve adoption study'ler gen etkisini çevre etkisinden ayırmaya çalışır; heritability ve epigenetics ise ikisinin nasıl birleştiğini anlatır."
+        },
+        {
+          "id": "psy-bio-gen-05",
+          "type": "cloze",
+          "q": "The percentage of twin pairs in which both twins have the same trait is the ___ rate.",
+          "answers": [
+            "concordance",
+            "concordance rate"
+          ],
+          "explain": "If identical twins have a higher concordance rate than fraternal twins, this suggests genes play a role, because identical twins share more genes.",
+          "explainTr": "Tek yumurta ikizlerinde concordance rate çift yumurta ikizlerinden yüksekse genlerin rol oynadığı düşünülür; çünkü tek yumurta ikizleri daha çok gen paylaşır."
+        },
+        {
+          "id": "psy-bio-gen-06",
+          "type": "tf",
+          "q": "If a person inherits a gene linked to a behaviour, the behaviour will always appear.",
+          "answer": false,
+          "explain": "Genes create a predisposition, not a certainty. Whether a gene is expressed often depends on environmental triggers such as stress.",
+          "explainTr": "Genler kesinlik değil, yatkınlık (predisposition) yaratır. Bir genin ifade edilip edilmemesi çoğu zaman stres gibi çevresel tetikleyicilere bağlıdır."
+        },
+        {
+          "id": "psy-bio-gen-07",
+          "type": "order",
+          "q": "Order these relatives from most to least shared genes.",
+          "items": [
+            "Identical (MZ) twins",
+            "Fraternal (DZ) twins",
+            "Half-siblings",
+            "First cousins",
+            "Unrelated adopted siblings"
+          ],
+          "explain": "Relatedness roughly halves at each step: about 100%, 50%, 25%, 12.5%, then no shared family genes. Kinship studies use this pattern to estimate genetic influence.",
+          "explainTr": "Akrabalık uzaklaştıkça ortak gen oranı yarıya iner: yaklaşık %100, %50, %25, %12,5 ve akraba olmayanlarda sıfır. Kinship study'ler genetik etkiyi bu örüntüyle tahmin eder."
+        },
+        {
+          "id": "psy-bio-gen-08",
+          "type": "mcq",
+          "q": "In Caspi et al. (2003), people with the short version of the 5-HTT gene were more likely to become depressed if they...",
+          "choices": [
+            "Had experienced several stressful life events",
+            "Had experienced no stressful life events",
+            "Had been raised by adoptive parents",
+            "Also had an identical twin"
+          ],
+          "answer": 0,
+          "explain": "The gene alone did not predict depression; it only raised the risk when combined with life stress. This is a gene–environment interaction.",
+          "explainTr": "Gen tek başına depresyonu öngörmedi; yalnızca yaşam stresiyle birleşince riski artırdı. Buna gene–environment interaction denir."
+        }
+      ]
+    },
+    {
+      "id": "psy-cog-mem",
+      "name": "Cognitive: Models of memory",
+      "items": [
+        {
+          "id": "psy-cog-mem-01",
+          "type": "mcq",
+          "q": "According to Miller's classic estimate, about how many items can short-term memory hold?",
+          "choices": [
+            "About 2",
+            "About 7, plus or minus 2",
+            "About 20",
+            "An unlimited number"
+          ],
+          "answer": 1,
+          "explain": "Short-term memory has a small capacity, so new items push out old ones. Grouping items into chunks lets us hold more.",
+          "explainTr": "Short-term memory'nin kapasitesi küçüktür, bu yüzden yeni bilgiler eskileri dışarı iter. Bilgiyi chunk'lara ayırmak daha fazlasını tutmamızı sağlar."
+        },
+        {
+          "id": "psy-cog-mem-02",
+          "type": "cloze",
+          "q": "In the multi-store model, ___ moves information from short-term memory to long-term memory.",
+          "answers": [
+            "rehearsal",
+            "maintenance rehearsal",
+            "repetition",
+            "rehearsing"
+          ],
+          "explain": "Atkinson & Shiffrin (1968) proposed that repeating information keeps it in short-term memory long enough for it to be transferred to the long-term store.",
+          "explainTr": "Atkinson & Shiffrin (1968)'e göre bilgiyi tekrar etmek (rehearsal), onu short-term memory'de long-term memory'ye aktarılacak kadar uzun süre tutar."
+        },
+        {
+          "id": "psy-cog-mem-03",
+          "type": "order",
+          "q": "Put the flow of information in the multi-store model in order.",
+          "items": [
+            "Stimulus from the environment",
+            "Sensory memory",
+            "Attention",
+            "Short-term memory",
+            "Rehearsal",
+            "Long-term memory"
+          ],
+          "explain": "The model is linear: each store passes information to the next, and a control process (attention, then rehearsal) is needed for each transfer.",
+          "explainTr": "Multi-store model doğrusaldır: her depo bilgiyi bir sonrakine aktarır ve her geçiş için bir kontrol süreci gerekir (önce attention, sonra rehearsal)."
+        },
+        {
+          "id": "psy-cog-mem-04",
+          "type": "mcq",
+          "q": "Without rehearsal, about how long does information stay in short-term memory?",
+          "choices": [
+            "Less than 1 second",
+            "About 18–30 seconds",
+            "About 10 minutes",
+            "About 24 hours"
+          ],
+          "answer": 1,
+          "explain": "Short-term memory is a temporary store. Unless the information is repeated, it fades or is displaced within about half a minute.",
+          "explainTr": "Short-term memory geçici bir depodur. Bilgi tekrar edilmezse yaklaşık yarım dakika içinde silinir ya da yerini yeni bilgiye bırakır."
+        },
+        {
+          "id": "psy-cog-mem-05",
+          "type": "tf",
+          "q": "The working memory model describes short-term memory as one single store.",
+          "answer": false,
+          "explain": "Baddeley & Hitch (1974) argued that short-term memory has several separate components, which explains why we can do a verbal task and a visual task at the same time.",
+          "explainTr": "Baddeley & Hitch (1974), short-term memory'nin birkaç ayrı bileşenden oluştuğunu savundu; bu, sözel ve görsel bir işi aynı anda yapabilmemizi açıklar."
+        },
+        {
+          "id": "psy-cog-mem-06",
+          "type": "match",
+          "q": "Match each working memory component to its role.",
+          "pairs": [
+            [
+              "Central executive",
+              "Directs attention and controls the other parts"
+            ],
+            [
+              "Phonological loop",
+              "Holds sound-based (verbal) information"
+            ],
+            [
+              "Visuospatial sketchpad",
+              "Holds visual and spatial information"
+            ],
+            [
+              "Episodic buffer",
+              "Combines information and links to long-term memory"
+            ]
+          ],
+          "explain": "Each component handles a different kind of information, with the central executive as the 'boss'. The episodic buffer was added to the model by Baddeley in 2000.",
+          "explainTr": "Her bileşen farklı türde bilgiyle ilgilenir; central executive 'patron' gibidir. Episodic buffer modele 2000'de Baddeley tarafından eklendi."
+        },
+        {
+          "id": "psy-cog-mem-07",
+          "type": "cloze",
+          "q": "Remembering the first words of a list better than the middle words is called the ___ effect.",
+          "answers": [
+            "primacy",
+            "primacy effect"
+          ],
+          "explain": "The first words get the most rehearsal, so they are more likely to reach long-term memory. Glanzer & Cunitz (1966) used this as support for separate memory stores.",
+          "explainTr": "İlk kelimeler en çok tekrar edildiği için long-term memory'ye geçme olasılıkları daha yüksektir. Glanzer & Cunitz (1966) bunu ayrı hafıza depolarına kanıt saydı."
+        },
+        {
+          "id": "psy-cog-mem-08",
+          "type": "mcq",
+          "q": "In Glanzer & Cunitz (1966), a 30-second counting task before recall removed which effect?",
+          "choices": [
+            "The primacy effect",
+            "The spacing effect",
+            "The recency effect",
+            "The misinformation effect"
+          ],
+          "answer": 2,
+          "explain": "The last words are still in short-term memory. Counting for 30 seconds displaces them, while the first words are safe in long-term memory.",
+          "explainTr": "Son kelimeler hâlâ short-term memory'dedir. 30 saniye saymak onları siler (recency effect kaybolur); ilk kelimeler ise long-term memory'de güvendedir."
+        }
+      ]
+    },
+    {
+      "id": "psy-cog-schema",
+      "name": "Cognitive: Schema theory",
+      "items": [
+        {
+          "id": "psy-cog-schema-01",
+          "type": "mcq",
+          "q": "What is a schema?",
+          "choices": [
+            "An exact copy of a past event stored in memory",
+            "A memory store with unlimited capacity",
+            "A physical memory trace in a single neuron",
+            "A mental framework of organised knowledge built from experience"
+          ],
+          "answer": 3,
+          "explain": "Schemas organise what we already know so we can make sense of new information quickly, without analysing every detail.",
+          "explainTr": "Schema'lar zaten bildiklerimizi düzenler; böylece yeni bilgiyi her ayrıntıyı incelemeden hızlıca anlamlandırırız."
+        },
+        {
+          "id": "psy-cog-schema-02",
+          "type": "tf",
+          "q": "Schemas can distort memory because we fill gaps with what we expect.",
+          "answer": true,
+          "explain": "When details are missing or unfamiliar, the schema supplies typical information instead, so the memory fits expectations rather than the facts.",
+          "explainTr": "Ayrıntılar eksik ya da yabancı olduğunda schema, yerine tipik bilgiyi koyar; böylece anı gerçeklere değil beklentilere uyar."
+        },
+        {
+          "id": "psy-cog-schema-03",
+          "type": "cloze",
+          "q": "Schemas can influence memory at three stages: encoding, storage and ___.",
+          "answers": [
+            "retrieval",
+            "recall",
+            "retrieving"
+          ],
+          "explain": "Schemas affect what we notice, how it is kept, and how we rebuild it when we remember, so distortion can enter at any stage.",
+          "explainTr": "Schema'lar neyi fark ettiğimizi, nasıl sakladığımızı ve hatırlarken nasıl yeniden kurduğumuzu etkiler; yani bozulma encoding, storage ve retrieval aşamalarının hepsinde olabilir."
+        },
+        {
+          "id": "psy-cog-schema-04",
+          "type": "match",
+          "q": "Match each schema-related term to its meaning.",
+          "pairs": [
+            [
+              "Script",
+              "Schema for the usual order of events in a situation"
+            ],
+            [
+              "Self-schema",
+              "Organised beliefs about yourself"
+            ],
+            [
+              "Stereotype",
+              "Generalised belief about members of a group"
+            ],
+            [
+              "Assimilation",
+              "Fitting new information into an existing schema"
+            ],
+            [
+              "Accommodation",
+              "Changing a schema to fit new information"
+            ]
+          ],
+          "explain": "Scripts, self-schemas and stereotypes are types of schema; assimilation and accommodation are the two ways a schema deals with new information.",
+          "explainTr": "Script, self-schema ve stereotype birer schema türüdür; assimilation ve accommodation ise bir schema'nın yeni bilgiyle baş etmesinin iki yoludur."
+        },
+        {
+          "id": "psy-cog-schema-05",
+          "type": "mcq",
+          "q": "In Bartlett (1932), how did British participants' recall of a Native American folk story change over time?",
+          "choices": [
+            "It stayed word-for-word accurate",
+            "It became shorter and more like a familiar English story",
+            "It became longer, with more supernatural details",
+            "Only the ending of the story was remembered"
+          ],
+          "answer": 1,
+          "explain": "Participants dropped or changed unfamiliar details so the story fitted their own cultural schemas, which made it shorter and more conventional.",
+          "explainTr": "Katılımcılar yabancı ayrıntıları attı ya da değiştirdi; hikâye kendi kültürel schema'larına uysun diye kısaldı ve sıradanlaştı."
+        },
+        {
+          "id": "psy-cog-schema-06",
+          "type": "cloze",
+          "q": "Bartlett argued that memory is not an exact copy of events but is ___.",
+          "answers": [
+            "reconstructive",
+            "reconstructed",
+            "a reconstruction",
+            "reconstruction"
+          ],
+          "explain": "Each time we remember, we rebuild the event from stored fragments plus our schemas, which is why memories can change without us noticing.",
+          "explainTr": "Her hatırlayışta olayı saklanan parçalar ve schema'larımızla yeniden kurarız (reconstructive memory); bu yüzden anılar biz fark etmeden değişebilir."
+        },
+        {
+          "id": "psy-cog-schema-07",
+          "type": "order",
+          "q": "Put the steps of Bartlett's (1932) 'War of the Ghosts' study in order.",
+          "items": [
+            "Participants read an unfamiliar folk story",
+            "A delay passes",
+            "Participants reproduce the story from memory",
+            "Reproductions are compared with the original",
+            "Distortions fitting their own culture are found"
+          ],
+          "explain": "The delay matters: it gives schemas time to reshape the memory, so comparing the recalled version with the original reveals the distortions.",
+          "explainTr": "Aradaki gecikme önemlidir: schema'lara anıyı yeniden şekillendirme zamanı verir; hatırlanan hâli orijinalle karşılaştırmak bozulmaları ortaya çıkarır."
+        },
+        {
+          "id": "psy-cog-schema-08",
+          "type": "mcq",
+          "q": "A witness 'remembers' a bank robber holding a gun, although there was no gun. How does schema theory explain this?",
+          "choices": [
+            "The witness's robbery schema filled a gap with an expected detail",
+            "The memory trace decayed over time",
+            "Short-term memory capacity was exceeded",
+            "The recency effect made the last detail stronger"
+          ],
+          "answer": 0,
+          "explain": "A typical 'robbery' schema includes a weapon. When the real detail is missing, the schema supplies the expected one, creating a false but confident memory.",
+          "explainTr": "Tipik bir 'soygun' schema'sında silah vardır. Gerçek ayrıntı eksik olunca schema beklenen ayrıntıyı ekler ve yanlış ama kendinden emin bir anı oluşur."
+        }
+      ]
+    },
+    {
+      "id": "psy-cog-think",
+      "name": "Cognitive: Thinking, decision-making and biases",
+      "items": [
+        {
+          "id": "psy-cog-think-01",
+          "type": "mcq",
+          "q": "In the dual process model, what is System 1 thinking like?",
+          "choices": [
+            "Fast, automatic and intuitive",
+            "Slow, effortful and logical",
+            "Used only for mathematics",
+            "Always more accurate than System 2"
+          ],
+          "answer": 0,
+          "explain": "System 1 saves time and mental energy by using shortcuts, which is efficient for everyday decisions but makes it prone to bias.",
+          "explainTr": "System 1 kısayollar kullanarak zaman ve zihinsel enerji kazandırır; günlük kararlar için verimlidir ama bias'a açıktır."
+        },
+        {
+          "id": "psy-cog-think-02",
+          "type": "cloze",
+          "q": "A mental shortcut that allows quick judgments is called a ___.",
+          "answers": [
+            "heuristic",
+            "heuristics"
+          ],
+          "explain": "Heuristics reduce the effort of deciding by using a simple rule instead of all the information. They usually work, but can cause systematic errors.",
+          "explainTr": "Heuristic, tüm bilgiyi kullanmak yerine basit bir kuralla karar verme çabasını azaltır. Genelde işe yarar ama sistematik hatalara yol açabilir."
+        },
+        {
+          "id": "psy-cog-think-03",
+          "type": "tf",
+          "q": "System 2 thinking is slower and takes more mental effort than System 1 thinking.",
+          "answer": true,
+          "explain": "System 2 works through a problem step by step using working memory, which is limited, so it is slow and tiring but usually more accurate.",
+          "explainTr": "System 2 problemi adım adım, sınırlı olan working memory'yi kullanarak çözer; bu yüzden yavaş ve yorucudur ama genelde daha doğrudur."
+        },
+        {
+          "id": "psy-cog-think-04",
+          "type": "match",
+          "q": "Match each bias or heuristic to its description.",
+          "pairs": [
+            [
+              "Anchoring bias",
+              "Relying too much on the first information given"
+            ],
+            [
+              "Availability heuristic",
+              "Judging by how easily examples come to mind"
+            ],
+            [
+              "Representativeness heuristic",
+              "Judging by similarity to a typical case"
+            ],
+            [
+              "Framing effect",
+              "Choice changes with how options are worded"
+            ]
+          ],
+          "explain": "All four are System 1 shortcuts: each replaces a hard question about probability or value with an easier one.",
+          "explainTr": "Dördü de System 1 kısayoludur: her biri olasılık ya da değerle ilgili zor bir soruyu daha kolay bir soruyla değiştirir."
+        },
+        {
+          "id": "psy-cog-think-05",
+          "type": "cloze",
+          "q": "The tendency to look for evidence that supports what we already believe is called ___ bias.",
+          "answers": [
+            "confirmation",
+            "confirmation bias",
+            "confirmatory"
+          ],
+          "explain": "We notice and remember information that fits our beliefs and overlook information that challenges them, so wrong beliefs can survive.",
+          "explainTr": "İnançlarımıza uyan bilgiyi fark edip hatırlar, onlarla çelişeni gözden kaçırırız (confirmation bias); bu yüzden yanlış inançlar ayakta kalabilir."
+        },
+        {
+          "id": "psy-cog-think-06",
+          "type": "order",
+          "q": "Put the steps of Tversky & Kahneman's (1974) anchoring study in order.",
+          "items": [
+            "Students are divided into two groups",
+            "Each group sees 1×2×…×8 or 8×7×…×1",
+            "They have 5 seconds to estimate the answer",
+            "Median estimates of the two groups are compared"
+          ],
+          "explain": "Five seconds is too short to calculate, so participants must guess from the first few numbers. Comparing the groups shows the effect of that starting point.",
+          "explainTr": "Beş saniye hesap yapmak için çok kısadır; katılımcılar ilk birkaç sayıdan tahmin yürütmek zorunda kalır. Grupları karşılaştırmak bu başlangıç noktasının (anchor) etkisini gösterir."
+        },
+        {
+          "id": "psy-cog-think-07",
+          "type": "mcq",
+          "q": "In Tversky & Kahneman (1974), which group gave the higher estimate for the same multiplication?",
+          "choices": [
+            "The group whose sequence started with 8",
+            "The group whose sequence started with 1",
+            "Both groups gave the same estimate",
+            "Neither; the estimates showed no pattern"
+          ],
+          "answer": 0,
+          "explain": "The first numbers acted as an anchor: starting with 8 gave a high starting point, and people did not adjust far enough from it.",
+          "explainTr": "İlk sayılar anchor görevi gördü: 8 ile başlamak yüksek bir başlangıç noktası verdi ve insanlar bu noktadan yeterince uzaklaşamadı."
+        },
+        {
+          "id": "psy-cog-think-08",
+          "type": "mcq",
+          "q": "After watching several news reports about plane crashes, someone decides that flying is more dangerous than driving. Which shortcut explains this?",
+          "choices": [
+            "Anchoring bias",
+            "Confirmation bias",
+            "Framing effect",
+            "Availability heuristic"
+          ],
+          "answer": 3,
+          "explain": "Vivid, recent examples of crashes come to mind easily, so the person overestimates how often they happen.",
+          "explainTr": "Canlı ve yeni kaza örnekleri akla kolayca gelir; kişi de bu yüzden kazaların ne sıklıkta olduğunu abartır (availability heuristic)."
+        }
+      ]
+    },
+    {
+      "id": "psy-cog-recon",
+      "name": "Cognitive: Reliability of memory and emotion",
+      "items": [
+        {
+          "id": "psy-cog-recon-01",
+          "type": "mcq",
+          "q": "In Loftus & Palmer (1974), which verb in the question produced the highest speed estimates?",
+          "choices": [
+            "Hit",
+            "Contacted",
+            "Smashed",
+            "Bumped"
+          ],
+          "answer": 2,
+          "explain": "'Smashed' suggests a violent, high-speed crash, so the wording itself pushed participants' estimates upward.",
+          "explainTr": "'Smashed' sert ve hızlı bir çarpışmayı çağrıştırır; yani sorunun ifadesi tek başına katılımcıların hız tahminlerini yükseltti."
+        },
+        {
+          "id": "psy-cog-recon-02",
+          "type": "cloze",
+          "q": "A question whose wording suggests a particular answer is called a ___ question.",
+          "answers": [
+            "leading",
+            "suggestive",
+            "leading question"
+          ],
+          "explain": "The wording gives away information the witness did not have, which can bias the answer and even the memory itself.",
+          "explainTr": "Leading question, ifadesiyle tanığın bilmediği bir bilgiyi ima eder; bu hem cevabı hem de anının kendisini yanlı hâle getirebilir."
+        },
+        {
+          "id": "psy-cog-recon-03",
+          "type": "cloze",
+          "q": "When misleading information given after an event changes a person's memory of it, this is the ___ effect.",
+          "answers": [
+            "misinformation",
+            "misinformation effect"
+          ],
+          "explain": "New information received later can blend with the original memory, so the person cannot tell which details they actually saw.",
+          "explainTr": "Sonradan gelen bilgi asıl anıyla karışabilir (misinformation effect); kişi hangi ayrıntıları gerçekten gördüğünü ayırt edemez."
+        },
+        {
+          "id": "psy-cog-recon-04",
+          "type": "mcq",
+          "q": "What is a flashbulb memory?",
+          "choices": [
+            "A vivid, detailed memory of the moment you learned of a shocking event",
+            "A memory that lasts less than one second",
+            "A memory for how to perform a skill",
+            "A false memory created by a leading question"
+          ],
+          "answer": 0,
+          "explain": "Brown & Kulik (1977) proposed that surprise and strong personal importance make the brain record the circumstances like a photograph.",
+          "explainTr": "Brown & Kulik (1977)'e göre şaşkınlık ve kişisel önem, beynin o anın koşullarını fotoğraf gibi kaydetmesine yol açar; flashbulb memory budur."
+        },
+        {
+          "id": "psy-cog-recon-05",
+          "type": "tf",
+          "q": "Flashbulb memories are always accurate because they feel so vivid.",
+          "answer": false,
+          "explain": "Vividness and confidence are not the same as accuracy. Later research shows flashbulb memories can be distorted like other memories, even when people feel sure.",
+          "explainTr": "Canlılık ve güven, doğruluk demek değildir. Sonraki araştırmalar flashbulb memory'lerin de diğer anılar gibi bozulabildiğini gösterir; kişi emin olsa bile."
+        },
+        {
+          "id": "psy-cog-recon-06",
+          "type": "match",
+          "q": "Match each study to its key idea.",
+          "pairs": [
+            [
+              "Loftus & Palmer (1974)",
+              "The verb in a question changed speed estimates"
+            ],
+            [
+              "Brown & Kulik (1977)",
+              "Shocking events create vivid flashbulb memories"
+            ],
+            [
+              "Bartlett (1932)",
+              "Story recall was distorted to fit cultural schemas"
+            ],
+            [
+              "Glanzer & Cunitz (1966)",
+              "First and last words in a list are recalled best"
+            ]
+          ],
+          "explain": "Together these studies show that memory is not a perfect recording: it depends on position, emotion, wording and prior knowledge.",
+          "explainTr": "Bu çalışmalar birlikte hafızanın kusursuz bir kayıt olmadığını gösterir: sıra, duygu, sorunun ifadesi ve ön bilgi hafızayı etkiler."
+        },
+        {
+          "id": "psy-cog-recon-07",
+          "type": "order",
+          "q": "Put the steps by which a leading question can distort an eyewitness memory in order.",
+          "items": [
+            "Witness sees the event",
+            "Original memory is stored",
+            "A leading question adds new information",
+            "New information merges with the original memory",
+            "Witness recalls a distorted version"
+          ],
+          "explain": "Distortion happens after the event: the misleading information must arrive while the memory is stored, and it only shows up at recall.",
+          "explainTr": "Bozulma olaydan sonra gerçekleşir: yanıltıcı bilgi anı saklanırken gelir ve ancak hatırlama sırasında ortaya çıkar (reconstructive memory)."
+        },
+        {
+          "id": "psy-cog-recon-08",
+          "type": "mcq",
+          "q": "In Loftus & Palmer's second experiment, which group most often reported seeing broken glass that was not in the film?",
+          "choices": [
+            "The group asked about cars that 'hit'",
+            "The group asked about cars that 'smashed'",
+            "The control group, not asked about speed",
+            "All groups reported it equally often"
+          ],
+          "answer": 1,
+          "explain": "The word 'smashed' changed the memory itself, not just the answer: a week later those participants 'remembered' a detail that fits a violent crash.",
+          "explainTr": "'Smashed' kelimesi yalnızca cevabı değil, anının kendisini değiştirdi: bir hafta sonra bu katılımcılar sert bir kazaya uyan bir ayrıntıyı 'hatırladı'."
+        }
+      ]
+    },
+    {
+      "id": "psy-soc-identity",
+      "name": "Sociocultural: Social identity and social cognitive theory",
+      "items": [
+        {
+          "id": "psy-soc-identity-01",
+          "type": "mcq",
+          "q": "What is social identity?",
+          "choices": [
+            "A person's unique personality traits",
+            "The role a person is given in an experiment",
+            "The part of the self-concept that comes from group memberships",
+            "A person's genetic make-up"
+          ],
+          "answer": 2,
+          "explain": "Tajfel and Turner argued that we define who we are partly through the groups we belong to, so a group's status affects our self-esteem.",
+          "explainTr": "Tajfel ve Turner'a göre kim olduğumuzu kısmen ait olduğumuz gruplarla tanımlarız (social identity); bu yüzden grubun statüsü self-esteem'imizi etkiler."
+        },
+        {
+          "id": "psy-soc-identity-02",
+          "type": "cloze",
+          "q": "In social identity theory, a group that a person belongs to and identifies with is called their ___.",
+          "answers": [
+            "in-group",
+            "ingroup",
+            "in group"
+          ],
+          "explain": "People tend to see their in-group as 'us' and favour it over out-groups ('them'), because this supports a positive view of themselves.",
+          "explainTr": "İnsanlar in-group'u 'biz' olarak görür ve out-group'a ('onlar') tercih eder; çünkü bu, kendileri hakkında olumlu düşünmelerini destekler."
+        },
+        {
+          "id": "psy-soc-identity-03",
+          "type": "order",
+          "q": "Put the processes of social identity theory in order.",
+          "items": [
+            "Social categorisation",
+            "Social identification",
+            "Social comparison",
+            "Positive distinctiveness"
+          ],
+          "explain": "We first sort people into groups, then adopt a group as part of ourselves, then compare it with other groups in order to feel that it is better.",
+          "explainTr": "Önce insanları gruplara ayırırız (categorisation), sonra bir grubu benimseriz (identification), ardından onu diğer gruplarla karşılaştırıp daha iyi olduğunu hissetmek isteriz (comparison, positive distinctiveness)."
+        },
+        {
+          "id": "psy-soc-identity-04",
+          "type": "tf",
+          "q": "In Tajfel et al. (1971), boys favoured their own group even though the groups were formed on a trivial basis.",
+          "answer": true,
+          "explain": "The boys were grouped by something unimportant, yet still gave more points to in-group members. Simply being categorised was enough to cause in-group favouritism.",
+          "explainTr": "Çocuklar önemsiz bir ölçüte göre gruplandı, yine de in-group üyelerine daha çok puan verdi. Yalnızca bir gruba konmak bile in-group favouritism için yeterliydi."
+        },
+        {
+          "id": "psy-soc-identity-05",
+          "type": "mcq",
+          "q": "In Tajfel et al. (1971), what did boys often do when awarding points to an in-group and an out-group member?",
+          "choices": [
+            "Gave more points to the out-group member",
+            "Maximised the total points for both boys",
+            "Maximised the difference in favour of the in-group",
+            "Refused to give points to anyone"
+          ],
+          "answer": 2,
+          "explain": "Many boys chose to beat the out-group even when this meant fewer points for their own group, showing that being 'better than them' mattered more than total gain.",
+          "explainTr": "Birçok çocuk, kendi grubu daha az puan alacak olsa bile out-group'u geçmeyi seçti; yani 'onlardan iyi olmak' toplam kazançtan daha önemliydi."
+        },
+        {
+          "id": "psy-soc-identity-06",
+          "type": "cloze",
+          "q": "Learning a behaviour by watching another person perform it is called ___ learning.",
+          "answers": [
+            "observational",
+            "vicarious",
+            "social"
+          ],
+          "explain": "In social cognitive theory, people do not need to be rewarded themselves; they learn from models and from what happens to those models.",
+          "explainTr": "Social cognitive theory'ye göre kişinin kendisinin ödüllendirilmesi gerekmez; model'leri ve onların başına gelenleri izleyerek öğrenir (observational learning)."
+        },
+        {
+          "id": "psy-soc-identity-07",
+          "type": "match",
+          "q": "Match each social cognitive theory term to its meaning.",
+          "pairs": [
+            [
+              "Attention",
+              "Noticing the model's behaviour"
+            ],
+            [
+              "Retention",
+              "Remembering the observed behaviour"
+            ],
+            [
+              "Reproduction",
+              "Being physically able to copy the behaviour"
+            ],
+            [
+              "Motivation",
+              "Having a reason to copy the behaviour"
+            ],
+            [
+              "Self-efficacy",
+              "Belief in your own ability to succeed at a task"
+            ]
+          ],
+          "explain": "Bandura said the first four conditions must all be met for imitation, and that people are more likely to try a behaviour when their self-efficacy is high.",
+          "explainTr": "Bandura'ya göre taklit için ilk dört koşulun (attention, retention, reproduction, motivation) hepsi gerekir; self-efficacy yüksekse kişi davranışı denemeye daha yatkındır."
+        },
+        {
+          "id": "psy-soc-identity-08",
+          "type": "mcq",
+          "q": "What did Bandura, Ross & Ross (1961) find about children who watched an aggressive adult model?",
+          "choices": [
+            "They avoided playing with the Bobo doll",
+            "They were less aggressive than the control group",
+            "They copied aggression only when given a reward",
+            "They showed more aggression than children who saw a non-aggressive model"
+          ],
+          "answer": 3,
+          "explain": "The children imitated specific aggressive acts they had seen without being rewarded, which supports learning through observation.",
+          "explainTr": "Çocuklar gördükleri saldırgan davranışları ödül almadan taklit etti; bu da observational learning'i destekler."
+        }
+      ]
+    },
+    {
+      "id": "psy-soc-culture",
+      "name": "Sociocultural: Culture, enculturation and acculturation",
+      "items": [
+        {
+          "id": "psy-soc-culture-01",
+          "type": "mcq",
+          "q": "What is enculturation?",
+          "choices": [
+            "Adapting to a new culture after migrating",
+            "Learning the norms and values of your own culture",
+            "Rejecting the culture you grew up in",
+            "Comparing two cultures on a value scale"
+          ],
+          "answer": 1,
+          "explain": "Enculturation happens from childhood through parents, school, peers and media, which is how cultural norms pass from one generation to the next.",
+          "explainTr": "Enculturation çocukluktan itibaren aile, okul, arkadaşlar ve medya yoluyla gerçekleşir; cultural norm'lar kuşaktan kuşağa böyle aktarılır."
+        },
+        {
+          "id": "psy-soc-culture-02",
+          "type": "cloze",
+          "q": "The process of psychological and cultural change after contact with a different culture is called ___.",
+          "answers": [
+            "acculturation"
+          ],
+          "explain": "Enculturation is learning your first culture; acculturation is what happens when you come into lasting contact with a second one, for example after migration.",
+          "explainTr": "Enculturation ilk kültürünü öğrenmektir; acculturation ise ikinci bir kültürle kalıcı temasta (örneğin göçten sonra) yaşanan değişimdir."
+        },
+        {
+          "id": "psy-soc-culture-03",
+          "type": "match",
+          "q": "Match each term to its meaning.",
+          "pairs": [
+            [
+              "Culture",
+              "Shared beliefs, values and practices of a group"
+            ],
+            [
+              "Cultural norm",
+              "Unwritten rule for expected behaviour in a group"
+            ],
+            [
+              "Cultural dimension",
+              "A value scale used to compare cultures"
+            ],
+            [
+              "Acculturative stress",
+              "Strain caused by adapting to a new culture"
+            ],
+            [
+              "Conformity",
+              "Changing behaviour to fit in with a group"
+            ]
+          ],
+          "explain": "Culture is the shared system; norms are its rules for behaviour; dimensions let researchers compare cultures; and adapting to a new culture can cause stress.",
+          "explainTr": "Culture ortak sistemdir; cultural norm'lar onun davranış kurallarıdır; cultural dimension'lar kültürleri karşılaştırmaya yarar; yeni kültüre uyum ise acculturative stress yaratabilir."
+        },
+        {
+          "id": "psy-soc-culture-04",
+          "type": "mcq",
+          "q": "In a collectivist culture, people tend to define themselves mainly through...",
+          "choices": [
+            "Their personal achievements",
+            "Their uniqueness as individuals",
+            "Their group memberships and relationships",
+            "Their income and possessions"
+          ],
+          "answer": 2,
+          "explain": "Collectivist cultures value group harmony and duty to family or community, so identity is tied to the group rather than to the individual.",
+          "explainTr": "Collectivist kültürler grup uyumuna ve aileye/topluma karşı sorumluluğa değer verir; bu yüzden kimlik bireye değil gruba bağlıdır."
+        },
+        {
+          "id": "psy-soc-culture-05",
+          "type": "cloze",
+          "q": "Cultures that value personal goals and independence over group goals are described as ___.",
+          "answers": [
+            "individualistic",
+            "individualist",
+            "individualism"
+          ],
+          "explain": "In individualistic cultures people are expected to look after themselves and stand out, so personal choice and achievement are emphasised.",
+          "explainTr": "Individualistic kültürlerde kişiden kendi ayakları üzerinde durması ve öne çıkması beklenir; bu yüzden kişisel seçim ve başarı vurgulanır."
+        },
+        {
+          "id": "psy-soc-culture-06",
+          "type": "match",
+          "q": "Match each of Berry's acculturation strategies to its description.",
+          "pairs": [
+            [
+              "Integration",
+              "Keeps own culture and adopts the new culture"
+            ],
+            [
+              "Assimilation",
+              "Gives up own culture and adopts the new culture"
+            ],
+            [
+              "Separation",
+              "Keeps own culture and rejects the new culture"
+            ],
+            [
+              "Marginalisation",
+              "Loses own culture and does not join the new one"
+            ]
+          ],
+          "explain": "The four strategies come from two questions: do I keep my original culture, and do I take part in the new one? Integration is linked to the least acculturative stress.",
+          "explainTr": "Dört strateji iki sorudan doğar: kendi kültürümü koruyor muyum, yeni kültüre katılıyor muyum? Integration en düşük acculturative stress ile ilişkilidir."
+        },
+        {
+          "id": "psy-soc-culture-07",
+          "type": "tf",
+          "q": "In Asch (1951), most participants went along with an obviously wrong group answer at least once.",
+          "answer": true,
+          "explain": "About three-quarters conformed at least once, although the correct line was clear. This shows the power of group norms and the wish to fit in.",
+          "explainTr": "Doğru çizgi açıkça belli olduğu hâlde katılımcıların yaklaşık dörtte üçü en az bir kez conformity gösterdi. Bu, grup normlarının ve uyum sağlama isteğinin gücünü gösterir."
+        },
+        {
+          "id": "psy-soc-culture-08",
+          "type": "mcq",
+          "q": "In Berry (1967), which group conformed most on a line-judgment task?",
+          "choices": [
+            "The Inuit, a hunting society that values self-reliance",
+            "The Scottish comparison group",
+            "The Temne, a farming society that depends on cooperation",
+            "All three groups conformed equally"
+          ],
+          "answer": 2,
+          "explain": "Farming requires people to cooperate and follow shared rules, so Temne children are raised to conform; Inuit hunters need to make decisions alone.",
+          "explainTr": "Tarım iş birliği ve ortak kurallara uymayı gerektirir, bu yüzden Temne çocukları conformity'ye yönelik yetiştirilir; Inuit avcıları ise tek başına karar vermek zorundadır."
+        }
+      ]
+    },
+    {
+      "id": "psy-rm-design",
+      "name": "Research methods: Designs, sampling and variables",
+      "items": [
+        {
+          "id": "psy-rm-design-01",
+          "type": "mcq",
+          "q": "In an experiment, the independent variable (IV) is the variable that the researcher...",
+          "choices": [
+            "Measures",
+            "Manipulates",
+            "Keeps the same for everyone",
+            "Cannot control"
+          ],
+          "answer": 1,
+          "explain": "The researcher deliberately changes the IV to see whether it causes a change in the DV. Only this manipulation allows a cause-and-effect conclusion.",
+          "explainTr": "Araştırmacı IV'yi bilerek değiştirir ve DV'de değişiklik olup olmadığına bakar. Neden-sonuç sonucuna yalnızca bu şekilde varılabilir."
+        },
+        {
+          "id": "psy-rm-design-02",
+          "type": "cloze",
+          "q": "The variable that is measured in an experiment is the ___ variable.",
+          "answers": [
+            "dependent",
+            "DV",
+            "dependent variable"
+          ],
+          "explain": "It is called dependent because its value is expected to depend on the changes made to the independent variable.",
+          "explainTr": "Dependent variable adını, değerinin independent variable'da yapılan değişikliğe bağlı olmasının beklenmesinden alır."
+        },
+        {
+          "id": "psy-rm-design-03",
+          "type": "match",
+          "q": "Match each sampling method to its description.",
+          "pairs": [
+            [
+              "Random sampling",
+              "Every member of the population has an equal chance"
+            ],
+            [
+              "Opportunity (convenience) sampling",
+              "Uses whoever is easily available at the time"
+            ],
+            [
+              "Self-selected sampling",
+              "People volunteer, e.g. by answering an advert"
+            ],
+            [
+              "Snowball sampling",
+              "Participants recruit further participants"
+            ],
+            [
+              "Stratified sampling",
+              "Subgroups are represented in their real proportions"
+            ]
+          ],
+          "explain": "The methods differ in how people get into the sample, and this decides how well the sample represents the target population.",
+          "explainTr": "Yöntemler, insanların örnekleme nasıl girdiğine göre ayrılır; bu da örneklemin target population'ı ne kadar iyi temsil ettiğini belirler."
+        },
+        {
+          "id": "psy-rm-design-04",
+          "type": "mcq",
+          "q": "In which experimental design does each participant take part in every condition?",
+          "choices": [
+            "Matched pairs",
+            "Independent measures",
+            "Repeated measures",
+            "Quasi-experiment"
+          ],
+          "answer": 2,
+          "explain": "Using the same people in all conditions removes differences between participants, but it can create order effects such as practice or fatigue.",
+          "explainTr": "Repeated measures'ta aynı kişiler tüm koşullara katılır; bu, katılımcı farklılıklarını ortadan kaldırır ama practice ya da fatigue gibi order effect'lere yol açabilir."
+        },
+        {
+          "id": "psy-rm-design-05",
+          "type": "tf",
+          "q": "Random sampling and random allocation mean the same thing.",
+          "answer": false,
+          "explain": "Random sampling is how people are chosen from the population to be in the study. Random allocation is how the chosen participants are assigned to conditions.",
+          "explainTr": "Random sampling, insanların popülasyondan çalışmaya nasıl seçildiğidir. Random allocation ise seçilen katılımcıların koşullara nasıl dağıtıldığıdır."
+        },
+        {
+          "id": "psy-rm-design-06",
+          "type": "cloze",
+          "q": "A study that measures the relationship between two variables without manipulating either one is a ___ study.",
+          "answers": [
+            "correlational",
+            "correlation"
+          ],
+          "explain": "Because nothing is manipulated, a correlational study can show that two variables are related but not that one causes the other.",
+          "explainTr": "Hiçbir şey manipüle edilmediği için correlational study iki değişkenin ilişkili olduğunu gösterebilir, ama birinin diğerine neden olduğunu gösteremez."
+        },
+        {
+          "id": "psy-rm-design-07",
+          "type": "order",
+          "q": "Put the stages of a laboratory experiment in order.",
+          "items": [
+            "State the aim and hypothesis",
+            "Recruit a sample",
+            "Randomly allocate participants to conditions",
+            "Manipulate the IV and measure the DV",
+            "Analyse the data",
+            "Draw conclusions"
+          ],
+          "explain": "The hypothesis comes first so the prediction cannot be changed to fit the results; allocation must happen before the IV is manipulated.",
+          "explainTr": "Hypothesis en başta yazılır ki tahmin sonuçlara göre değiştirilemesin; random allocation da IV manipüle edilmeden önce yapılmalıdır."
+        },
+        {
+          "id": "psy-rm-design-08",
+          "type": "mcq",
+          "q": "A researcher gives one group caffeine and another group water, then times how fast they react to a light. What is the dependent variable?",
+          "choices": [
+            "Whether caffeine or water was given",
+            "The participants' age",
+            "The brightness of the light",
+            "Reaction time"
+          ],
+          "answer": 3,
+          "explain": "Reaction time is what is measured. The drink is the IV because it is what the researcher changes between the groups.",
+          "explainTr": "Ölçülen şey reaction time'dır, yani DV odur. İçecek ise IV'dir; çünkü araştırmacının gruplar arasında değiştirdiği şey odur."
+        }
+      ]
+    },
+    {
+      "id": "psy-rm-eval",
+      "name": "Research methods: Validity, reliability and ethics",
+      "items": [
+        {
+          "id": "psy-rm-eval-01",
+          "type": "mcq",
+          "q": "A test gives very similar results each time it is used with the same people. What is the test high in?",
+          "choices": [
+            "Reliability",
+            "Internal validity",
+            "Ecological validity",
+            "Generalisability"
+          ],
+          "answer": 0,
+          "explain": "Reliability means consistency. A reliable measure gives the same result when repeated under the same conditions.",
+          "explainTr": "Reliability tutarlılık demektir. Güvenilir bir ölçüm, aynı koşullarda tekrarlandığında aynı sonucu verir."
+        },
+        {
+          "id": "psy-rm-eval-02",
+          "type": "cloze",
+          "q": "The extent to which a study measures what it claims to measure is called its ___.",
+          "answers": [
+            "validity",
+            "internal validity",
+            "construct validity"
+          ],
+          "explain": "A study is valid when its results really reflect the thing being investigated, rather than something else such as a confounding variable.",
+          "explainTr": "Validity, sonuçların gerçekten araştırılan şeyi yansıtmasıdır; confounding variable gibi başka bir şeyi değil."
+        },
+        {
+          "id": "psy-rm-eval-03",
+          "type": "match",
+          "q": "Match each ethical term to its meaning.",
+          "pairs": [
+            [
+              "Informed consent",
+              "Agreeing to take part after learning what it involves"
+            ],
+            [
+              "Deception",
+              "Misleading participants about the true aim"
+            ],
+            [
+              "Debriefing",
+              "Explaining the true aim after the study ends"
+            ],
+            [
+              "Right to withdraw",
+              "Being free to leave the study at any time"
+            ],
+            [
+              "Anonymity",
+              "Keeping participants' identities private"
+            ]
+          ],
+          "explain": "These guidelines protect participants: they should know what they are agreeing to, be free to stop, leave unharmed and remain unidentifiable.",
+          "explainTr": "Bu kurallar katılımcıları korur: neye onay verdiklerini bilmeli, istediklerinde bırakabilmeli, zarar görmeden ayrılmalı ve kimlikleri gizli kalmalıdır."
+        },
+        {
+          "id": "psy-rm-eval-04",
+          "type": "tf",
+          "q": "A measure can be reliable without being valid.",
+          "answer": true,
+          "explain": "A broken scale that always shows 2 kg too much is consistent (reliable) but wrong (not valid). Consistency does not guarantee accuracy.",
+          "explainTr": "Her seferinde 2 kg fazla gösteren bozuk bir tartı tutarlıdır (reliable) ama yanlıştır (valid değil). Tutarlılık doğruluğu garanti etmez."
+        },
+        {
+          "id": "psy-rm-eval-05",
+          "type": "mcq",
+          "q": "Which term describes how far findings from a study can be applied to real-life settings?",
+          "choices": [
+            "Test–retest reliability",
+            "Ecological validity",
+            "Inter-rater reliability",
+            "Internal validity"
+          ],
+          "answer": 1,
+          "explain": "Highly controlled lab tasks may not reflect everyday behaviour, so a study can have good control but low ecological validity.",
+          "explainTr": "Çok kontrollü laboratuvar görevleri günlük davranışı yansıtmayabilir; yani bir çalışmanın kontrolü iyi ama ecological validity'si düşük olabilir."
+        },
+        {
+          "id": "psy-rm-eval-06",
+          "type": "cloze",
+          "q": "Cues that let participants guess the aim of a study and change their behaviour are called ___ characteristics.",
+          "answers": [
+            "demand"
+          ],
+          "explain": "If participants act the way they think the researcher wants, the results reflect their guesses rather than the IV, which lowers validity.",
+          "explainTr": "Katılımcılar araştırmacının istediğini sandıkları gibi davranırsa (demand characteristics), sonuçlar IV'yi değil onların tahminlerini yansıtır; bu da validity'yi düşürür."
+        },
+        {
+          "id": "psy-rm-eval-07",
+          "type": "order",
+          "q": "Put these ethical steps of a study in order.",
+          "items": [
+            "Ethics committee approves the proposal",
+            "Participants give informed consent",
+            "Data are collected",
+            "Participants are debriefed",
+            "Anonymised results are published"
+          ],
+          "explain": "Approval and consent must come before any data are collected, and debriefing happens once participation ends so that no one leaves misled or distressed.",
+          "explainTr": "Onay ve informed consent veri toplanmadan önce alınmalıdır; debriefing ise katılım bitince yapılır ki kimse yanıltılmış ya da üzgün ayrılmasın."
+        },
+        {
+          "id": "psy-rm-eval-08",
+          "type": "mcq",
+          "q": "Two observers code the same video separately and their scores closely agree. What does this show?",
+          "choices": [
+            "High ecological validity",
+            "High test–retest reliability",
+            "High internal validity",
+            "High inter-rater reliability"
+          ],
+          "answer": 3,
+          "explain": "Agreement between independent observers means the coding system is applied consistently and does not depend on one person's opinion.",
+          "explainTr": "Bağımsız gözlemcilerin aynı sonuca varması, kodlama sisteminin tutarlı uygulandığını ve tek bir kişinin görüşüne bağlı olmadığını gösterir (inter-rater reliability)."
+        }
+      ]
+    }
+  ]
+}
