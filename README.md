@@ -3,6 +3,9 @@
 A calm study game for IB Diploma students. Every topic is a plant: it grows from seed to flower as the
 material moves into long-term memory.
 
+**Play it:** <https://leventg.github.io/memory-garden/>. On a phone, open that address and add it to the home
+screen ([how](#put-it-on-a-phone)).
+
 It is designed around students with ADHD who learn a topic, forget it within days and then panic in exams.
 It is useful for anyone who wants to remember what they study.
 
@@ -72,8 +75,8 @@ test offline behaviour.
 
 ## Put it on a phone
 
-The app is a static site. Host the repository folder on any HTTPS static host (GitHub Pages, Cloudflare Pages,
-Netlify). Then:
+The app is a static site, published at <https://leventg.github.io/memory-garden/>. To run your own copy, host
+the repository folder on any HTTPS static host (GitHub Pages, Cloudflare Pages, Netlify). Then:
 
 - **Android (Chrome):** open the site, then choose "Install app" or "Add to Home screen" from the menu.
 - **iPhone and iPad (Safari):** open the site, tap Share, then "Add to Home Screen".
